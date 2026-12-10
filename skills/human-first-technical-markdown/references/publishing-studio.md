@@ -26,6 +26,10 @@ On GitHub, typography and layout are host-controlled. Design with the rendered h
 
 Use whitespace and typographic contrast without gimmicks. Check the first viewport, scroll sequence, and image/paragraph relationship. Test native light and dark themes and narrow widths when possible. If only a local preview is available, label it as such.
 
+## The lobby as a distinct publication surface
+
+The README is the public entrance to the whole project, not a compressed copy of its manual. Design it for arrival, recognition, trust, a first useful action, and onward discovery. Inspect the opening together with GitHub's surrounding repository interface; consider visitors entering via a search result or a deep link as well as returning contributors. Keep the project's substantive documentation connected, but let interior chapters and references develop their own forms. The [lobby and GitHub field guide](readme-lobby.md) records observed repository mechanisms, native capabilities, and a practical design/review process.
+
 ## Eight practical devices
 
 | Device | Use it when | Avoid |

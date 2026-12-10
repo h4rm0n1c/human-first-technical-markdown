@@ -23,7 +23,7 @@ Before a substantial new document or redesign, establish its editorial concept: 
 
 Choose meaningful forms by function:
 
-- A README opens a door: distinctive identity, an honest promise, a short route to use, current state and links to the deeper publication.
+- A README is the project's lobby: identity, an honest promise, visible evidence of what it does, a quick entrance to use, and clear routes to the rest of the publication. For substantial README work, read [the lobby and GitHub field guide](references/readme-lobby.md). Do not confuse a lobby with a miniature manual, a marketing page, or a link dump.
 - A tutorial develops competence: attainable discoveries, whole examples, mechanism, variations, verification and optional workshop.
 - An explanation develops an argument: orient, introduce the central distinction, show why it matters, examine implications and limits.
 - A reference supports lookup: exact contract, defaults, units, ranges, examples and links back to explanations.
@@ -85,6 +85,7 @@ For minor edits scale the work down. Do not redesign a whole documentation syste
 - [Design charter](references/charter.md) — normative purpose, influences, registers, gates and change control.
 - [Corpus study](references/corpus-study.md) — observed edition-specific mechanisms, their limits and design translations.
 - [Publishing studio](references/publishing-studio.md) — operational writing and composition patterns.
+- [README lobby and GitHub field guide](references/readme-lobby.md) — entrance design, observed repository patterns, supported presentation features and review checks.
 - [Acceptance protocol](references/acceptance.md) — independent gates, anti-drift checks and comparison plan.
 - [Editorial patterns](references/editorial-patterns.md) — earlier examples; use where compatible with the charter.
 - [Provenance](references/provenance.md) — earlier guiHTOP experiment and historical context; not a competing specification.

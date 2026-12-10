@@ -15,6 +15,10 @@ No aggregate score can hide a failed dimension. Review each dimension independen
 
 A small change may not require illustrations or a workshop. A full publication cannot excuse a monotonous text slab by pointing to its accurate contents. An ornamental image is not a substitute for composition. An elegant paragraph can be beautiful; aesthetic care does not mean visual clutter.
 
+### README-specific inspection
+
+Test the lobby as a first-time visitor, an adopter, a returning user, and a prospective contributor. Without scrolling unnecessarily, can each identify the project's purpose, distinguish its actual state from aspirations, and find the relevant next destination? Is evidence visible before marketing claims? Does the first useful action work? Is the opening visually memorable without displacing essential information? Follow the paths into the actual guide, example, reference or contribution instructions; check that each destination delivers what its link promises. Inspect representative interior pages for continuity of visual identity. See [the lobby field guide](readme-lobby.md). These checks specialise the existing six gates; they do not replace or average them.
+
 ### Regression protocol for edits to the skill
 
 1. Compare the proposed change against [the charter](charter.md); retain the eight names, the six gates, two language registers, primary-evidence and reference requirements and the explicit independent value of beauty.

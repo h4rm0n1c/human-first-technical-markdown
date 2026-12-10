@@ -1,78 +1,76 @@
 # Human-First Technical Markdown
 
-![Original illustration: an open book with a plotted coordinate grid on one page and a stylised lighthouse on the other, suggesting the connection between exact knowledge and visual imagination.](assets/editorial-mark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lobby-dark.svg">
+  <img src="assets/lobby-light.svg" alt="Original editorial artwork: a sequence of overlapping illustrated pages progresses from a diagram to a working example and an annotated result.">
+</picture>
 
-*Technical knowledge worth opening a book for.*
+**An agent skill for technical publications worth reading.** It helps coding agents write and design documentation with the intellectual depth, practical teaching and visual craft of excellent computer books, while preserving engineering evidence.
 
-Think of the computer books you once opened out of curiosity. A distinctive illustration caught your eye; an explanation drew you into a new idea; a worked example got you to the keyboard. Years later, the same book was still useful as a reference.
+[Install the skill](#install) · [See it in practice](#see-the-difference) · [Explore the reading room](#the-reading-room)
 
-This is an agent skill for bringing that experience to today's technical publications. The objective is not just documentation that is correct or easy to skim. It is **engineering knowledge that is beautiful, comprehensible, intellectually substantial and practical**.
+## See the difference
 
-[Install the skill](#install) · [Read a specimen chapter](docs/the-drawing-and-the-window.md) · [Explore the source shelf](skills/human-first-technical-markdown/references/corpus-study.md)
+Consider this deliberately plain description of a telemetry collector:
 
----
+> The rate is calculated from two samples. Invalid samples return an unavailable value.
 
-## A technical page has more than one job
+It is short and technically plausible, but it leaves the reader to discover the important distinction alone. Here is a small editorial treatment of the same idea:
 
-A new reader needs a route to understanding. An experienced reader needs a route to the precise detail. Both deserve an inviting publication rather than an undifferentiated wall of text.
+> A counter tells you how much has happened, not how fast it is happening. Take two readings, subtract the earlier one from the later one, then divide by elapsed time. If the counter decreases or time does not advance, this example reports no rate rather than inventing one.
 
-Imagine an SVG image in a window that is twice as wide as it is tall. What happens to a square drawing? Does it stretch, stay centred, or disappear beyond the window?
+![Two samples, 1,000 bytes at zero seconds and 1,600 at two seconds, give a difference of 600 bytes over two seconds and a rate of 300 bytes per second.](assets/counter-rate.svg)
 
-![Three viewports with the same square artwork: meet fits the whole drawing, slice fills the viewport by clipping, none stretches it.](assets/viewport-comparison.svg)
-
-*Figure 1. One drawing, three ways to fit the window. The choice is a property of the coordinate transform, not of the drawing itself.*
-
-[The drawing and the window](docs/the-drawing-and-the-window.md) takes that little question and develops it into a worked example, exact explanation, reference and experiment. The figure is original and the technical account links directly to the SVG specification. This is a small specimen, not proof that every agent will produce equivalent work.
-
-## The bookshelf behind the method
-
-Eight traditions contribute different strengths. None is interchangeable with another.
-
-| Influence | What it contributes |
-| --- | --- |
-| Sams Teach Yourself | The rhythm of attainable discoveries and a persistent visual identity |
-| For Dummies | A welcoming, witty and navigable technical reference |
-| The Complete Idiot's Guide | Context, questions, terminology and misconceptions |
-| Oxford Very Short Introductions | Intellectual depth and understated editorial elegance |
-| DK Big Ideas Simply Explained | Explanatory art, conceptual maps and bold visual composition |
-| O'Reilly | Engineering precision and real examples |
-| The Missing Manual | Practical knowledge, expertise-specific routes and polished visual guidance |
-| Feynman technique | Explanations reconstructed from genuine understanding |
-
-Our [design charter](skills/human-first-technical-markdown/references/charter.md) describes what and why, including aesthetics as an independent goal. The [source shelf](skills/human-first-technical-markdown/references/corpus-study.md) records actual editions, pages, findings and limits. The project uses controlled technical language underneath natural explanatory language, with reference links and source evidence as integral parts of the work.
+A reader can now try the calculation, understand the failure condition and predict another case. The [complete illustrated lesson](docs/reading-a-counter.md) includes a runnable Python example and a workshop. This is an authored specimen, not a measured comparison of two agents.
 
 ## Install
 
-This branch is a research revision. Install the complete skill directory, including its references, in the project your agent will work on. The skill itself is Markdown; it requires no runtime.
+The skill consists of Markdown instructions and supporting references, in the [Agent Skills](https://agentskills.io/) format. The complete directory is the installation unit; no runtime is required.
 
-From the project root, if Git is installed and the sibling destination does not already exist:
+From the root of your target project, using a POSIX shell and Git, with the sibling clone and destination skill directory not already present:
 
 ```sh
-git clone --branch canonical-v4 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
+git clone --branch readme-lobby-v5 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
 mkdir -p .agents/skills
 cp -R ../human-first-technical-markdown/skills/human-first-technical-markdown .agents/skills/
 ```
 
-For Claude Code or OpenCode substitute the applicable directory. Refer to your installed agent's documentation for current skill discovery.
+For another compatible client, choose its applicable project skill directory. See the [Codex](https://developers.openai.com/codex/skills), [Claude Code](https://code.claude.com/docs/en/skills) and [OpenCode](https://opencode.ai/docs/skills/) instructions for discovery and installation details.
 
-Start a session and ask it to identify the skill and read the charter before applying it.
+Ask your agent to identify the installed skill and try it on a real document:
 
-> Apply human-first-technical-markdown to this project's documentation. Inspect the implementation and tests. Design the reading experience, preserve exact technical details and primary-source links, and independently assess all six quality dimensions. Verify what you can and explain what remains unverified.
+> Apply human-first-technical-markdown to this project's README. Inspect the implementation and tests first. Preserve the technical details and references. Design the README as the entrance to the project, with a distinctive visual identity and useful routes into the documentation. Review all six quality dimensions and disclose what you cannot verify.
 
-For a small edit, ask for a local revision instead of a redesign.
+For a smaller edit, request a local revision instead of a redesign. This research branch has not yet passed comparative agent trials.
 
-## The workshop
+## The reading room
 
-- [The drawing and the window](docs/the-drawing-and-the-window.md) — a new illustrated conceptual chapter.
-- [Reading a counter](docs/reading-a-counter.md) — the earlier runnable telemetry lesson.
-- [Publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) — composition and teaching patterns.
-- [Acceptance protocol](skills/human-first-technical-markdown/references/acceptance.md) — six independent gates and regression method.
-- [The skill itself](skills/human-first-technical-markdown/SKILL.md) — the portable agent instructions.
+Choose a subject that interests you. The skill's charter defines the method; the other rooms show how it works, what inspired it and how to evaluate it.
 
-## Work on this publication
+| Explore | What you will find |
+| --- | --- |
+| [Illustrated workshop: The drawing and the window](docs/the-drawing-and-the-window.md) | A visual explanation of SVG scaling, exact reference and an editable companion example |
+| [Illustrated workshop: Reading a counter](docs/reading-a-counter.md) | A small working telemetry lesson and an exercise |
+| [The design charter](skills/human-first-technical-markdown/references/charter.md) | The eight influences, two language registers and six independent quality dimensions |
+| [The source shelf](skills/human-first-technical-markdown/references/corpus-study.md) | Actual book editions, page references, observations and research limitations |
+| [The publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) | Art direction, prose, illustration and instructional design |
+| [The README lobby](skills/human-first-technical-markdown/references/readme-lobby.md) | GitHub presentation patterns, repository survey and renderer affordances |
+| [The acceptance protocol](skills/human-first-technical-markdown/references/acceptance.md) | How to judge the results and protect the method against regression |
 
-An earlier documentation experiment was the Rust/Qt port of guiHTOP. The revised [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) was verified on the upstream branch at the time of the experiment. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) differentiates build and live-platform evidence. Upstream inclusion is encouraging, but not a reader trial.
+## The idea behind the skill
 
-This repository is a specimen of its own method. [Contributor instructions](AGENTS.md) protect the agreed requirements from gradual erosion. The research revision still needs comparative agent trials and independent review of the rendered aesthetic. Earlier versions remain in git history.
+The books we remember did more than convey information. They made unfamiliar subjects inviting. A thoughtful illustration drew the eye; an unexpected detail rewarded curiosity; a worked example made a new concept tangible. Their authors gave readers both a route to understanding and a book to consult later.
 
-*The reader's ability to understand, act and return matters. So does the desire to open the book in the first place.*
+Eight influences make up the method: **Sams Teach Yourself**, **For Dummies**, **The Complete Idiot's Guide**, **Oxford Very Short Introductions**, **DK Big Ideas Simply Explained**, **O'Reilly**, **The Missing Manual**, and the **Feynman technique**. They contribute distinct strengths. The charter explains each one, including aesthetic qualities and why they matter.
+
+The two language registers sit alongside this synthesis: controlled technical language where precise instructions and conditions matter, natural explanatory language where understanding, context and curiosity matter. Beauty is a deliverable in its own right. Technical fidelity, intellectual quality, pedagogy, aesthetics, editorial character and navigation are all independently assessed.
+
+## Where the project stands
+
+The original experiment was the Rust/Qt port of guiHTOP. The revised [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) appeared unchanged upstream at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) distinguishes build evidence from live-platform evidence. This is encouraging historical adoption, not a reader trial.
+
+This repository is a specimen of its own method. The [skill instructions](skills/human-first-technical-markdown/SKILL.md) and [contributor instructions](AGENTS.md) preserve its purpose. This revision is a candidate for review, not a validated benchmark. Actual hosted visual review and comparative agent trials are outstanding; a distribution license has not yet been selected.
+
+---
+
+*Technical knowledge should be worth opening a book for.*
