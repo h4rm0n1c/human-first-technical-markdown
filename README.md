@@ -55,6 +55,7 @@ Choose a subject that interests you. The skill's charter defines the method; the
 | [The source shelf](skills/human-first-technical-markdown/references/corpus-study.md) | Actual book editions, page references, observations and research limitations |
 | [The publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) | Art direction, prose, illustration and instructional design |
 | [The README lobby](skills/human-first-technical-markdown/references/readme-lobby.md) | GitHub presentation patterns, repository survey and renderer affordances |
+| [Art direction](docs/art-direction.md) | The visual identity and illustration conventions used in this repository |
 | [The acceptance protocol](skills/human-first-technical-markdown/references/acceptance.md) | How to judge the results and protect the method against regression |
 
 ## The idea behind the skill

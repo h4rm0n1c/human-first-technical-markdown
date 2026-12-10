@@ -1,6 +1,6 @@
 # The drawing and the window
 
-*Illustrated workshop · Coordinates and aspect ratio*
+*Workshop 01 · Coordinates and aspect ratio*
 
 [Back to the reading room](../README.md) · [Try it](#try-it) · [The mechanism](#the-mechanism) · [Exact reference](#exact-reference) · [Workshop](#workshop)
 
@@ -8,7 +8,7 @@ A square drawing arrives on a rectangular screen. You have three perfectly reaso
 
 SVG makes that choice explicit. The useful distinction is between **the drawing's coordinate system** and **the window in which it appears**.
 
-![Three differently fitted views of a two concentric circles in a rectangular viewport. The meet view keeps the circle round with space at each side; slice clips top and bottom; none stretches the circle into an ellipse.](../assets/viewport-comparison.svg)
+![Three differently fitted views of two concentric circles in a rectangular viewport. The meet view keeps the circle round with space at each side; slice clips top and bottom; none stretches the circle into an ellipse.](../assets/viewport-comparison.svg)
 
 *Figure 1. The artwork has not changed. Only the transformation from its coordinates into the viewport has changed.*
 

@@ -1,6 +1,6 @@
 # Reading a counter
 
-*Workshop 01 · A small lesson in telemetry*
+*Workshop 02 · A small lesson in telemetry*
 
 [Home](../README.md) · [Try the example](#try-it) · [Under the hood](#under-the-hood) · [Reference](#reference) · [Workshop](#workshop)
 
