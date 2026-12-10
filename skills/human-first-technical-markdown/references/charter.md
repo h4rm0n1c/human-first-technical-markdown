@@ -1,32 +1,30 @@
 # Design charter
 
-*Confirmed foundation · 10 December 2026*
+*User-confirmed foundations · 10 December 2026*
 
-The objective is a technical publishing skill. Recreate the pleasure, intellectual depth, practical teaching and visual craft of excellent technical books in modern Markdown, with the texture and expressive conventions of GitHub. High information density with low cognitive friction; beauty is independently valuable.
+The aim is a technical publishing skill: intellectual depth, practical capability, editorial warmth, visual craft and pleasure in reading. High information density with low cognitive friction. Beauty is a deliverable, not merely a consequence of clarity.
 
-| Canonical influence | What to take, and why | Aesthetic contribution |
+| Canonical influence | What and why | Visual character |
 | --- | --- | --- |
-| Sams Teach Yourself | Attainable progression, worked examples, terminology, Q&A and workshops; develop independent capability. | Recognisable lesson identity, dramatic openers, margin landmarks and annotated figures. |
-| For Dummies | Friendly authority, humour, reader assumptions, misconceptions and nonlinear reference; remove intimidation, not substance. | Playful illustrations, expressive typography and recognisable semantic icons. |
-| The Complete Idiot's Guide | Questions, context, prerequisites and explicit explanations; bridge gaps in knowledge. | Inviting composition and visually differentiated facts, definitions and asides. |
-| Oxford Very Short Introductions | Intellectual selection, sustained critical argument, synthesis, history and further reading; respect the reader. | Understated sophistication, proportion, refined typography and space. |
-| DK Big Ideas Simply Explained | Show conceptual relationships, comparisons and causality; make abstractions visible. | Bold art direction, colour, illustrated spreads and visual storytelling. |
-| O'Reilly | Engineering authority, exact reference, realistic examples and alternatives; retain precision. | Illustrated identity, measured composition and readable technical density. |
-| The Missing Manual | Operational knowledge, practical traps, alternate routes and depth for different readers; teach mastery. | Polished annotated screenshots, insets and editorial rhythm. |
-| Feynman technique | Explain mechanisms, find gaps, return to evidence, reconstruct and test transfer; avoid hollow paraphrase. | Conceptual elegance, not a particular publisher or layout. |
+| Sams Teach Yourself | Attainable progression, examples, Q&A, terminology and workshops develop independent competence. | Recurring lesson identity, chapter openers, annotated figures and margin landmarks. |
+| For Dummies | Friendly authority, humour, assumptions and misconceptions remove intimidation without deleting substance. | Playful illustrations, expressive typography, recognisable symbols. |
+| The Complete Idiot's Guide | Questions, context, prerequisites and practical explanation bridge knowledge gaps. | Distinct section treatments and differentiated definitions, facts and asides. |
+| Oxford Very Short Introductions | Intellectual selection, synthesis, historical context, sustained argument and further reading respect readers. | Proportion, restraint, refined typography and space. |
+| DK Big Ideas Simply Explained | Show conceptual relationships, causal sequences and comparisons to make abstractions visible. | Bold colour, varied composition, illustrated visual storytelling. |
+| O'Reilly | Realistic examples, engineering detail, alternatives and exact reference establish technical authority. | Subject-specific identity, purposeful figures and readable technical density. |
+| The Missing Manual | Overlooked operational insight, traps, alternate routes and expertise-specific material teach mastery. | Polished annotated screenshots, insets and editorial rhythm. |
+| Feynman technique | Explain, locate gaps, revisit evidence, reconstruct and test transfer rather than paraphrasing labels. | Conceptual elegance; an explanatory method, not a book design system. |
 
-ASD-STE100 is supporting language discipline, Markdown/GitHub are the media, and [Awesome README](https://github.com/matiassingers/awesome-readme) and other repository research describe implementation opportunities. They do not replace the eight canonical influences. See [source evidence](sources.md).
+ASD-STE100 supports language precision; Markdown/GitHub are the medium; [Awesome README](https://github.com/matiassingers/awesome-readme) and related repositories provide implementation research. They cannot replace the eight canonical influences. See [sources](sources.md).
 
-Two complementary registers: controlled technical language for exact actions, conditions, warnings and contracts; natural explanatory prose for curiosity, reasoning, context and discovery.
+Two complementary registers: controlled technical language for exact actions, contracts, conditions and safety; natural explanatory language for sustained reasoning, curiosity, context and discovery.
 
-Six non-compensating dimensions: technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability. Evaluate them independently at the appropriate scale. A readable but unattractive substantial publication fails the aesthetic gate. Beauty without substance fails the others. References and traceable primary evidence are essential.
+Six independent dimensions: technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability. Each matters. A substantial publication that is accurate but unattractive fails aesthetically; beauty cannot compensate for missing truth. Preserve evidence, technical nuance and clickable references.
 
-Aesthetics encompasses macro-composition and fine-grained visual character. The README is a lobby, not the entire manual. It should feel like a well-crafted repository, not simply a book excerpt; its small details may be ornamental, navigational or informative. Preserve the project's distinctive identity, not a universal house style.
+The README is the lobby, not the whole publication. Compose a recognisable project-specific identity at the scale of the page and the smaller native repository details. Graphics deserve independent design, rendering, criticism and refinement; first-pass source correctness is not visual approval.
 
-## Regeneration contract
+## Research method
 
-Each specimen defect is a diagnostic of the method. Decide whether guidance was missing, poorly applied or blocked by evidence or medium constraints. Improve the method, not just the showcase.
+Feedback on the skill's specimen identifies potential capability deficiencies. Diagnose whether guidance was missing, poorly applied, unsupported by evidence or constrained by the medium. For each research edition synthesize the accumulated knowledge into a fresh complete authored repository tree, rather than bolting on prompt patches. Keep the source ledger, technical contracts and successful art deliberately; earlier branches preserve obsolete wording. Do not rewrite prior branches or merge main without approval. Ordinary minor edits to other repositories do not require whole-project regeneration.
 
-For each research edition, regenerate the complete authored repository in a new tree from the sum of the accumulated knowledge. Do not grow a prompt by repeatedly appending fixes. Preserve the charter's substance, verified source record, technical contracts and successful design decisions rather than obsolete wording. Keep old branches as comparison evidence; do not alter main without approval. No source books or protected page art may be redistributed.
-
-Fresh synthesis is the user's chosen research method, not a demonstrated comparative result for this skill. Use the [review protocol](review.md) to test it. Scale ordinary edits in unrelated repositories to their actual scope.
+The fresh-generation method reflects the user's prompt research, not yet a comparative result for this skill. Apply the [review protocol](review.md). Do not redistribute the supplied books, copy protected artwork or claim unavailable evidence.

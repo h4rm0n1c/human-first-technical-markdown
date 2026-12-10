@@ -1,11 +1,13 @@
-# Art direction · Edition 07
+# Art direction · Edition 08
 
-The reading room is an illustrated independent technical publication inside a recognisable GitHub project. The broad design uses the previously established and user-favoured editorial graphics: warm paper, ink blue, teal, oxidised red and amber. The covers, masthead and teaching diagrams remain source SVGs.
+The reading room combines an independent technical publisher's editorial identity with the fine-grained texture of a GitHub repository. Warm paper, ink blue, teal, oxidised red and amber unify the already established masthead, covers and explanatory plates. Those seven SVGs were intentionally retained unchanged.
 
-The small-scale design makes the GitHub medium visible. Three compact custom badges use that same palette and link to actual format, installation and edition status. A fourth, live stars badge uses Shields.io and links to real repository metadata; it may be cached or temporarily unavailable. The feature icons, centred quick links, restrained collapsible sections, chapter folios and colophon support the same identity. The visual hierarchy should not become a badge wall. The mark at the bottom is original decorative art.
+The v7 micrographics were a first design. A local CairoSVG proof at their intended sizes showed that its decorative badge glyphs could appear as missing-character boxes in that renderer. The five icons also differed in optical weight; the discovery mark read ambiguously, and the footer was abstract rather than related to the editorial theme.
 
-The three covers lead to actual chapters or the field guide. All essential instructions and destinations remain available as native text. No source book illustrations or publisher trade dress were copied. The examples distinguish synthetic values from evidence.
+Edition 08 uses 20-pixel-high rounded badge segments, centred labels without special glyph dependencies, and a shared 24-unit icon grid with simplified silhouettes, navy outlines, restrained accents and a paper medallion. The colophon uses a small open-book motif. Native GitHub metadata remains a separate linked Shields.io badge, whose availability and freshness depend on that service.
 
-The visual choices are a specimen of the method, not a mandatory aesthetic for other repositories. The retained graphics are deliberate continuity; this edition regenerates the prose and integrates a new small-scale design, rather than replacing the successful visual language for the sake of novelty. Inspect the real hosted page and seek human judgement before declaring it accepted.
+The v7 and v8 custom assets were rendered locally with CairoSVG on white and GitHub-like dark backgrounds; badges at native height, icons at 25 pixels and the colophon at 400 pixels. The comparison was visually inspected. This is a local raster proof, not a browser-hosted page test. The old symbol issue was observed in that renderer; it is not proof of a universal GitHub failure.
+
+The illustrations and covers are original, editable SVG; diagrams are conceptual or synthetic as labelled. Essential facts and destinations are also available as text. No publisher artwork is copied. The artwork establishes this project's identity, not a template for every repository.
 
 [Return to the reading room](../README.md#reading-room).

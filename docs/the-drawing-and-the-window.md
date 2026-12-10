@@ -1,18 +1,18 @@
 # The drawing and the window
 
-<p><sub>WORKSHOP 01 &nbsp; / &nbsp; SVG COORDINATES</sub></p>
+<p><sub>WORKSHOP 01 / SVG COORDINATES</sub></p>
 
-[← Reading room](../README.md#reading-room) · [Try it](#try-it) · [Mechanism](#mechanism) · [Reference](#reference)
+[← Reading room](../README.md#reading-room) · [Try it](#try-it) · [The mechanism](#the-mechanism) · [Reference](#reference)
 
-A square drawing arrives in a rectangular window. SVG has to choose between fitting the whole drawing, filling the window without distorting its proportions, or stretching the drawing to occupy the available space. These are choices about a mapping between two coordinate systems, not about changing the original paths.
+A square drawing meets a wide window. To display it, SVG can preserve its shape and show everything, preserve its shape and fill the window, or stretch it in each direction. The original drawing is the same in every case; the mapping between two coordinate rectangles changes.
 
-![Meet fits a square drawing with space on either side; slice fills by cropping top and bottom; none stretches it.](../assets/viewport-comparison.svg)
+![Meet fits the full drawing; slice fills and crops above and below; none stretches.](../assets/viewport-comparison.svg)
 
-*Figure 1. The source drawing is unchanged; only its transform into the viewport changes.*
+*Figure 1. Three transformations of the same drawing.*
 
 ## Try it
 
-Open [window.svg](../examples/window.svg) in a browser that supports SVG, or save this listing as an SVG file.
+Open [window.svg](../examples/window.svg) in an SVG-capable browser, or save this complete listing as an SVG file:
 
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg"
@@ -25,47 +25,47 @@ Open [window.svg](../examples/window.svg) in a browser that supports SVG, or sav
 </svg>
 ```
 
-The 100 × 100 coordinate rectangle is expected to occupy 120 × 120 CSS pixels, centred in a 240 × 120 viewport. The circle remains round. Change `meet` to `slice` and reload the SVG. Now the transformed viewBox covers 240 × 240 pixels: 60 pixels extend beyond the top and 60 beyond the bottom. These results are calculated from the specification, not observations from your browser.
+The transformed viewBox should be 120 × 120 CSS pixels, centred in the 240 × 120 viewport. Change `meet` to `slice` and reload. The viewBox now covers 240 × 240 pixels, extending 60 pixels above and below. These predictions follow the specification; they are not browser measurements.
 
 > [!TIP]
-> When artwork seems distorted, inspect the viewBox, viewport and preserveAspectRatio before modifying the paths.
+> Inspect the viewBox, viewport and preserveAspectRatio before changing paths to fix an apparent distortion.
 
-## Mechanism
+## The mechanism
 
-The horizontal scale needed to fill the window is 240/100 = 2.4; the vertical scale is 120/100 = 1.2. Keeping the original shape requires a common scale. Choose the smaller to fit everything, the larger to fill the window, or both independently to stretch.
+A 100-unit span must map to 240 pixels horizontally and 120 vertically. The candidate scale factors are 2.4 and 1.2. To keep the drawing's proportions, choose a common scale: the smaller fits everything, the larger fills the window. With `none`, use both factors independently.
 
-Alignment determines the translation. `xMidYMid` centres the scaled rectangle in both directions. The [normative SVG 2 algorithm](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform) gives the exact transformation. Remember two rectangles, a scale and a translation rather than memorising three keywords in isolation.
+Alignment sets the translation. `xMidYMid` centres the scaled rectangle in both directions. For the full algorithm, see the [SVG 2 specification](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform).
 
 ## Reference
 
 For this zero-origin viewBox with positive dimensions:
 
-| Setting | Scale (x, y) | Transformed bounds; offset |
+| Setting | Scale (x, y) | Transformed viewBox; offset |
 | --- | --- | --- |
 | `xMidYMid meet` | 1.2, 1.2 | 120 × 120; (60, 0) |
 | `xMidYMid slice` | 2.4, 2.4 | 240 × 240; (0, −60) |
 | `none` | 2.4, 1.2 | 240 × 120; (0, 0) |
 
-Bounds describe the viewBox, not the circle's painted extent. Visible overflow also depends on clipping and CSS.
+These bounds are the transformed coordinate rectangle, not the circle's painted extent. Actual overflow visibility also depends on viewport clipping and CSS.
 
 <details>
-<summary><strong>Under the surface: a nonzero origin</strong></summary>
+<summary><strong>Under the surface: nonzero origins</strong></summary>
 
-A viewBox beginning away from (0, 0) requires additional translation. Alignment places the scaled rectangle rather than its original unscaled coordinate origin. Follow the full normative algorithm when implementing a renderer.
+A nonzero viewBox minimum changes the required translation. Alignment positions the scaled rectangle, not the original coordinates. Follow the normative transformation algorithm when implementing a renderer.
 
 </details>
 
 ## Experiment
 
-Set width to 120 and height to 240. Predict the scale and spare space for meet, then compare slice and none.
+Swap the width and height to 120 × 240. Predict which direction contains spare space with meet before reloading. Then compare slice and none.
 
 <details>
 <summary>Check your prediction</summary>
 
-Meet uses 1.2 on both axes and leaves 60 pixels at top and bottom. Slice uses 2.4 and extends 60 pixels past each side. None uses 1.2 horizontally and 2.4 vertically. The orientation changes; the mapping principle does not.
+Meet uses scale 1.2 and leaves 60 pixels above and below. Slice uses 2.4, extending 60 pixels to either side. None uses 1.2 horizontally and 2.4 vertically.
 
 </details>
 
-**Further reading:** [SVG 2 — coordinate systems, transformations and units](https://www.w3.org/TR/SVG/coords.html). Figure 1 is original conceptual art, not a screenshot.
+**Further reading:** [SVG 2 — coordinate systems and units](https://www.w3.org/TR/SVG/coords.html). Figure 1 is original conceptual art, not a screenshot.
 
 <p align="center"><sub><a href="../README.md#reading-room">READING ROOM</a> · <a href="reading-a-counter.md">NEXT / TELEMETRY →</a></sub></p>

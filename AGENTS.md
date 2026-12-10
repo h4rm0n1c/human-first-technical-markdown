@@ -1,9 +1,11 @@
-# Working on this publication
+# Developing the publication
 
-Read [the skill](skills/human-first-technical-markdown/SKILL.md), [charter](skills/human-first-technical-markdown/references/charter.md), [evidence](skills/human-first-technical-markdown/references/sources.md) and [review protocol](skills/human-first-technical-markdown/references/review.md).
+Read the portable [skill](skills/human-first-technical-markdown/SKILL.md), [charter](skills/human-first-technical-markdown/references/charter.md), [source ledger](skills/human-first-technical-markdown/references/sources.md) and [review protocol](skills/human-first-technical-markdown/references/review.md).
 
-Treat the repository as a diagnostic specimen of the skill. When the user finds a weakness, identify the cause: missing guidance, poor application, conflicting requirements, weak source evidence or renderer limitations. Do not compensate indefinitely with hand-polished README patches.
+User feedback on this repository is diagnostic evidence about the skill. Identify the underlying capability or application failure. Synthesize the accumulated requirements into a fresh skill and repository tree for each research edition, rather than appending prompts or manually decorating the previous specimen. Reauthor the publication; carry forward verified observations, technical contracts and successful assets deliberately. Earlier branches preserve the previous wordings and experiments. Do not merge or rewrite them without authorization.
 
-Each research edition is generated afresh from the accumulated requirements and observations. Construct a new repository tree, synthesise rather than append instructions, and preserve the factual source ledger, technical contracts and useful established art direction. Git history retains obsolete prose and earlier experiments. Keep main and previous research branches unchanged unless explicitly approved. Do not distribute supplied books, reproduce protected artwork, or invent a license or evidence.
+Design graphics as part of the publication, proof them at intended display size and revise from the rendered results. Keep evidence of checks and disclose limitations. A local preview is not GitHub-hosted verification; an authored specimen is not an independent agent trial.
 
-Evaluate the result on the six independent gates. Record manual factual corrections and unresolved defects. An authored specimen is not an independent trial; local preview is not actual GitHub rendering. See [contributing](CONTRIBUTING.md). The fresh-generation process concerns this research repository, not ordinary small edits in other projects.
+Respect the eight canonical influences, two registers, six independent gates and traceable references. Keep the uploaded books private; do not reproduce their protected art or assign an unchosen license. The research regeneration contract does not require wholesale changes to unrelated repositories.
+
+[Feedback and contributions](CONTRIBUTING.md).

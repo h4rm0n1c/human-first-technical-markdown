@@ -1,23 +1,22 @@
 # Review the publication
 
-Use the six independent gates. Record pass, fail, not applicable (with reason) or unverified, and the evidence. No averaging away a weakness.
+Evaluate independent gates as pass, fail, not applicable with reason, or unverified. Do not average them into a score that hides a failure.
 
-| Gate | Test |
+| Gate | Evidence to inspect |
 | --- | --- |
-| Technical fidelity | Compare the fact inventory, exact conditions, commands, outcomes, references and uncertainty to primary evidence. Execute safe examples. |
-| Intellectual quality | Explain the mechanism without empty labels; predict a novel case and retain exceptions. |
-| Pedagogical quality | Follow a plausible reader from prerequisites to a checked result, recovery and transfer. |
-| Aesthetic quality | Inspect the actual rendered opening and interior sequence. Judge visual identity, colour, typography, composition, space, rhythm, small-scale finish, beauty and memorability independently of utility. Check narrow/normal and light/dark. |
-| Editorial character | Read sustained prose for a knowledgeable, curious, humane, distinctive voice; no fabricated experience or mechanical filler. |
-| Navigability | Follow first-use, exact lookup, deeper learning and contribution routes; verify anchors, links and the first useful action. |
+| Technical fidelity | Source inventory, exact conditions, version scope, commands, examples, risks, uncertainty and references. Execute safe tests where possible. |
+| Intellectual quality | Mechanism, consequences, exceptions and predictions in a novel case. No empty labels or misleading analogies. |
+| Pedagogical quality | Prerequisites, first useful action, observable outcome, recovery and transfer. |
+| Aesthetic quality | Rendered opening, interior sequence, reference and asset family. Beauty, character, composition, typography, colour, rhythm, optical finish, actual-size legibility and theme/width behavior. Human judgement remains essential. |
+| Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
+| Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
-For a README, also inspect the repository furniture. Does the opening look like a carefully designed GitHub project rather than a generic paper pasted into Markdown? Is the mix of small badges, links, marks, headings, examples or other details native to the project and coherent with its art direction? Does each factual indicator link to real evidence? Check both a text-only path and hosted rendering. Do not count badges or images to certify aesthetic quality.
+For a substantial new visual system inspect the first render and the refined render; record defects and remedies. Check native display sizes rather than only magnified artwork. Include related assets in a common proof and test theme contrast, fallback, alignment and clipping. Distinguish visual proof, factual figure validation and actual hosted-page review. A local SVG proof does not prove GitHub HTML layout or user preference. Review the lobby's large composition and its native small details together.
 
-## Recursive research procedure
+## Research iterations
 
-1. Record the specimen defect and user judgement. Identify the affected dimensions and investigate the cause rather than reflexively adding a rule.
-2. Consolidate the evidence and requirements, then regenerate the whole authored repository. Retain the factual ledger and successful visual/technical decisions. Old editions remain in Git history.
-3. Review the new specimen. Document any manual correction separately; do not hide shortcomings of the skill behind hand polishing.
-4. Compare previous and new skills using identical frozen input, agent/model/settings and evidence: a README, conceptual chapter, engineering review and reference/procedure. Preserve outputs, blind labels where practical, test facts and examples and have readers evaluate the six gates independently.
+Record the user's observed defect and the underlying hypothesis: missing guidance, poor application, conflicting requirements, incomplete evidence or renderer limits. Regenerate the authored repository from the combined knowledge in a new branch; preserve factual research and intentional successful design. Record manual corrections transparently.
 
-Edition 07 is an authored specimen, not an independent trial. Actual hosted light/dark/narrow inspection, human aesthetic acceptance and cross-agent comparisons remain outstanding. Do not infer those from source checks. The [charter](charter.md) governs revisions.
+To compare skills, freeze the input, agent/model/settings and evidence. Test a substantial README, conceptual lesson, engineering review and exact reference/procedure with both versions. Preserve outputs, blind labels when possible, compare factual inventories, run safe tests, render publications and gather human judgement independently for all six gates. Do not claim performance improvement merely from shorter prompts or better self-authored examples.
+
+Edition 08 includes local actual-size graphic proofs, not independent agent or human trials. Hosted light/dark/narrow review remains open. Consult [art direction](../../../docs/art-direction.md) in the distribution repository for this specimen's local proofing notes; the portable skill does not require that file for normal use.

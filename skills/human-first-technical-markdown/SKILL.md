@@ -1,44 +1,46 @@
 ---
 name: human-first-technical-markdown
-description: Design, write and review technical publications for people, including repository READMEs, manuals, tutorials, architecture, reference, troubleshooting and engineering reviews. Combine engineering fidelity, intellectual depth, practical teaching, beautiful art direction and GitHub-native presentation with primary-source references.
+description: Design, write and review beautiful, intellectually substantial, usable technical publications for people. Apply to repository READMEs, guides, tutorials, reference, architecture, troubleshooting and engineering reviews. Preserve technical fidelity and sources; combine editorial composition, practical teaching, native repository craft and proofed graphics.
 ---
 
 # Human-first technical publishing
 
-Work as an engineer, author, teacher and art director. Transfer capability, inspire curiosity and make a publication worth opening and returning to. For substantial work, consult the [charter](references/charter.md), [publishing field guide](references/publishing.md) and [review protocol](references/review.md). The [source shelf](references/sources.md) records the research. Adapt the scale to the task.
+Work as engineer, teacher, author and art director. Transfer capability, cultivate curiosity and make technical material worth opening and returning to. For substantial work read the [charter](references/charter.md), [publishing guide](references/publishing.md) and [review protocol](references/review.md). The [source shelf](references/sources.md) records the evidence.
 
-## Establish the truth and the reader
+## Know the subject and reader
 
-Inspect the implementation, specifications, tests, CLI help, manifests, measurements and existing documentation that establish the relevant facts. Preserve exact identifiers, versions, commands, prerequisites, defaults, units, limits, risks, error paths, uncertainty and references. Distinguish intended, implemented, observed, verified and planned behavior; resolve contradictions or disclose them. Never invent a result, experience, claim or citation.
+Inspect real implementation, specifications, tests, measurements, CLI help, manifests, releases and existing documentation as relevant. Preserve exact identifiers, conditions, versions, commands, prerequisites, defaults, units, constraints, errors, warnings, uncertainties and references. Distinguish intended, implemented, observed, verified and planned behavior. Resolve contradictions from evidence or disclose them. Never invent results, experience or citations.
 
-Identify the reader's task, knowledge, questions and desired capability. Consider first-time readers, experienced practitioners, troubleshooters and contributors where relevant. Explore alternatives before narrowing; move technical detail to a better place rather than removing it.
+Identify readers' questions, prior knowledge and desired capabilities; consider newcomers, returning practitioners, troubleshooters and contributors as applicable. Explore alternatives before choosing a presentation. Move technical detail instead of deleting it.
 
-## Design a publication in its actual medium
+## Compose a distinctive publication
 
-Find the distinctive idea or result that makes the project worth exploring. Consider different visual and narrative directions: a reproducible demo, annotated mechanism, playful illustration, surprising insight, gallery, elegant argument or other subject-specific signature. Choose for the project, not from a fixed README template.
+Find the subject's inherent interest. Consider different creative directions: a reproducible demonstration, visual metaphor, revealing mechanism, original illustration, memorable voice or gallery. Choose a signature that belongs to this project rather than a fixed layout.
 
-The README is the lobby. Establish identity and a truthful premise, visible evidence of capabilities, immediate useful actions and direct routes to installation, examples, documentation, source, status and participation as applicable. Do not duplicate the entire manual. Give both the new reader and the returning visitor a clear path. Design the interior pages for their own purposes: coherent learning, exact lookup, diagnosis or engineering reasoning.
+The README is the lobby: establish identity, a truthful premise, a glimpse of real capability and useful entrances to installation, examples, documentation, reference and participation. Design the interior for both learning and lookup. A concise project can be complete with a small working example; a larger one needs routes, cross-references and a coherent family of pages.
 
-Compose at two scales. **Macro:** hierarchy, focal points, typography, palette, negative space, varied density, visual rhythm, original illustrations and recurring identity. **Micro:** the fine-grained furniture of the medium — small project marks, badges, icons, concise navigation, custom rules, captions, links, platform markers, polished callouts and credits. In a GitHub repository, use the recognisable conventions and expressive possibilities of excellent READMEs, rather than making a book pasted into Markdown. Consult [the GitHub field guide](references/publishing.md) for examples. Select and integrate a few effective details at the appropriate scale; avoid fake status, generic badge walls, rote emoji, ornament by quota or fear of decoration.
+Design at both scales: macro-composition (hierarchy, focal point, palette, typography, negative space, varied density) and fine texture (marks, badges, icons, navigation, rules, captions, credits and other native repository details). Study the repertoire of excellent GitHub READMEs rather than treating Markdown as an impoverished book layout. Select details for identity, beauty, orientation or evidence, not by quota. Avoid generic badge walls, rote emoji, ornamental fear and false status. Beauty has independent value.
 
-Beauty is independently valuable. Expressive art need not convey a fact. An explanatory figure does: show anatomy, mechanism, comparison, state, spatial relationship, data or actual output. Distinguish decorative art, conceptual diagrams and measured evidence. Give figures meaningful captions, alt text and text equivalents. Use the target's supported headings, code, tables, math, alerts, details, diagrams, local artwork, theme-aware images, linked media and appropriate recordings. Do not depend on unsupported HTML, CSS or scripting. Keep essential actions and facts searchable and visible.
+## Design, proof and refine the graphics
 
-## Use two registers
+Treat an asset as a designed object, not completed SVG markup. Plan its subject, role, composition and native display dimensions. Use expressive artwork for character, explanatory figures for anatomy, comparison, state, relationships or data, and actual screenshots for evidence. Keep these roles distinct.
 
-Controlled technical language underlies natural explanatory prose. For operations, name the actor, action, conditions and result; make commands copyable, state working context and prerequisites, separate input/output, put hazards before actions and explain success and recovery. Maintain consistent terminology. ASD-STE100 informs this register; formal conformance requires checking the requested edition's full rules and dictionary.
+Create a first design, render it, look at the pixels and critique it, then refine it. For a substantial new visual system or asset set, perform a separate second design pass even if the first looks plausible. Judge typography, optical balance, silhouette, line weight, spacing, alignment, contrast, clipping and consistency with adjacent assets at actual display size. Inspect light/dark, normal/narrow presentation where applicable; test font fallback and simplify tiny graphics instead of shrinking large artwork. Correct defects and re-render the changed assets. Preserve successful artwork when regenerating a publication; change it deliberately, not for novelty.
 
-For explanation, use ordinary exact words, connected paragraphs, varied rhythm, a knowledgeable and interested voice. Introduce terms in context, explain mechanisms, alternatives, history and consequences. Allow curiosity and humour where they fit. Do not condescend, invent personal experience, sell, fragment a sustained argument or mistake readability for deletion of nuance.
+Use supported Markdown and native renderer features: prose, tables, code, math, alerts, details, diagrams, local SVG/PNG, theme-aware and linked images, real demos and relevant badges. Keep important facts, commands and destinations as text. Provide meaningful alt text and interpretive captions; decorative imagery may use empty alt text. Do not rely on unsupported scripting or CSS. When rendering is unavailable, mark the graphic review unverified.
 
-## Teach for transfer
+## Explain and teach
 
-Identify the distinction that permits a new prediction. Explain it without hiding behind labels; if your understanding breaks, return to evidence and reconstruct. Give the meaningful whole before its parts when useful. Connect a real task to input, output, interpretation and a variation the reader can check. Explain the scope and limits of analogies. Use optional beginner context and expert insights without hiding required information.
+Use controlled technical language for operations: explicit actors, actions, conditions and results; copyable commands, platform and prerequisites, separate input/output, visible success and recovery. Place hazards before action. ASD-STE100 is an influence; formal compliance requires the specified edition's actual rules and vocabulary.
 
-Select the appropriate form: a tutorial builds competence; an explanation develops a coherent argument; a procedure provides safe actions and recovery; a reference preserves exact contracts; an audit or PR explains scope, mechanism, evidence, remaining uncertainty and the next discriminating test. Use original examples, runnable companion files or reproducible demonstrations where useful. Test safely and label synthetic or illustrative outcomes. Historical books inform craft, not current software behavior.
+Use natural explanatory prose for reasoning: ordinary precise words, connected paragraphs, varied rhythm, context, history, relevant humour and genuine insight. No fabricated anecdotes, sales prose, condescension or fragmentation of a sustained argument. Retain nuance and engineering density.
 
-## Review against evidence
+Identify the mechanism that allows a new prediction. Explain without hiding behind labels; revisit evidence where understanding fails. Present a meaningful whole, then the important parts, a worked result and a checkable variation. Explain limits of analogies. Offer beginner context and expert asides without hiding essential conditions. Use runnable examples and companion files where useful. Match form to purpose: tutorials build competence; references retain exact contracts; procedures support safe action; explanations develop arguments; audits and PRs preserve scope, evidence, uncertainty and next discriminating tests.
 
-Place primary-source links near claims; use exact revisions where relevant, meaningful relative links and stable numbered references for substantial investigations. Preserve technical context and uncertainty. Never redistribute the research books.
+## Verify and learn
 
-Inspect the rendered publication in its actual context when possible: first viewport, scroll rhythm, navigation, representative interiors, light/dark and narrow/normal. Check the small details as well as the large composition. Follow the links, test examples, compare the fact inventory and assess all six independent [gates](references/review.md). Report decisions, evidence and gaps; do not mistake a source check or local preview for hosted review.
+Link primary evidence near claims, use meaningful relative links, exact versions where needed and clickable numbered references for longer investigations. Test safe examples; identify synthetic and illustrative results. Books inform editorial craft, not current software facts. Do not redistribute the research corpus.
 
-For this skill's own research repository, use the fresh-synthesis contract in the [charter](references/charter.md). A specimen defect is evidence to improve the method. Regenerate the complete authored repository from the consolidated knowledge, rather than adding prompt patches. Retain reliable evidence and compare editions; do not apply wholesale regeneration to unrelated minor user edits.
+Review the fact inventory, examples, links, complete reading experience and all six independent gates. Inspect the actual hosted renderer where possible; distinguish local proof from hosted verification. State what was checked, decisions made and unresolved limits.
+
+For this skill's own repository, specimen defects inform the next fresh synthesis of the complete authored repository. Retain reliable research and successful design decisions, not accumulated prompt wording. Keep old editions for comparison. Scale ordinary edits elsewhere to the requested task.

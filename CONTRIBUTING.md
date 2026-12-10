@@ -1,9 +1,7 @@
-# Reviewing the reading room
+# Contributing to the reading room
 
-The most useful feedback identifies a specific problem in a publication: a missed fact, a weak explanation, an awkward reading route, an unattractive passage or a repository detail that feels out of place.
+Useful feedback identifies where a publication loses something: a technical qualification, a reader's route, an intelligible mechanism, its visual character or the pleasure of exploration.
 
-When filing an [issue](https://github.com/h4rm0n1c/human-first-technical-markdown/issues), link the edition and page, describe what you observed, and explain the change in reader experience you would expect. Screenshots of rendered pages, exact source references and reproducible examples are particularly useful. Do not upload copyrighted source books.
+Use [Issues](https://github.com/h4rm0n1c/human-first-technical-markdown/issues) to identify the edition, page or asset, what you saw, and the effect on the reader. For graphics, a screenshot at actual display size in the affected theme or renderer is more useful than a description of the source code. Link the relevant evidence. Keep supplied books and private material out of public reports.
 
-For a proposed research revision, follow [AGENTS.md](AGENTS.md) and the [review protocol](skills/human-first-technical-markdown/references/review.md). Preserve the agreed intellectual and aesthetic foundations; do not mistake a better-looking specimen for proof of a better general-purpose skill. Earlier branches are the comparison record.
-
-A distribution license has not yet been chosen. This page does not establish additional contribution or distribution rights.
+A research edition follows [AGENTS.md](AGENTS.md) and the [review protocol](skills/human-first-technical-markdown/references/review.md). Improve the method, not only the specimen; preserve the charter and retain earlier editions for comparison. Separate evidence-based corrections from independent trials. A distribution license remains undecided; this contribution guide grants no additional rights.

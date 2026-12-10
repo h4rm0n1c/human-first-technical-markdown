@@ -1,4 +1,4 @@
-"""Average rates from synthetic cumulative byte counts."""
+"""Calculate average rates from fixed synthetic observations."""
 
 def rate(before, after, seconds):
     if seconds <= 0 or after < before:
@@ -7,14 +7,16 @@ def rate(before, after, seconds):
 
 
 if __name__ == "__main__":
-    for label, before, after, seconds in (
+    cases = (
         ("normal", 1000, 1600, 2),
         ("idle", 1600, 1600, 2),
         ("reset or wrap", 1600, 100, 2),
         ("no elapsed time", 100, 200, 0),
-    ):
+    )
+    for label, before, after, seconds in cases:
         value = rate(before, after, seconds)
-        print(f"{label:16} " + ("unknown" if value is None else f"{value:g} B/s"))
+        display = "unknown" if value is None else f"{value:g} B/s"
+        print(f"{label:16} {display}")
     assert rate(1000, 1600, 2) == 300
     assert rate(1600, 1600, 2) == 0
     assert rate(1600, 100, 2) is None
