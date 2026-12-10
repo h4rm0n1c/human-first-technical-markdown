@@ -2,82 +2,70 @@
 
 *Workshop 01 · Coordinates and aspect ratio*
 
-[Back to the reading room](../README.md) · [Try it](#try-it) · [The mechanism](#the-mechanism) · [Exact reference](#exact-reference) · [Workshop](#workshop)
+[Reading room](../README.md#the-reading-room) · [Try it](#try-it) · [The transform](#the-transform) · [Reference](#reference)
 
-A square drawing arrives on a rectangular screen. You have three perfectly reasonable desires: keep the whole drawing visible, fill the available area, or use every pixel without leaving any gaps. You cannot satisfy all three without compromise.
+A square illustration arrives in a window twice as wide as it is tall. You can keep its proportions, fill the window, or make sure every part of the drawing is visible — but not necessarily all three. SVG exposes the decision rather than making it for you.
 
-SVG makes that choice explicit. The useful distinction is between **the drawing's coordinate system** and **the window in which it appears**.
+The crucial distinction is between the coordinate rectangle in which the artwork was drawn and the viewport where it appears.
 
-![Three differently fitted views of two concentric circles in a rectangular viewport. The meet view keeps the circle round with space at each side; slice clips top and bottom; none stretches the circle into an ellipse.](../assets/viewport-comparison.svg)
+![Three 2:1 viewports contain a square design. Meet preserves the whole drawing with spare space, slice fills and clips, none stretches.](../assets/viewport-comparison.svg)
 
-*Figure 1. The artwork has not changed. Only the transformation from its coordinates into the viewport has changed.*
+*Figure 1. Same source coordinates, different transformations.*
 
 ## Try it
 
-Save the following as `window.svg`, or open the [companion SVG](../examples/window.svg) in a modern SVG-capable browser. This is an original self-contained example with no external dependencies.
+Open [window.svg](../examples/window.svg) in an SVG-capable browser, or save this complete example as a file.
 
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg"
      width="240" height="120"
      viewBox="0 0 100 100"
      preserveAspectRatio="xMidYMid meet">
-  <rect width="100" height="100" fill="#edf0e9"/>
-  <circle cx="50" cy="50" r="40" fill="#246a75"/>
-  <circle cx="50" cy="50" r="10" fill="#f5bd58"/>
+  <rect width="100" height="100" fill="#e2eee7"/>
+  <circle cx="50" cy="50" r="40" fill="#176c69"/>
+  <circle cx="50" cy="50" r="10" fill="#f4bd68"/>
 </svg>
 ```
 
-The square coordinate area occupies 120 by 120 CSS pixels, centred in the 240 by 120 viewport. Its circle remains round. Change only `meet` to `slice` and reopen the file. The drawing now fills the width, with part of the drawing outside the viewport. These are expected results derived from the specification, not a measurement of your browser.
+The transformed viewBox is 120 by 120 CSS pixels, centred in the 240 by 120 viewport. The circle remains round. Change `meet` to `slice` and reload. The artwork is now scaled to fill the width, with 60 pixels of the transformed viewBox beyond each of the top and bottom edges. These are expected results calculated from the specification, not observations from your browser.
 
 > [!TIP]
-> When an SVG looks distorted in a layout, inspect the outer dimensions and viewBox before editing the paths. The problem may be the transform, not the artwork.
+> If an SVG looks stretched, inspect its viewport, viewBox and preserveAspectRatio before editing the path geometry.
 
-## The mechanism
+## The transform
 
-The `viewBox` defines a rectangle in the drawing's user coordinates. The viewport defines the rectangle available for display. With our dimensions, a 100-unit horizontal span must fit 240 pixels; a 100-unit vertical span must fit 120. Those are scale factors of 2.4 and 1.2 respectively.
+A 100-unit span must fit 240 pixels horizontally and 120 vertically. The candidate scale factors are therefore 2.4 and 1.2. Maintaining the shape requires one common scale. The smaller one fits the whole rectangle; the larger one covers the viewport. Independent scaling uses both, changing the shape.
 
-To preserve the drawing's proportions, SVG must use the same scale factor for both axes. Which one?
+The alignment keywords determine where the transformed rectangle sits. `xMidYMid` centres it on both axes; `none` permits nonuniform scaling. That is the useful mental model: two rectangles, a scale and a translation. The [SVG 2 viewport transform algorithm](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform) specifies the exact rules.
 
-- With `meet`, use the smaller factor, 1.2. The complete drawing fits; 60 pixels remain at each side.
-- With `slice`, use the larger factor, 2.4. The drawing fills the width, but extends 60 pixels above and below the viewport.
-- With `none`, use both factors independently. The circle becomes an ellipse.
+## Reference
 
-The alignment keywords determine where the uniform scaling is placed. `xMidYMid` centres the transformed viewBox on both axes. The behaviour follows the transform algorithm in the [SVG 2 coordinate systems specification, §8.2](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform).
+For this zero-origin, positive-dimension viewBox:
 
-The point is not to memorise three words. It is to recognise two rectangles and a mapping between them. The same mental model helps when reasoning about video aspect ratio, image crops or viewport fit, though those APIs have their own semantics.
-
-## Exact reference
-
-For an outer SVG with a positive viewBox width and height and a positive viewport:
-
-| Setting | Scale | Result for this example |
+| Value | Scale (x, y) | Transformed viewBox and offset |
 | --- | --- | --- |
-| `xMidYMid meet` | min(240/100, 120/100) = 1.2 | Drawing bounds 120 × 120, offset (60, 0) |
-| `xMidYMid slice` | max(240/100, 120/100) = 2.4 | Drawing bounds 240 × 240, offset (0, −60) |
-| `none` | x = 2.4, y = 1.2 | Drawing bounds 240 × 120, offset (0, 0) |
+| `xMidYMid meet` | 1.2, 1.2 | 120 × 120; (60, 0) |
+| `xMidYMid slice` | 2.4, 2.4 | 240 × 240; (0, −60) |
+| `none` | 2.4, 1.2 | 240 × 120; (0, 0) |
 
-The bounds refer to the transformed viewBox, not the circle's own painted bounds. Actual visible overflow also depends on viewport clipping and applicable CSS. See [SVG 2: viewBox and preserveAspectRatio](https://www.w3.org/TR/SVG/coords.html).
+The bounds refer to the transformed viewBox, not the circle's painted extent. Actual visible overflow depends on clipping and CSS.
 
 <details>
-<summary>Under the surface: why the offset matters</summary>
+<summary>Under the surface: a viewBox that doesn't begin at zero</summary>
 
-A viewBox does not have to start at (0, 0). A nonzero minimum coordinate changes the translation needed to map the drawing into the viewport. Alignment adds the offset required to position the scaled rectangle in the available space. If you are implementing an SVG renderer, use the full normative transform algorithm rather than this simplified zero-origin case.
+A nonzero minimum coordinate changes the required translation. The alignment offset is applied to the scaled rectangle, not simply to the unscaled user coordinates. Implementations should follow the full normative algorithm rather than generalise this zero-origin example.
 
 </details>
 
-## Workshop
+## Experiment
 
-Change the dimensions to `width="120" height="240"`. Before opening the image, predict the scale and the location of the unused space for `meet`. Then compare with `slice` and `none`.
+Set the outer width to 120 and height to 240. Predict where the spare space appears with meet, then try slice and none.
 
 <details>
 <summary>Check your prediction</summary>
 
-The scale factors are 1.2 horizontally and 2.4 vertically. With meet the viewBox still occupies 120 × 120 pixels, but this time 60 pixels remain at the top and at the bottom. With slice the viewBox is 240 × 240, so it extends 60 pixels to either side. With none the scale differs on the two axes. The important change is the orientation of the spare space or cropping.
+Meet uses 1.2 on both axes, leaving 60 pixels above and below the drawing. Slice uses 2.4, extending 60 pixels past both side edges. None uses 1.2 horizontally and 2.4 vertically. The orientation changes; the underlying decision does not.
 
 </details>
 
----
-
-**Further reading:** [W3C SVG 2 — Coordinate Systems, Transformations and Units](https://www.w3.org/TR/SVG/coords.html). For the source inspiration behind this chapter, consult [the source shelf](../skills/human-first-technical-markdown/references/corpus-study.md), especially the coordinate examples in *SVG Essentials*, the DK conceptual figures and the progressive examples of Sams.
-
-*Figure 1 is an original conceptual illustration, not a browser screenshot. Its fit geometry is calculated for a 2:1 viewport.*
+Further reading: [SVG 2 coordinate systems and units](https://www.w3.org/TR/SVG/coords.html). The figure is an original conceptual plate, not a browser screenshot.

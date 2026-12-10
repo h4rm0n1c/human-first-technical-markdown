@@ -1,50 +1,38 @@
-# Design charter · The original idea, protected
+# Design charter
 
-**Authority:** This charter records the user-confirmed direction of 10 December 2026. It is normative for this skill, including the skill's own repository. Earlier experiments are history, not competing specifications.
+*User-confirmed foundation, 10 December 2026.*
 
-## Purpose
+The objective is a technical publishing skill, not a readability prompt. Recreate the intellectual depth, practical teaching, warmth, visual craft and pleasure of excellent technical books in contemporary Markdown. High information density with low cognitive friction; beauty is a deliverable in its own right.
 
-Transfer capability, not merely information. Recreate the pleasure, intellectual substance, practical usefulness and crafted visual character of excellent technical books in contemporary technical publications, especially repository Markdown. The reader should want to explore, understand what is happening, be able to do something, and know where to return. High information density with low cognitive friction. Never confuse this with shortness, generic accessibility or a minimalist README.
+## Eight canonical influences
 
-## Canonical influences — what and why
-
-| Influence | Intellectual, instructional and editorial contribution | Aesthetic contribution |
+| Source | What to take and why | Aesthetic contribution |
 | --- | --- | --- |
-| Sams Teach Yourself | Achievable progression; whole examples, results, practical workshops, vocabulary and anticipated questions. Builds independence. | Distinctive chapter openings, recurring motif, visual landmarks, annotated figures and generous negative space. Makes progress feel tangible. |
-| For Dummies | Friendly authority, humour, explicit assumptions, nonlinear reference, analogy and common mistakes. Removes intimidation without removing substance. | Playful illustrations, expressive hierarchy, recognisable marginal symbols and visual personality. Makes the unfamiliar inviting. |
-| The Complete Idiot's Guide | Start from the reader's questions, explain prerequisites, context and assumptions, anticipate misconceptions. | Distinctive section treatments and visually separate definitions, surprising facts and contextual asides. |
-| Oxford Very Short Introductions | Select the important ideas; develop a sustained argument; connect history and concepts; acknowledge tensions and provide further reading. Respect the reader's intelligence. | Understated sophistication, proportion, restraint, space, contrast and carefully curated typography. |
-| DK Big Ideas Simply Explained | Explain relationships and processes through diagrams, causal sequences, context, comparison and connections to other concepts. | Bold composition, considered colour, illustrated motifs, typographic contrast, coherent spread-level design and visual storytelling. |
-| O'Reilly | Engineering authority, actual code, exact concepts, real constraints, reference and practitioner experience. | Subject-specific identity, measured composition, consistent figures, readable technical density and carefully differentiated information forms. |
-| The Missing Manual | The operational knowledge official material omits; shortcuts, traps, alternate pathways and expertise-specific sidebars. | Polished annotated screenshots, consistent chapter navigation, distinctive inset panels and varied rhythm. |
-| Feynman technique | Reconstruct the mechanism in ordinary language, identify missing knowledge, revisit evidence, explain again and test transfer. | Conceptual elegance: an explanation or illustration in which the essential relationship becomes visible. This is a method, not a publisher or a claim about a particular Feynman book's layout. |
+| Sams Teach Yourself | Progressive competence, worked examples, term review, Q&A and experiments. Turn reading into independent practice. | Distinct chapter openings, recurring identity, margin landmarks, annotated figures and generous space. |
+| For Dummies | Friendly authority, humour, explicit assumptions and anticipated mistakes. Remove intimidation, not technical content. | Playful illustrations, recognisable symbols and an informal visual character. |
+| The Complete Idiot's Guide | Questions, prerequisites, context, terminology and misconceptions. Bridge knowledge gaps without patronising. | Expressive sections, visually differentiated definitions, facts and asides. |
+| Oxford Very Short Introductions | Select load-bearing ideas, develop a sustained critical argument, connect history and concepts, provide further reading. | Understated sophistication, proportion, restraint and refined typography. |
+| DK Big Ideas Simply Explained | Visual conceptual relationships, comparison, causality and lateral context. Make a mechanism visible. | Bold colour, varied illustrated compositions, typographic contrast and spread-level visual storytelling. |
+| O'Reilly | Accurate engineering substance, realistic examples, precise alternatives and exact reference. Preserve technical authority. | Subject-specific illustrated identity, purposeful figures and readable technical density. |
+| The Missing Manual | Overlooked operational knowledge, alternate routes, traps and expertise-specific depth. Teach mastery, not just features. | Polished annotated screenshots, distinctive panels and editorial rhythm. |
+| Feynman technique | Reconstruct the mechanism, locate gaps, revisit evidence, explain and test transfer. Prevent hollow paraphrase. | Conceptual elegance: the essential relationship becomes visible in a simple explanation or figure. A method, not a publisher. |
 
-The names above are fixed by the user. ASD-STE100 is a complementary language standard; Markdown is the medium; other publishers or standards are optional techniques, not replacement canonical influences. Do not add, demote, or substitute influences without the user's explicit direction. Study editions, not reputations.
+ASD-STE100 is a supporting language standard; Markdown and GitHub are media; other sources are implementation research. They cannot replace or silently demote the canonical eight. See [sources](sources.md).
 
-## Two registers, one publication
+## Two registers
 
-Use controlled technical language underneath natural explanatory language. Apply exact terminology, explicit actors, conditions, units and imperative steps where the reader acts or depends on precision. In narrative explanations, allow natural rhythm, history, curiosity, humour, a longer coherent argument, and genuine intellectual depth. Do not force every sentence into controlled English. When formal STE conformance is requested, use the actual specified edition and validate the relevant dictionary and rules; inspiration is not compliance.
+Controlled technical language underneath natural explanatory language. Exact actions, conditions, commands, contracts and warnings require precision. Context, reasoning, history, discovery and human interest require natural prose. Neither register displaces the other. Do not confuse inspiration from STE with formal conformance.
 
-## Independent, non-compensating acceptance dimensions
+## Six independent gates
 
-1. Technical fidelity: true, complete enough, reproducible, scoped, evidence-linked.
-2. Intellectual quality: mechanisms and consequences explained; the reader can reason about a new situation.
-3. Pedagogical quality: attainable discovery, application, verification and recovery appropriate to the audience.
-4. Aesthetic quality: genuinely attractive composition, identity, rhythm, colour, typography and negative space. Beauty is a deliverable in its own right, not merely a tool for comprehension.
-5. Editorial character: human warmth, curiosity, experienced judgement, appropriate humour; no invented experiences, sales prose, synthetic enthusiasm or generic AI voice.
-6. Navigability: first reading and later consultation both work.
+Technical fidelity; intellectual quality; pedagogical quality; aesthetic quality; editorial character; navigability. Each is necessary at the scale appropriate to the document. Correct but visually dreary, beautiful but technically hollow, or easy to scan but intellectually thin are failures. See [review](review.md).
 
-A substantial document that is correct but dull, beautiful but technically empty, or easy to skim but intellectually thin fails. For a concise PR, API entry or small repair, satisfy the dimensions at the appropriate scale; do not impose a book-length apparatus.
+Preserve references and clickable links, primary evidence, facts, nuances, constraints and uncertainty. Never manufacture authority or copy book pages, logos or prose. Respect the project's own identity. The README is the lobby, not everything; a distinctive first encounter must lead to a coherent wider publication.
 
-## Preservation contract
+## Fresh synthesis, not prompt accretion
 
-- Inspect primary evidence and retain exact technical nuance, edge cases, units, requirements, warnings, identifiers, scope, reproducibility and unresolved issues. Distinguish implemented, tested, planned and hypothesised.
-- References and clickable links are integral to the prose. Prefer primary, version-specific sources, exact code/test references, meaningful link labels; use a traceable numbered reference scheme where appropriate.
-- No generic Markdown slabs. Do not replace connected reasoning with stacked bullets, excessive headings, a card wall or a parade of alerts. Equally, do not prohibit decoration simply because it is not a diagram. An original chapter motif or an illustration that establishes mood and identity may legitimately earn its place.
-- Translate the principles into the target medium; do not copy publisher trade dress, copyrighted illustrations, prose or supplied books. Never redistribute the research corpus.
-- Preserve the project's own identity. The style is a capability, not a house template.
-- Report decisions, tests, limits and missing evidence. A preview is not the actual hosted renderer; no simulated acceptance claims.
+The user's direction is to treat revisions of the specimen as diagnostic evidence about the skill. If the showcase fails to pop, investigate why the method did not produce that quality, whether the instruction was absent or not followed, and how to test it. Do not merely compensate with a manual patch.
 
-## Change control
+For each research branch, regenerate the entire authored repository using the consolidated requirements and source evidence. Re-express the method as an integrated whole. Do not edit yesterday's skill by appending more and more instructions. Preserve the substance of this charter and the factual source record, not the wording of all previous revisions. Remove obsolete duplicate files; Git history preserves earlier experiments. Keep previous branches and main intact until approved. Do not reinterpret this as a requirement to rewrite an unrelated user's whole repository for a small edit.
 
-Every revision of the skill must explicitly check this charter, [source evidence](corpus-study.md), and [acceptance protocol](acceptance.md). A proposed change must describe the problem, show which dimensions it improves, and demonstrate that no other dimension was silently weakened. Preserve this charter unless the user explicitly changes the requirements. Keep earlier research labelled and subordinate. A test can check structure, links and wording, but cannot certify beauty or understanding. For those, inspect rendered specimens and seek human judgement. Do not treat absence of failure evidence as success.
+This process is motivated by the user's prompt-research findings; it is not yet a measured result for this skill. Compare fresh outputs against a frozen test set rather than asserting superiority.

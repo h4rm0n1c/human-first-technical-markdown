@@ -2,25 +2,23 @@
 
 *Workshop 02 · A small lesson in telemetry*
 
-[Home](../README.md) · [Try the example](#try-it) · [Under the hood](#under-the-hood) · [Reference](#reference) · [Workshop](#workshop)
+[Reading room](../README.md#the-reading-room) · [Try it](#try-it) · [Why it works](#why-it-works) · [Reference](#reference)
 
-Your network monitor says it has transferred 1,600 bytes. Is that fast or slow?
+A network monitor reports 1,600 bytes. That might be a busy interface, a quiet one, or a machine whose collector stopped reporting several minutes ago. A cumulative counter measures a total, not speed. To learn how quickly the total is changing, take a second reading and measure the time between them.
 
-You can't tell. That number is a running total, not a speed. What you need is a second measurement and the time between the two.
+![Two counter observations at zero and two seconds, with a rise of 600 bytes and an interval of two seconds.](../assets/counter-rate.svg)
 
-![Two readings of a byte counter: 1000 bytes at t=0 and 1600 bytes at t=2 seconds. Their difference is 600 bytes, divided by two seconds, giving 300 bytes per second.](../assets/counter-rate.svg)
-
-*Figure 1. The number on a cumulative counter is not the rate. The change between readings is.*
+*Figure 1. The slope between the observations measures change per unit of time.*
 
 ## Try it
 
-The companion program uses four fixed inputs, so you can experiment without a network connection or special hardware. From this repository's root, with Python 3 installed:
+The [companion program](../examples/counter_rate.py) contains four synthetic cases. It needs only Python 3. From the repository root:
 
 ```sh
 python3 examples/counter_rate.py
 ```
 
-**Output** (verified with the companion program):
+Expected output:
 
 ```text
 normal           300 B/s
@@ -29,14 +27,11 @@ reset or wrap    unknown
 no elapsed time  unknown
 ```
 
-The first row means that 600 bytes arrived over two seconds. The second means the counter did not move, even though time advanced. In the third and fourth cases there is not enough trustworthy information to report a rate.
+The first observation pair indicates traffic. The second shows an idle counter. The last two do not provide enough trustworthy information to calculate a rate.
 
-> [!TIP]
-> An idle interface and an unavailable measurement are different states. A graph that plots both as zero can hide a collector failure.
+## Why it works
 
-## Under the hood
-
-The entire calculation is small enough to read in one sitting. Here is the function from [the companion file](../examples/counter_rate.py).
+The complete function is small:
 
 ```python
 def rate(before, after, seconds):
@@ -45,38 +40,39 @@ def rate(before, after, seconds):
     return (after - before) / seconds
 ```
 
-Subtracting the earlier reading removes the traffic accumulated before our observation began. Dividing by elapsed time converts that interval's byte count into bytes per second.
+Subtracting removes the bytes accumulated before the measurement interval began. Dividing by elapsed seconds turns the interval's count into a rate. That is why idle and unknown must be different outcomes: zero is a valid measurement, whereas an invalid interval is not a measurement at all.
 
-The guard is just as important as the arithmetic. A device may reset its counter; a bounded counter can wrap around. With only these two samples and no reliable counter-width or reset information, the example cannot tell which occurred. It refuses to turn a decrease into a plausible-looking measurement. If time did not advance, the denominator is also unusable.
+A device may reset, or a fixed-width counter may wrap. Either can make the second reading smaller. Without the counter's width and independent evidence about resets and the number of wraps, the two readings cannot disambiguate those cases. This function declines to invent an answer.
 
-<details>
-<summary>Under the microscope: what if the counter wraps?</summary>
-
-A known modulo-N counter can be unwrapped if at most one wrap occurred between the samples and you can rule out a reset. Without those guarantees, a corrected-looking number may still be false. This little program deliberately leaves that policy to a real collector. A production implementation also needs a monotonic clock, well-defined sampling boundaries, counter identity and a policy for missing samples and resets.
-
-</details>
+> [!TIP]
+> A graph that plots a missing or invalid measurement as zero can conceal an observation failure.
 
 ## Reference
 
-| Input | Meaning |
+| Input or result | Contract |
 | --- | --- |
 | `before`, `after` | Nonnegative cumulative byte counts for the same counter |
-| `seconds` | Elapsed seconds between the observations |
-| Return value | Bytes per second as a float, or `None` if the counter decreased or elapsed time is nonpositive |
+| `seconds` | Elapsed seconds between observations |
+| Return value | Bytes per second as a float, or `None` for a decreasing counter or nonpositive interval |
 
-This example assumes valid finite numeric inputs and consistent counter identity. It is not a complete production telemetry library.
-
-## Workshop
-
-Change the first case in the companion program from 1,600 to 2,000 bytes. Before running it again, predict the new result. The program's assertions still check the original fixed cases.
+Inputs are assumed finite and numeric, with consistent counter identity. A production collector must also define a monotonic clock, sampling boundaries, missing-data policy and reset/wrap semantics.
 
 <details>
-<summary>Check your answer</summary>
+<summary>Under the microscope: modulo counters</summary>
 
-The change is now 1,000 bytes over two seconds, so the first row prints 500 B/s. The distinction between total, change and rate is the transferable idea.
+A known modulo-N counter can be unwrapped if you can rule out resets and guarantee that fewer than N counts occurred during the interval. Without that bound, even a nondecreasing pair can hide one or more wraps. This introductory function deliberately does not implement that policy.
 
 </details>
 
----
+## Experiment
 
-**Why this lesson is here.** It demonstrates the publication method on a real, tiny runnable example: a meaningful opening question, a diagram that explains the calculation, a listing and measured output, a misconception, an optional advanced route, an exact reference and an exercise. The figure is conceptual; the numbers are synthetic test inputs, not measurements from a live network.
+Change the first case from 1,600 to 2,000 bytes. Predict the output before running the file again. The assertions still check the original fixed cases.
+
+<details>
+<summary>Check your prediction</summary>
+
+The difference is 1,000 bytes over two seconds, so the first row becomes 500 B/s. The transferable principle is the distinction between accumulated total, change and rate.
+
+</details>
+
+The figure and program use synthetic measurements; neither is evidence of live network performance.

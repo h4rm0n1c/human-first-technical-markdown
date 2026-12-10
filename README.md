@@ -1,77 +1,82 @@
 # Human-First Technical Markdown
 
+**The craft of the technical book, made native to the repository.**
+
+An agent skill for writing and designing technical publications that are beautiful, intellectually substantial, practical and grounded in engineering evidence.
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lobby-dark.svg">
-  <img src="assets/lobby-light.svg" alt="Original editorial artwork: a sequence of overlapping illustrated pages progresses from a diagram to a working example and an annotated result.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reading-room-dark.svg">
+  <img src="assets/reading-room-light.svg" alt="An editorial illustration of a coordinate plate, a curve and a printed volume, with the words Read, reason, experiment.">
 </picture>
 
-**An agent skill for technical publications worth reading.** It helps coding agents write and design documentation with the intellectual depth, practical teaching and visual craft of excellent computer books, while preserving engineering evidence.
+[Install](#install) · [Open a chapter](#the-reading-room) · [Explore the method](#what-makes-it-different) · [Read the skill](skills/human-first-technical-markdown/SKILL.md)
 
-[Install the skill](#install) · [See it in practice](#see-the-difference) · [Explore the reading room](#the-reading-room)
+## The reading room
 
-## See the difference
+The best demonstration of a publishing skill is a publication. Pick up one of these original specimens; each cover opens its chapter.
 
-Consider this deliberately plain description of a telemetry collector:
+<p align="center">
+  <a href="docs/the-drawing-and-the-window.md"><img src="assets/cover-window.svg" width="222" alt="Workshop 01: The drawing and the window."></a>
+  <a href="docs/reading-a-counter.md"><img src="assets/cover-counter.svg" width="222" alt="Workshop 02: Reading a counter."></a>
+  <a href="skills/human-first-technical-markdown/references/publishing.md"><img src="assets/cover-publishing.svg" width="222" alt="Field guide: The art of the repository."></a>
+</p>
 
-> The rate is calculated from two samples. Invalid samples return an unavailable value.
+[01 · SVG coordinates](docs/the-drawing-and-the-window.md) · [02 · Telemetry rates](docs/reading-a-counter.md) · [Field guide · Repository publishing](skills/human-first-technical-markdown/references/publishing.md)
 
-It is short and technically plausible, but it leaves the reader to discover the important distinction alone. Here is a small editorial treatment of the same idea:
+The two workshops include editable examples and a way to test your understanding. The field guide examines the design of technical books and GitHub repositories. These are authored specimens of the method, not a controlled agent benchmark.
 
-> A counter tells you how much has happened, not how fast it is happening. Take two readings, subtract the earlier one from the later one, then divide by elapsed time. If the counter decreases or time does not advance, this example reports no rate rather than inventing one.
+## A small discovery
 
-![Two samples, 1,000 bytes at zero seconds and 1,600 at two seconds, give a difference of 600 bytes over two seconds and a rate of 300 bytes per second.](assets/counter-rate.svg)
+A network interface has transferred 1,600 bytes. Is that fast or slow?
 
-A reader can now try the calculation, understand the failure condition and predict another case. The [complete illustrated lesson](docs/reading-a-counter.md) includes a runnable Python example and a workshop. This is an authored specimen, not a measured comparison of two agents.
+On its own, the number tells us nothing about speed. A second reading, taken at a known interval, turns a running total into a rate.
+
+![A plotted counter increases from 1,000 to 1,600 bytes over two seconds. The slope is 300 bytes per second.](assets/counter-rate.svg)
+
+*The slope, not the height, is the rate. A counter that resets requires different treatment from one that stands still.*
+
+That distinction is the beginning of [a complete, runnable chapter](docs/reading-a-counter.md), not just a definition. It demonstrates what the skill asks for: a question worth answering, a visible mechanism, exact conditions, an experiment and a route back to the reference.
 
 ## Install
 
-The skill consists of Markdown instructions and supporting references, in the [Agent Skills](https://agentskills.io/) format. The complete directory is the installation unit; no runtime is required.
+The skill is a self-contained Markdown directory in the [Agent Skills format](https://agentskills.io/). It has no runtime dependencies. Install the whole directory so the agent can consult its references.
 
-From the root of your target project, using a POSIX shell and Git, with the sibling clone and destination skill directory not already present:
+From the root of the project you want to document, using Git and a POSIX shell (the sibling clone and destination skill directory must not already exist):
 
 ```sh
-git clone --branch readme-lobby-v5 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
+git clone --branch fresh-synthesis-v6 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
 mkdir -p .agents/skills
 cp -R ../human-first-technical-markdown/skills/human-first-technical-markdown .agents/skills/
 ```
 
-For another compatible client, choose its applicable project skill directory. See the [Codex](https://developers.openai.com/codex/skills), [Claude Code](https://code.claude.com/docs/en/skills) and [OpenCode](https://opencode.ai/docs/skills/) instructions for discovery and installation details.
+For other compatible agents, use the project skill location described in their documentation: [Codex](https://developers.openai.com/codex/skills), [Claude Code](https://code.claude.com/docs/en/skills), or [OpenCode](https://opencode.ai/docs/skills/). Ask the agent to confirm discovery of the skill.
 
-Ask your agent to identify the installed skill and try it on a real document:
+> Apply human-first-technical-markdown to our repository. Inspect the real implementation and documentation, preserve all technical facts and reference links, then design the README as the project's distinctive lobby and the rest of the material as a coherent publication. Verify the result and tell me which quality gates remain open.
 
-> Apply human-first-technical-markdown to this project's README. Inspect the implementation and tests first. Preserve the technical details and references. Design the README as the entrance to the project, with a distinctive visual identity and useful routes into the documentation. Review all six quality dimensions and disclose what you cannot verify.
+For a small correction, request a local edit instead of a redesign.
 
-For a smaller edit, request a local revision instead of a redesign. This research branch has not yet passed comparative agent trials.
+## What makes it different
 
-## The reading room
+A technical publication should reward a reader's curiosity as well as answer their questions. The method combines the progression of **Sams Teach Yourself**, the warmth of **For Dummies**, the contextual accessibility of **The Complete Idiot's Guide**, the intellectual elegance of **Oxford Very Short Introductions**, the visual storytelling of **DK Big Ideas Simply Explained**, the engineering depth of **O'Reilly**, the practical insight of **The Missing Manual**, and the explanatory discipline of the **Feynman technique**.
 
-Choose a subject that interests you. The skill's charter defines the method; the other rooms show how it works, what inspired it and how to evaluate it.
+Controlled technical language underpins natural explanatory language. Aesthetics is an independent deliverable, not a by-product of readability. A beautifully illustrated but inaccurate guide fails just as surely as a correct guide that nobody wants to open.
 
-| Explore | What you will find |
+| Inside the method | What it contains |
 | --- | --- |
-| [Illustrated workshop: The drawing and the window](docs/the-drawing-and-the-window.md) | A visual explanation of SVG scaling, exact reference and an editable companion example |
-| [Illustrated workshop: Reading a counter](docs/reading-a-counter.md) | A small working telemetry lesson and an exercise |
-| [The design charter](skills/human-first-technical-markdown/references/charter.md) | The eight influences, two language registers and six independent quality dimensions |
-| [The source shelf](skills/human-first-technical-markdown/references/corpus-study.md) | Actual book editions, page references, observations and research limitations |
-| [The publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) | Art direction, prose, illustration and instructional design |
-| [The README lobby](skills/human-first-technical-markdown/references/readme-lobby.md) | GitHub presentation patterns, repository survey and renderer affordances |
-| [Art direction](docs/art-direction.md) | The visual identity and illustration conventions used in this repository |
-| [The acceptance protocol](skills/human-first-technical-markdown/references/acceptance.md) | How to judge the results and protect the method against regression |
+| [The charter](skills/human-first-technical-markdown/references/charter.md) | The eight influences, both registers, the six independent quality dimensions and the regeneration contract |
+| [The source shelf](skills/human-first-technical-markdown/references/sources.md) | Edition-level observations, research boundaries and primary references |
+| [The art of the repository](skills/human-first-technical-markdown/references/publishing.md) | Visual identity, modern repository techniques, teaching patterns and the README as a lobby |
+| [Review the publication](skills/human-first-technical-markdown/references/review.md) | Factual, instructional, aesthetic and navigation tests |
+| [The art direction](docs/art-direction.md) | How the specimens and covers in this repository were designed |
 
-## The idea behind the skill
+## A publication that learns from itself
 
-The books we remember did more than convey information. They made unfamiliar subjects inviting. A thoughtful illustration drew the eye; an unexpected detail rewarded curiosity; a worked example made a new concept tangible. Their authors gave readers both a route to understanding and a book to consult later.
+The earlier Rust/Qt guiHTOP documentation experiment reached upstream: the [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) matched the rewritten file at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) distinguished build evidence from live-platform testing. That is historical adoption, not proof of general effectiveness.
 
-Eight influences make up the method: **Sams Teach Yourself**, **For Dummies**, **The Complete Idiot's Guide**, **Oxford Very Short Introductions**, **DK Big Ideas Simply Explained**, **O'Reilly**, **The Missing Manual**, and the **Feynman technique**. They contribute distinct strengths. The charter explains each one, including aesthetic qualities and why they matter.
+This repository is the next experiment. Its own defects are evidence about the skill, not excuses to polish the README by hand forever. Each research revision is generated afresh from the accumulated findings, not grown by layering new rules onto yesterday's prompt. [Read the contributor instructions](AGENTS.md) for the process.
 
-The two language registers sit alongside this synthesis: controlled technical language where precise instructions and conditions matter, natural explanatory language where understanding, context and curiosity matter. Beauty is a deliverable in its own right. Technical fidelity, intellectual quality, pedagogy, aesthetics, editorial character and navigation are all independently assessed.
-
-## Where the project stands
-
-The original experiment was the Rust/Qt port of guiHTOP. The revised [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) appeared unchanged upstream at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) distinguishes build evidence from live-platform evidence. This is encouraging historical adoption, not a reader trial.
-
-This repository is a specimen of its own method. The [skill instructions](skills/human-first-technical-markdown/SKILL.md) and [contributor instructions](AGENTS.md) preserve its purpose. This revision is a candidate for review, not a validated benchmark. Actual hosted visual review and comparative agent trials are outstanding; a distribution license has not yet been selected.
+This branch is a research candidate. Hosted light/dark and narrow-screen inspection, human aesthetic acceptance and comparative agent trials are still open; no distribution license has been chosen.
 
 ---
 
-*Technical knowledge should be worth opening a book for.*
+*Read with curiosity. Leave able to do something.*

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="396" viewBox="0 0 300 396" role="img" aria-labelledby="title desc">
+<title id="title">The art of the repository</title><desc id="desc">FIELD GUIDE 01. GitHub · identity &amp; discovery. Original editorial cover.</desc>
+<rect width="300" height="396" rx="4" fill="#a8432d"/><path d="M8 0V396" stroke="#f4bd68" stroke-width="7"/>
+<path d="M24 27H276M24 369H276" stroke="#fff9e8" opacity=".65"/>
+<g font-family="Arial,sans-serif" fill="#fff9e8"><text x="24" y="19" font-size="9.5" letter-spacing="2.1" font-weight="bold">THE TECHNICAL READING ROOM</text><text x="24" y="49" font-size="13" font-weight="bold" letter-spacing="1.7">FIELD GUIDE / 01</text></g>
+<g transform="translate(23 61)"><g fill="none" stroke="#f4bd68" stroke-width="2"><path d="M23 169V70Q23 13 127 13Q231 13 231 70V169"/><path d="M38 169V75Q38 29 127 29Q216 29 216 75V169"/><path d="M9 169H245M5 177H249"/></g><path d="M51 170V77Q51 42 127 42Q203 42 203 77V170Z" fill="#20344b"/><path d="M73 157V91Q73 66 127 66Q181 66 181 91V157Z" fill="#f5efe3"/><path d="M127 66V157" stroke="#a8432d" stroke-width="2"/><path d="M82 92H115M82 104H115M82 116H108M138 92H172M138 104H172M138 116H165" stroke="#176c69" stroke-width="3"/><circle cx="127" cy="49" r="5" fill="#f4bd68"/></g>
+<g font-family="Georgia,serif" fill="#fff9e8" font-weight="bold"><text x="24" y="274" font-size="29">The art of</text><text x="24" y="308" font-size="29">the repository</text></g>
+<text x="25" y="339" font-family="Arial,sans-serif" font-size="12.5" fill="#fff9e8">GitHub · identity &amp; discovery</text>
+<circle cx="259" cy="382" r="5" fill="#f4bd68"/><text x="24" y="384" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3" fill="#fff9e8">ILLUSTRATED TECHNICAL EDITION</text>
+</svg>
