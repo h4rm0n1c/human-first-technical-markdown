@@ -11,7 +11,7 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 | Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
 | Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
-For a substantial new visual system inspect the first render and the refined render; record defects and remedies. Check native display sizes rather than only magnified artwork. Include related assets in a common proof and test theme contrast, fallback, alignment and clipping. Distinguish visual proof, factual figure validation and actual hosted-page review. A local SVG proof does not prove GitHub HTML layout or user preference. Review the lobby's large composition and its native small details together.
+For a substantial new visual system inspect the first render and the refined render; record defects and remedies. Check native display sizes rather than only magnified artwork. Include related assets in a common proof and test theme contrast, fallback, alignment and clipping. Distinguish visual proof, factual figure validation and actual hosted-page review. A local SVG proof does not prove GitHub HTML layout or user preference. Review the lobby's large composition and its native small details together, including whether the repository's About description, topics and any website accurately express the project in search results and the sidebar.
 
 ## Research iterations
 
