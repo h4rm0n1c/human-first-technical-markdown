@@ -1,18 +1,18 @@
 # Reading a counter
 
-*Workshop 02 · A small lesson in telemetry*
+<p><sub>WORKSHOP 02 &nbsp; / &nbsp; TELEMETRY</sub></p>
 
-[Reading room](../README.md#the-reading-room) · [Try it](#try-it) · [Why it works](#why-it-works) · [Reference](#reference)
+[← Reading room](../README.md#reading-room) · [Try it](#try-it) · [Mechanism](#mechanism) · [Reference](#reference)
 
-A network monitor reports 1,600 bytes. That might be a busy interface, a quiet one, or a machine whose collector stopped reporting several minutes ago. A cumulative counter measures a total, not speed. To learn how quickly the total is changing, take a second reading and measure the time between them.
+A network monitor reports 1,600 bytes. Is it busy? That depends on how long it took to accumulate the bytes. A counter measures a total; a second reading at a known interval measures the average change per unit of time.
 
-![Two counter observations at zero and two seconds, with a rise of 600 bytes and an interval of two seconds.](../assets/counter-rate.svg)
+![Two counter observations, 1,000 and 1,600 bytes, separated by two seconds.](../assets/counter-rate.svg)
 
-*Figure 1. The slope of the line joining the observations measures average change per unit of time; it does not establish the path between them.*
+*Figure 1. The average rate is the slope between the two points. Their connecting line does not establish the path the counter took between observations.*
 
 ## Try it
 
-The [companion program](../examples/counter_rate.py) contains four synthetic cases. It needs only Python 3. From the repository root:
+The [companion program](../examples/counter_rate.py) uses four synthetic input pairs. It requires Python 3. From the repository root:
 
 ```sh
 python3 examples/counter_rate.py
@@ -27,11 +27,9 @@ reset or wrap    unknown
 no elapsed time  unknown
 ```
 
-The first observation pair indicates traffic. The second shows an idle counter. The last two do not provide enough trustworthy information to calculate a rate.
+Zero in the idle case is a valid result. Unknown means the input does not establish a rate. That distinction matters to anyone diagnosing a monitoring system.
 
-## Why it works
-
-The complete function is small:
+## Mechanism
 
 ```python
 def rate(before, after, seconds):
@@ -40,39 +38,39 @@ def rate(before, after, seconds):
     return (after - before) / seconds
 ```
 
-Subtracting removes the bytes accumulated before the measurement interval began. Dividing by elapsed seconds turns the interval's count into its average rate. That is why idle and unknown must be different outcomes: zero is a valid measurement, whereas an invalid interval is not a measurement at all.
-
-A device may reset, or a fixed-width counter may wrap. Either can make the second reading smaller. Without the counter's width and independent evidence about resets and the number of wraps, the two readings cannot disambiguate those cases. This function declines to invent an answer.
+Subtracting the previous value removes all traffic that arrived before the measurement interval. Dividing by the elapsed time gives its average rate. If time did not advance, there is no usable denominator. If the counter decreases, it may have reset or wrapped; without further evidence, a corrected-looking number can still be wrong. This small program leaves the policy to a real collector.
 
 > [!TIP]
-> A graph that plots a missing or invalid measurement as zero can conceal an observation failure.
+> Plotting an unavailable measurement as zero makes a collector failure look like an idle interface.
 
 ## Reference
 
 | Input or result | Contract |
 | --- | --- |
-| `before`, `after` | Nonnegative cumulative byte counts for the same counter |
-| `seconds` | Elapsed seconds between observations |
-| Return value | Bytes per second as a float, or `None` for a decreasing counter or nonpositive interval |
+| `before`, `after` | Nonnegative cumulative byte counts of the same counter |
+| `seconds` | Elapsed seconds between samples |
+| Return value | Average bytes per second as a float; `None` on decrease or nonpositive elapsed time |
 
-Inputs are assumed finite and numeric, with consistent counter identity. A production collector must also define a monotonic clock, sampling boundaries, missing-data policy and reset/wrap semantics.
+The example assumes finite numeric inputs and consistent counter identity. Production code also needs a monotonic clock, defined sampling boundaries and explicit missing-data/reset/wrap policies.
 
 <details>
-<summary>Under the microscope: modulo counters</summary>
+<summary><strong>Under the microscope: modulo counters</strong></summary>
 
-A known modulo-N counter can be unwrapped if you can rule out resets and guarantee that fewer than N counts occurred during the interval. Without that bound, even a nondecreasing pair can hide one or more wraps. This introductory function deliberately does not implement that policy.
+A known modulo-N counter can be unwrapped if resets are excluded and fewer than N counts can occur between samples. Without this bound even a nondecreasing pair may conceal wraps. The example makes no such assumption.
 
 </details>
 
 ## Experiment
 
-Change the first case from 1,600 to 2,000 bytes. Predict the output before running the file again. The assertions still check the original fixed cases.
+Change the first case's second observation from 1,600 to 2,000. Predict the result, then run the program. Its assertions still check the original fixed cases.
 
 <details>
 <summary>Check your prediction</summary>
 
-The difference is 1,000 bytes over two seconds, so the first row becomes 500 B/s. The transferable principle is the distinction between accumulated total, change and rate.
+The average is now 1,000 bytes / 2 seconds = 500 B/s. You have changed the observation, not the mechanism.
 
 </details>
 
-The figure and program use synthetic measurements; neither is evidence of live network performance.
+All numbers are synthetic. Neither the chart nor the program demonstrates actual network performance.
+
+<p align="center"><sub><a href="the-drawing-and-the-window.md">← PREVIOUS / SVG</a> · <a href="../README.md#reading-room">READING ROOM</a></sub></p>

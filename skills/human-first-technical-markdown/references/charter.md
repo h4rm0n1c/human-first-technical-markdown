@@ -1,38 +1,32 @@
 # Design charter
 
-*User-confirmed foundation, 10 December 2026.*
+*Confirmed foundation · 10 December 2026*
 
-The objective is a technical publishing skill, not a readability prompt. Recreate the intellectual depth, practical teaching, warmth, visual craft and pleasure of excellent technical books in contemporary Markdown. High information density with low cognitive friction; beauty is a deliverable in its own right.
+The objective is a technical publishing skill. Recreate the pleasure, intellectual depth, practical teaching and visual craft of excellent technical books in modern Markdown, with the texture and expressive conventions of GitHub. High information density with low cognitive friction; beauty is independently valuable.
 
-## Eight canonical influences
-
-| Source | What to take and why | Aesthetic contribution |
+| Canonical influence | What to take, and why | Aesthetic contribution |
 | --- | --- | --- |
-| Sams Teach Yourself | Progressive competence, worked examples, term review, Q&A and experiments. Turn reading into independent practice. | Distinct chapter openings, recurring identity, margin landmarks, annotated figures and generous space. |
-| For Dummies | Friendly authority, humour, explicit assumptions and anticipated mistakes. Remove intimidation, not technical content. | Playful illustrations, recognisable symbols and an informal visual character. |
-| The Complete Idiot's Guide | Questions, prerequisites, context, terminology and misconceptions. Bridge knowledge gaps without patronising. | Expressive sections, visually differentiated definitions, facts and asides. |
-| Oxford Very Short Introductions | Select load-bearing ideas, develop a sustained critical argument, connect history and concepts, provide further reading. | Understated sophistication, proportion, restraint and refined typography. |
-| DK Big Ideas Simply Explained | Visual conceptual relationships, comparison, causality and lateral context. Make a mechanism visible. | Bold colour, varied illustrated compositions, typographic contrast and spread-level visual storytelling. |
-| O'Reilly | Accurate engineering substance, realistic examples, precise alternatives and exact reference. Preserve technical authority. | Subject-specific illustrated identity, purposeful figures and readable technical density. |
-| The Missing Manual | Overlooked operational knowledge, alternate routes, traps and expertise-specific depth. Teach mastery, not just features. | Polished annotated screenshots, distinctive panels and editorial rhythm. |
-| Feynman technique | Reconstruct the mechanism, locate gaps, revisit evidence, explain and test transfer. Prevent hollow paraphrase. | Conceptual elegance: the essential relationship becomes visible in a simple explanation or figure. A method, not a publisher. |
+| Sams Teach Yourself | Attainable progression, worked examples, terminology, Q&A and workshops; develop independent capability. | Recognisable lesson identity, dramatic openers, margin landmarks and annotated figures. |
+| For Dummies | Friendly authority, humour, reader assumptions, misconceptions and nonlinear reference; remove intimidation, not substance. | Playful illustrations, expressive typography and recognisable semantic icons. |
+| The Complete Idiot's Guide | Questions, context, prerequisites and explicit explanations; bridge gaps in knowledge. | Inviting composition and visually differentiated facts, definitions and asides. |
+| Oxford Very Short Introductions | Intellectual selection, sustained critical argument, synthesis, history and further reading; respect the reader. | Understated sophistication, proportion, refined typography and space. |
+| DK Big Ideas Simply Explained | Show conceptual relationships, comparisons and causality; make abstractions visible. | Bold art direction, colour, illustrated spreads and visual storytelling. |
+| O'Reilly | Engineering authority, exact reference, realistic examples and alternatives; retain precision. | Illustrated identity, measured composition and readable technical density. |
+| The Missing Manual | Operational knowledge, practical traps, alternate routes and depth for different readers; teach mastery. | Polished annotated screenshots, insets and editorial rhythm. |
+| Feynman technique | Explain mechanisms, find gaps, return to evidence, reconstruct and test transfer; avoid hollow paraphrase. | Conceptual elegance, not a particular publisher or layout. |
 
-ASD-STE100 is a supporting language standard; Markdown and GitHub are media; other sources are implementation research. They cannot replace or silently demote the canonical eight. See [sources](sources.md).
+ASD-STE100 is supporting language discipline, Markdown/GitHub are the media, and [Awesome README](https://github.com/matiassingers/awesome-readme) and other repository research describe implementation opportunities. They do not replace the eight canonical influences. See [source evidence](sources.md).
 
-## Two registers
+Two complementary registers: controlled technical language for exact actions, conditions, warnings and contracts; natural explanatory prose for curiosity, reasoning, context and discovery.
 
-Controlled technical language underneath natural explanatory language. Exact actions, conditions, commands, contracts and warnings require precision. Context, reasoning, history, discovery and human interest require natural prose. Neither register displaces the other. Do not confuse inspiration from STE with formal conformance.
+Six non-compensating dimensions: technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability. Evaluate them independently at the appropriate scale. A readable but unattractive substantial publication fails the aesthetic gate. Beauty without substance fails the others. References and traceable primary evidence are essential.
 
-## Six independent gates
+Aesthetics encompasses macro-composition and fine-grained visual character. The README is a lobby, not the entire manual. It should feel like a well-crafted repository, not simply a book excerpt; its small details may be ornamental, navigational or informative. Preserve the project's distinctive identity, not a universal house style.
 
-Technical fidelity; intellectual quality; pedagogical quality; aesthetic quality; editorial character; navigability. Each is necessary at the scale appropriate to the document. Correct but visually dreary, beautiful but technically hollow, or easy to scan but intellectually thin are failures. See [review](review.md).
+## Regeneration contract
 
-Preserve references and clickable links, primary evidence, facts, nuances, constraints and uncertainty. Never manufacture authority or copy book pages, logos or prose. Respect the project's own identity. The README is the lobby, not everything; a distinctive first encounter must lead to a coherent wider publication.
+Each specimen defect is a diagnostic of the method. Decide whether guidance was missing, poorly applied or blocked by evidence or medium constraints. Improve the method, not just the showcase.
 
-## Fresh synthesis, not prompt accretion
+For each research edition, regenerate the complete authored repository in a new tree from the sum of the accumulated knowledge. Do not grow a prompt by repeatedly appending fixes. Preserve the charter's substance, verified source record, technical contracts and successful design decisions rather than obsolete wording. Keep old branches as comparison evidence; do not alter main without approval. No source books or protected page art may be redistributed.
 
-The user's direction is to treat revisions of the specimen as diagnostic evidence about the skill. If the showcase fails to pop, investigate why the method did not produce that quality, whether the instruction was absent or not followed, and how to test it. Do not merely compensate with a manual patch.
-
-For each research branch, regenerate the entire authored repository using the consolidated requirements and source evidence. Re-express the method as an integrated whole. Do not edit yesterday's skill by appending more and more instructions. Preserve the substance of this charter and the factual source record, not the wording of all previous revisions. Remove obsolete duplicate files; Git history preserves earlier experiments. Keep previous branches and main intact until approved. Do not reinterpret this as a requirement to rewrite an unrelated user's whole repository for a small edit.
-
-This process is motivated by the user's prompt-research findings; it is not yet a measured result for this skill. Compare fresh outputs against a frozen test set rather than asserting superiority.
+Fresh synthesis is the user's chosen research method, not a demonstrated comparative result for this skill. Use the [review protocol](review.md) to test it. Scale ordinary edits in unrelated repositories to their actual scope.

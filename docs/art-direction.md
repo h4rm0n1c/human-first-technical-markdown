@@ -1,11 +1,11 @@
-# Art direction · The reading room
+# Art direction · Edition 07
 
-The metaphor is a small independent technical publisher: an illustrated shelf, not a generic product dashboard. The lobby offers a visual invitation and three real doors. The covers are original artwork with text routes to the same chapters; the two workshops and the field guide have distinct identities within one collection.
+The reading room is an illustrated independent technical publication inside a recognisable GitHub project. The broad design uses the previously established and user-favoured editorial graphics: warm paper, ink blue, teal, oxidised red and amber. The covers, masthead and teaching diagrams remain source SVGs.
 
-The palette retains warm paper, ink blue, oxidised red, teal and amber from the previous successful visual direction. A large serif display face gives the covers and editorial masthead character; technical figures use compact sans-serif labels, fine rules and spare geometry. Individual illustrations are drawn around their topics rather than repeating a single diagram template. The cover plates are decorative and editorial, not measurements. The diagrams have text equivalents and their calculations are explained in the chapters.
+The small-scale design makes the GitHub medium visible. Three compact custom badges use that same palette and link to actual format, installation and edition status. A fourth, live stars badge uses Shields.io and links to real repository metadata; it may be cached or temporarily unavailable. The feature icons, centred quick links, restrained collapsible sections, chapter folios and colophon support the same identity. The visual hierarchy should not become a badge wall. The mark at the bottom is original decorative art.
 
-The source files are plain SVG with no external assets or custom font dependency. The hero has separately specified light and dark surfaces; the cover plates have their own backgrounds. Maintain consistent visual language without stamping a banner onto every page.
+The three covers lead to actual chapters or the field guide. All essential instructions and destinations remain available as native text. No source book illustrations or publisher trade dress were copied. The examples distinguish synthetic values from evidence.
 
-This art direction is specific to this project. The skill should discover a different distinctive idea for another subject. The fresh branch is an authored candidate, not an independent agent or reader test. Check actual hosted rendering and gather human aesthetic judgement before accepting it.
+The visual choices are a specimen of the method, not a mandatory aesthetic for other repositories. The retained graphics are deliberate continuity; this edition regenerates the prose and integrates a new small-scale design, rather than replacing the successful visual language for the sake of novelty. Inspect the real hosted page and seek human judgement before declaring it accepted.
 
-[Return to the reading room](../README.md#the-reading-room).
+[Return to the reading room](../README.md#reading-room).

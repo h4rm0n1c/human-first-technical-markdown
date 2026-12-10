@@ -1,11 +1,9 @@
-# Working on the publication
+# Working on this publication
 
-The repository is a specimen and a diagnostic of its own skill. Before work, read [the skill](skills/human-first-technical-markdown/SKILL.md), [the charter](skills/human-first-technical-markdown/references/charter.md), and [the review protocol](skills/human-first-technical-markdown/references/review.md).
+Read [the skill](skills/human-first-technical-markdown/SKILL.md), [charter](skills/human-first-technical-markdown/references/charter.md), [evidence](skills/human-first-technical-markdown/references/sources.md) and [review protocol](skills/human-first-technical-markdown/references/review.md).
 
-When the user identifies a weakness in the README or another specimen, treat that as evidence of a potentially missing capability in the method. Trace it to the relevant design or editorial decision. Distinguish a missing instruction from noncompliance, insufficient evidence, or the limits of the renderer. Improve the method, not just its showcase.
+Treat the repository as a diagnostic specimen of the skill. When the user finds a weakness, identify the cause: missing guidance, poor application, conflicting requirements, weak source evidence or renderer limitations. Do not compensate indefinitely with hand-polished README patches.
 
-For each research revision, start a fresh branch and regenerate the entire authored repository from the consolidated requirements, observations and acceptance tests. Do not append another rule to the old prompt, preserve stale editorial prose, or accumulate competing reference files. Re-express the whole method concisely; retain the substance of the charter, research provenance and all important technical claims. Recreate examples and art as needed. Keep earlier revisions in Git history; do not rewrite or merge them without approval. Mechanical evidence and supplied source material are inputs, not text to reproduce or distribute.
+Each research edition is generated afresh from the accumulated requirements and observations. Construct a new repository tree, synthesise rather than append instructions, and preserve the factual source ledger, technical contracts and useful established art direction. Git history retains obsolete prose and earlier experiments. Keep main and previous research branches unchanged unless explicitly approved. Do not distribute supplied books, reproduce protected artwork, or invent a license or evidence.
 
-Ordinary local corrections in other repositories are not a mandate for wholesale rewrites. The regeneration contract applies to research revisions of this skill's own repository.
-
-Report exactly what was tested and what was not. Do not claim an independent trial, actual hosted preview, or human acceptance from your own authored specimen. Keep the user's eight canonical influences, two registers, six quality gates and reference requirements intact. Never distribute the uploaded books. No license has been selected; do not invent one.
+Evaluate the result on the six independent gates. Record manual factual corrections and unresolved defects. A authored specimen is not an independent trial; local preview is not actual GitHub rendering. See [contributing](CONTRIBUTING.md). The fresh-generation process concerns this research repository, not ordinary small edits in other projects.

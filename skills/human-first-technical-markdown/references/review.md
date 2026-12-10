@@ -1,26 +1,23 @@
 # Review the publication
 
-Assess each gate independently. Record pass, fail, not applicable (with reason) or unverified, with evidence. Do not average away a failure.
+Use the six independent gates. Record pass, fail, not applicable (with reason) or unverified, and the evidence. No averaging away a weakness.
 
-| Gate | Inspect |
+| Gate | Test |
 | --- | --- |
-| Technical fidelity | Compare the source inventory to the result. Check actual behavior, commands, conditions, units, versions, examples, risks, uncertainty and citations. Test safe examples. |
-| Intellectual quality | Identify the mechanism; predict a new case; retain exceptions and alternative explanations. No unexplained labels or misleading analogies. |
-| Pedagogical quality | Walk a plausible reader through prerequisites, first useful action, observation and recovery. Check that examples allow independent practice. |
-| Aesthetic quality | Look at the rendered opening, a continuous interior sequence and a reference page. Assess beauty itself: composition, typography, colour, negative space, rhythm, originality, pleasure, memorability. Check contrast, narrow/normal and dark/light. Seek actual human judgement. |
-| Editorial character | Read connected prose aloud. Look for a distinctive, knowledgeable, interested voice, curiosity and appropriate humour without invented experience, hype or generic filler. |
-| Navigability | Follow sequential and lookup paths. Check anchors, text links, captions, exact reference, task and contribution routes. Verify the first action. |
+| Technical fidelity | Compare the fact inventory, exact conditions, commands, outcomes, references and uncertainty to primary evidence. Execute safe examples. |
+| Intellectual quality | Explain the mechanism without empty labels; predict a novel case and retain exceptions. |
+| Pedagogical quality | Follow a plausible reader from prerequisites to a checked result, recovery and transfer. |
+| Aesthetic quality | Inspect the actual rendered opening and interior sequence. Judge visual identity, colour, typography, composition, space, rhythm, small-scale finish, beauty and memorability independently of utility. Check narrow/normal and light/dark. |
+| Editorial character | Read sustained prose for a knowledgeable, curious, humane, distinctive voice; no fabricated experience or mechanical filler. |
+| Navigability | Follow first-use, exact lookup, deeper learning and contribution routes; verify anchors, links and the first useful action. |
 
-For substantial READMEs, inspect the visitor's first encounter in the surrounding repository. What makes it recognisable, what gives a reason to stay, what is the real next action, and what happens after following it? Compare the memorable device to a generic but factually equivalent presentation. Check its text fallback and actual destination. A functional lobby can still be aesthetically unsuccessful. A striking lobby can still be a poor entrance.
+For a README, also inspect the repository furniture. Does the opening look like a carefully designed GitHub project rather than a generic paper pasted into Markdown? Is the mix of small badges, links, marks, headings, examples or other details native to the project and coherent with its art direction? Does each factual indicator link to real evidence? Check both a text-only path and hosted rendering. Do not count badges or images to certify aesthetic quality.
 
-## Treat the specimen as a diagnostic
+## Recursive research procedure
 
-Record the observed defect, the user's feedback, the gate involved, and the suspected cause. Distinguish missing skill guidance, conflicting instructions, failure to follow guidance, missing source material and renderer constraints. More prompt text is not necessarily a remedy.
+1. Record the specimen defect and user judgement. Identify the affected dimensions and investigate the cause rather than reflexively adding a rule.
+2. Consolidate the evidence and requirements, then regenerate the whole authored repository. Retain the factual ledger and successful visual/technical decisions. Old editions remain in Git history.
+3. Review the new specimen. Document any manual correction separately; do not hide shortcomings of the skill behind hand polishing.
+4. Compare previous and new skills using identical frozen input, agent/model/settings and evidence: a README, conceptual chapter, engineering review and reference/procedure. Preserve outputs, blind labels where practical, test facts and examples and have readers evaluate the six gates independently.
 
-For research revisions of the skill, freeze the accumulated requirements and evidence, regenerate the entire authored repository, then evaluate the new specimen. Keep the charter's substance, the factual source ledger and original technical contracts. Remove redundant directions and obsolete assets. Do not adjust the specimen by hand to hide a weakness in the method; if you do make a manual correction, record it separately and explain why. Earlier branches are the comparison record.
-
-A defensible comparative trial runs the old and fresh skills on identical frozen input, model, settings and sources: a substantial README, a conceptual guide, an engineering audit or PR, and a precise reference/procedure. Preserve outputs, blind labels where feasible, compare against a fact inventory, run safe examples, inspect actual rendering and obtain reader feedback on each independent gate. No claim of general performance before that work exists.
-
-## This research branch
-
-The specimens are authored demonstrations. No independent model trial, human aesthetic acceptance or verified full GitHub light/dark and narrow rendering is claimed. Static checks and local artwork previews, if actually performed, should be reported as such. Selective source evidence is documented in [sources](sources.md). A distribution license remains undecided.
+Edition 07 is an authored specimen, not an independent trial. Actual hosted light/dark/narrow inspection, human aesthetic acceptance and cross-agent comparisons remain outstanding. Do not infer those from source checks. The [charter](charter.md) governs revisions.

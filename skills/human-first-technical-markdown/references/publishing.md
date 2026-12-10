@@ -1,70 +1,60 @@
 # The art of the repository
 
-*Field guide · Composition, discovery and modern Markdown*
+*Field guide / Composition, character and GitHub craft*
 
-[The charter](charter.md) defines why we publish; this guide describes how to turn those intentions into a real reading experience. The source books remain the intellectual foundation. Modern repositories demonstrate how the medium can carry it.
+The [charter](charter.md) fixes the intellectual and aesthetic foundations. This guide translates the source books into digital publishing, and uses excellent repositories to understand the medium.
 
-## The memorable encounter
+## Start with a signature
 
-A visitor usually sees a repository before they know its terminology. Give them something specific to remember: an intriguing capability, a delightful real example, an unusual illustration, a revealing question, a distinctive editorial voice or a gallery. Make the promise visible and give the visitor a next action. A terminal demonstration can lead to its script; an original cover can open its chapter; a conceptual plate can lead to a working experiment.
+A technical publication should be recognisable without its logo. Start with its subject and the audience's real curiosity. Consider three plausible directions: a beautiful visual metaphor, a reproducible striking result, a progressive tour, an elegant argument or something else specific to the project. Choose a focal point with a meaningful next action. A gallery is appropriate for a visual system; an annotated trace may be the memorable device for a driver. Don't invent an unrelated mascot or impose this repository's bookshelf on another project.
 
-Consider three or more plausible directions for a substantial redesign. A high-performance tool might feature a reproducible trace, a hardware driver an original annotated board or architecture plate, a visual application a gallery of genuine outputs, an educational project a bookshelf. A striking editorial image can be justified by beauty and identity alone. Don't choose the same aesthetic for all four. Integrate the most compelling device into the project, then repeat its visual language only where useful. Novelty without substance or character is noise.
+Think at two scales. The macro-composition establishes the opening, pace, hierarchy and relationship of pages. The fine details give the work texture: a tiny chapter mark, a carefully drawn rule, a badge, icon, quick link, caption, compact footer or recurring graphic treatment. They may serve beauty, identity, orientation, or evidence. Coherence does not require sparseness; decoration is not intrinsically bad. Neither should every square inch demand attention.
 
-## The GitHub medium
+## A dash of GitHub
 
-The following qualitative survey consolidates earlier retrieved README structures, media references and links, not a fresh exhaustive visual inspection or controlled ranking. Each repo is an implementation example; none replaces the book canon.
+[Awesome README](https://github.com/matiassingers/awesome-readme) is a catalogue of this medium's repertoire. Its entries cover far more than cover images: badges, centred menus, custom artwork and separators, animated examples, icons, release/download routes, collapsible details, contributor sections, architectural maps, credits and community links. Use the catalogue to discover actual implementations, not as a compulsory template.
 
-| Repository | What to observe and adapt |
+The following five README openings were inspected directly for edition 07 (source markup, not independent rendered-page evaluation):
+
+| Repository | Observed details | Adaptation |
+| --- | --- | --- |
+| [Sniffnet](https://github.com/GyulyVGC/sniffnet) | Centred banner, linked custom download/roadmap/website/wiki badges, flag links, graphical rules and mixed-size screenshot gallery. | Integrate small furniture with the palette and the user's destinations. |
+| [Choo](https://github.com/choojs/choo) | Train emoji motif, compact centred badges, pipe-separated navigation and small credit line. | The joke, navigation and visual identity can share one composition. Historical badge targets may be stale. |
+| [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) | SVG logo and subtitle, compact link bar, badges including a customised platform-support image, then a substantial visual explanation. | Use recognisable GitHub furniture beside serious technical content. |
+| [ImPlot3D](https://github.com/brenocq/implot3d) | Two rows of real plot thumbnails, compact documentation/discussion links, platform workflow badges and emoji-accented headings. | Let the actual capabilities be the showcase; connect real platform status to evidence. |
+| [PostHog](https://github.com/PostHog/posthog) | Theme-aware logo, live repository badges, compact navigation and linked demo thumbnail. | Make the entrance immediately actionable, with status grounded in real links. |
+
+Earlier qualitative research also identified [Gum](https://github.com/charmbracelet/gum) and [VHS](https://github.com/charmbracelet/vhs) for reproducible visual terminal demos; [Starship](https://github.com/starship/starship) for a consistent theme; [Rich](https://github.com/Textualize/rich), [Excalidraw](https://github.com/excalidraw/excalidraw) and [Dear ImGui](https://github.com/ocornut/imgui) for recognisable output and galleries; [Doom Emacs](https://github.com/doomemacs/core) for distinctive voice and navigation; [bat](https://github.com/sharkdp/bat) and [Fastfetch](https://github.com/fastfetch-cli/fastfetch) for practical examples and reproducible configurations; [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) for an invitation to explore; [Mermaid](https://github.com/mermaid-js/mermaid) for source/result pairs; and [Agent Skills](https://github.com/agentskills/agentskills) for a conceptual model and precise specification. These are implementation references, not additional canonical book influences.
+
+### Repository furniture
+
+Choose details according to project type and evidence:
+
+| Detail | Purpose and constraints |
 | --- | --- |
-| [Gum](https://github.com/charmbracelet/gum) | Playful visual brand and a terminal demo with source. Delight and reproducible evidence can coexist. |
-| [VHS](https://github.com/charmbracelet/vhs) | The project generates its own showcase; input and output lead to further examples. |
-| [Starship](https://github.com/starship/starship) | The spaceflight identity extends into naming, presets and community vocabulary. |
-| [Rich](https://github.com/Textualize/rich) | A gallery of rendered terminal capabilities is more compelling than a feature inventory. |
-| [Excalidraw](https://github.com/excalidraw/excalidraw) | A distinctive drawing aesthetic expresses the software's actual character, with a route to the live application. |
-| [Doom Emacs](https://github.com/doomemacs/core) | Strong authorial viewpoint, explicit design philosophy and direct entrances to setup and documentation. |
-| [Dear ImGui](https://github.com/ocornut/imgui) | Community gallery, integration guidance, examples and help form separate but connected destinations. |
-| [bat](https://github.com/sharkdp/bat) | Concrete workflow integrations beside the commands that produce them. |
-| [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | Visually engaging results connected to reusable configuration. |
-| [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) | An invitation to explore a curated collection by the visitor's interests. |
-| [Mermaid](https://github.com/mermaid-js/mermaid) | Diagram syntax beside a rendered result, with routes to experimentation and reference. |
-| [Agent Skills](https://github.com/agentskills/agentskills) | A compact conceptual model before precise specification links. |
-| [Awesome README](https://github.com/matiassingers/awesome-readme) | A discovery catalogue; inspect its actual project links rather than applying a template. |
+| Masthead, logo, accent icons, original separators, illustrated covers | Recognition, personality and visual rhythm. Use local assets and deliberate visual relationships; no arbitrary decoration quota. |
+| Centred navigation, quick links, mini index, small typographic credits | Make the lobby feel deliberate and connect to actual destinations. Keep link text meaningful and readable when wrapped. |
+| Static/custom badges and linked marks | Format, compatibility, status, documentation, version or destinations. Prefer cohesive colours and accurate labels; do not imply endorsement or conformance without evidence. |
+| Dynamic badges (GitHub Actions, repository metadata, package registries) | Surface real CI, releases or community signals. Verify the source and branch, link to evidence, allow a text fallback. Do not invent CI, downloads, license, stability or support. External services may cache data or fail. |
+| Real screenshots, demos, recordings, small galleries and source links | Show capabilities, not marketing claims. Make actual results reproducible when possible; static text remains valuable. |
+| Native alerts, details/summary, code fences, math, tables, Mermaid, maps, STL | Give a different editorial form to distinct kinds of information. Verify renderer support; never hide a required condition or use tables as a fragile layout engine. |
+| Theme-aware picture, linked local SVG/PNG, simple supported HTML alignment and image sizing | Give the page a considered visual language within the host's restrictions. Provide fallback, accessible descriptions and legible small-screen layout. |
+| Community/credits/colophon, changelog, releases, issues and contributor routes | Make it feel like a living repository. Use real destinations; acknowledge sources and people appropriately. Don't create vanity metrics or fake endorsements. |
 
-Use a project's strongest truthful result or intrinsic aesthetic as a focal point. A curated gallery can reveal variety, a live demo can invite experimentation, and an unexpected technical fact can earn the next scroll. The choice is an editorial decision, not a required media type.
+For GIFs or terminal recording, [VHS](https://github.com/charmbracelet/vhs) is one option; generate actual demos, not fabricated screenshots. [Shields.io](https://shields.io/) offers static and dynamic badges. Custom SVG badges can be more coherent and avoid unnecessary third-party requests. A status badge is a factual statement; an ornamental mark is not.
 
-### A medium-specific toolkit
+GitHub references: [README behavior](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes), [basic formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), [theme-aware pictures](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github), [native diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams), [collapsed sections](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). Check what the actual renderer supports. Arbitrary inline CSS, JS, and scripting inside SVG are not a dependable publishing technique.
 
-| GitHub affordance | Useful application and limit |
-| --- | --- |
-| Local images, linked images, SVG/PNG | Original art, figures, screenshots, galleries and visual entrances. Keep essential content and text links outside the image. |
-| HTML picture and prefers-color-scheme sources | Distinct light/dark variants with a fallback image; test actual host behavior. |
-| Native alerts; details/summary | Distinct semantic panels and optional depth. Never collapse essential hazards or prerequisites. |
-| Fenced syntax, math, tables | Accurate commands, outputs, equations and comparisons. Do not misuse tables as arbitrary page layout. |
-| Native Mermaid, GeoJSON, TopoJSON, ASCII STL | Architecture, geographic or geometric models where supported. Provide text equivalents or fallback for other renderers. |
-| Animated GIFs and recordings | Reproducible time-dependent demonstrations; link input/source and provide a static route. Avoid motion as decoration that impairs reading. |
-| Meaningful badges, icons, custom marks | A few verified status signals, anchors or original visual motifs. Link actual release/CI evidence; do not fabricate adoption, endorsements or status. |
-| Repository navigation, Releases, Wiki, Discussions, Issues, contributor files and Pages | Connect the lobby to a real supporting publication. Use features that actually exist; no website required for a small repo. |
+## The lobby and its rooms
 
-Prefer native Markdown and supported HTML; the host controls typefaces, sanitisation and much of the layout. Do not assume arbitrary CSS, inline SVG scripting or JS will work. Compose original SVG assets with editable sources and consistent labels, use real screenshots for actual interfaces, and use media size economically. Check dark/light, narrow/normal, accessible labels and non-image fallback. Review the full scroll, not only the hero.
+A visitor wants to know what the project is, whether it is relevant, how to use it, where the deeper reference lives, and how to participate. Put a truthful premise, memorable element and useful next action early. Use a concise capability list, platform/installation routes and genuine examples as appropriate. A native repository status strip can establish context without several paragraphs. The main page should remain useful even without its images.
 
-Primary references: [README behavior](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes), [formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), [theme-aware pictures](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github), [native diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams), [collapsed sections](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). [VHS](https://github.com/charmbracelet/vhs) is an optional demonstration tool, not a mandatory dependency.
+Interior pages need their own forms. The first read is a journey; the hundredth is a lookup. A large collection may have sequential chapters, topic maps, task indexes, reference entries, cross-links and a glossary. A small project may only need a working example and reference links. Design the whole route before adding decoration.
 
-## Compose the lobby and the rooms
+## Teaching and visual composition
 
-Start with arrival: can the curious reader identify the project and its distinctive idea, the adopter find the first working action, the experienced user locate exact reference, and the contributor reach implementation and expectations? The README should make those routes visible without duplicating the whole documentation tree. Design in the context of GitHub's own surrounding interface. Leave room for the project rather than stacking several headers and logos.
+Use the source book mechanisms according to their roles: Sams' progression and recurring lesson identity; Dummies and Idiot's Guide context, friendly voice and misconceptions; Oxford's sustained argument and space; DK's visual relationships; O'Reilly's precision and real examples; Pogue's practical knowledge and layered expertise. Explain and test a mechanism in the Feynman spirit. [The evidence register](sources.md) records the editions and sampled pages.
 
-Design each interior page for its own function. A tutorial can use progressive discoveries, a large opening figure and a workshop. A reference might be dense, elegantly restrained and fast to search. An engineering review may need one excellent comparison figure and a sustained argument. A larger collection can benefit from recurring chapter identities, a conceptual index, topic cross-links and a visual vocabulary. A short bug fix explanation should not be inflated into a publication.
+Build a meaningful whole before unpacking its parts. Match examples to actual behavior, compare conditions, name exceptions, and offer a checked variation. Give operational text exact actions and results. A reference may be dense, a narrative expansive, a warning brief. The art director chooses hierarchy, typography within artwork, palette, scale, line weights and the amount of negative space; an annotated figure has an explanatory purpose, a decorative plate may simply be beautiful. Keep essential information in text.
 
-## The editorial toolkit
-
-A figure can show anatomy, causal sequence, change over time, two controlled alternatives, a real interface or a conceptual relationship. A caption should explain what to notice. Use expressive artwork as art; do not disguise it as measured evidence. Establish a palette, typography within artwork, alignment, consistent line weight and intentional contrast. Let major chapter openings differ from technical plates. Choose hierarchy, spacing and rhythm before polishing sentences.
-
-To teach a mechanism, find the distinction that makes a new prediction possible. Introduce a real question and a whole example. Explain the important steps, provide the exact contract, vary one condition and give a way to check the prediction. Distinguish assumptions and limits. A small runnable example or fixture is a modern companion disk. Link to the code and test where feasible.
-
-Use precise operational language and natural explanatory prose where each belongs. Keep essential safety conditions and prerequisites in the main route. Give an optional novice on-ramp or expert aside when it helps. Use cross-references, term review and further reading without mechanical repetition. A sustained argument should remain sustained; do not force everything into bullets. A factually accurate source inventory must survive any rewrite.
-
-## A final design question
-
-If the logo were removed, could this page belong to any unrelated project? Does its most memorable moment express something distinctive, and lead to something real? Does the identity continue into the rooms beyond the lobby? Does the reader have a reason to open another page?
-
-Those questions belong to the [review](review.md). They cannot be answered by counting images or badges.
+Review the result in its native setting: does it read like a living, distinctive repository as well as a serious publication? Are the small details integrated with the big idea? Does the aesthetic survive without banners and is it still recognisable? Follow the destinations, inspect actual rendering and ask a human to judge the pleasure of reading. See [review](review.md).
