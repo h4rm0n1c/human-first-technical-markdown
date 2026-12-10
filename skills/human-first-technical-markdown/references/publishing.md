@@ -10,7 +10,7 @@ A technical publication should be recognisable without its logo. Start with its 
 
 Think at two scales. The macro-composition establishes the opening, pace, hierarchy and relationship of pages. The fine details give the work texture: a tiny chapter mark, a carefully drawn rule, a badge, icon, quick link, caption, compact footer or recurring graphic treatment. They may serve beauty, identity, orientation, or evidence. Coherence does not require sparseness; decoration is not intrinsically bad. Neither should every square inch demand attention.
 
-## A dash of GitHub
+## The GitHub medium
 
 [Awesome README](https://github.com/matiassingers/awesome-readme) is a catalogue of this medium's repertoire. Its entries cover far more than cover images: badges, centred menus, custom artwork and separators, animated examples, icons, release/download routes, collapsible details, contributor sections, architectural maps, credits and community links. Use the catalogue to discover actual implementations, not as a compulsory template.
 
