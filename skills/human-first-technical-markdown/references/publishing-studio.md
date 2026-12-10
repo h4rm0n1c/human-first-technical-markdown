@@ -38,7 +38,7 @@ These are choices, not quotas. A compact reference entry may need only a table. 
 
 ## From a listing to a lesson
 
-Suppose a Git tutorial needs to explain why a file disappears from ordinary diff output after staging. Give a mental model before asking the reader to remember two commands. The [repository README](../../../README.md#one-file-three-versions) demonstrates this approach with a real diagram and read-only commands. The point is to connect an observation to the mechanism, then allow the reader to test it in their own project.
+Suppose a Git tutorial needs to explain why a file disappears from ordinary diff output after staging. Give a mental model before asking the reader to remember two commands. A diagram of the committed, staged and working copies of a tracked file, followed by read-only comparisons with `git diff` and `git diff --cached`, makes this relationship concrete. The point is to connect an observation to the mechanism, then allow the reader to test it in their own project.
 
 For larger guides, design an opening spread: orientation, a meaningful visual or first result, and a small map of the paths through the material. A figure can serve as an anchor that the reader recognizes when scrolling. Use a consistent, subject-appropriate palette for local graphics, not a fixed brand theme for all projects. Never make invented images look like actual results.
 

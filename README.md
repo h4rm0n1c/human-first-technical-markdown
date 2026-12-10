@@ -38,10 +38,10 @@ It is a small example, not a grand claim about the skill's performance. It demon
 
 The skill is Markdown. It does not require an API key, executable or additional runtime. The optional workshop above uses Python 3; the skill itself does not.
 
-From the root of the project you want to document, clone this repository beside it. The commands assume Git is installed and the destination directories do not already contain a copy of the skill.
+From the root of the project you want to document, clone this repository beside it. The commands install this research branch for evaluation. They assume Git is installed and the destination directories do not already contain a copy of the skill.
 
 ```sh
-git clone https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
+git clone --branch source-study-v3 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
 ```
 
 Choose the directory recognised by your coding agent.
