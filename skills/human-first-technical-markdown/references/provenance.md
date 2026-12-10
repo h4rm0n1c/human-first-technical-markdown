@@ -30,6 +30,10 @@ The original editorial experiment was applied to the root README, native README 
 
 The examples are linked rather than copied. Branch links may evolve; the blob hash records the exact file identity at verification. The evidence supports adoption of the rewritten native README, not a controlled evaluation of the style or its performance across agents.
 
+## Source-based follow-up
+
+The initial package underrepresented the visual and instructional craft of its influences. The [publishing studio](publishing-studio.md) now records specific techniques observed in samples, including Sams' differentiated listings and output, Dummies' visual cues, and Coding Horror's screenshot-led walkthrough. It distinguishes directly inspected material from publisher descriptions and translates the techniques into modern Markdown. This remains an editorial synthesis, not a controlled reader study.
+
 ## Packaging
 
 The skill uses the [Agent Skills specification](https://agentskills.io/specification): a named directory containing `SKILL.md` with YAML frontmatter and optional supporting references. No agent-specific tools, executable scripts, or network permissions are required by the skill itself. Agents may use their own repository inspection and validation tools when authorised.

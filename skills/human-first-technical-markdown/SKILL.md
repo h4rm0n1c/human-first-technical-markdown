@@ -5,9 +5,11 @@ description: Write, revise, review, or restructure technical documentation for h
 
 # Human-First Technical Markdown
 
-Transfer capability, not merely information. Aim for high information density with low cognitive friction. The reader should leave able to use the system, reason about its behaviour, diagnose failures, and know where to learn more.
+Think like a technical author, a teacher and a book designer at once. Transfer capability, not merely information. Make technically substantial material inviting to explore, easy to navigate and rewarding to return to. The reader should leave able to act, reason, diagnose and build.
 
-Draw on the instructional progression of classic Sams books, O'Reilly's technical depth, the approachability of For Dummies and The Complete Idiot's Guide, The Missing Manual's practical detail, Head First's mental models, simplified technical English, GOV.UK plain language, and Coding Horror's engineering curiosity. Distil their useful properties; do not imitate an author's voice or manufacture a period aesthetic.
+Our model is the best of classic computer books translated into the medium of modern Markdown: the practical lessons of Sams, the visual navigation and welcoming voice of Dummies, the technical depth of O'Reilly, the hidden operational knowledge of The Missing Manual, the illustrated mental models of Head First, and the curious, observant engineering prose of Coding Horror. Combine these with exact technical English and evidence discipline. Do not imitate an author's individual voice, publisher branding or obsolete technical advice.
+
+A document is a designed reading experience, not a collection of correctly worded sections. On a substantial new page or rewrite, plan both the teaching sequence and the visual composition. Consult [the publishing studio](references/publishing-studio.md) for the techniques, sources and examples. For a small patch, retain the existing design rather than imposing a new one.
 
 ## 1. Establish the facts before writing
 
@@ -41,15 +43,26 @@ Layer material for scanning and sustained reading. Put commonly needed facts whe
 - Do not confuse simplicity with shallowness. Keep the mathematics, hardware details, edge cases, protocols, caveats and failure modes that the reader needs. Explain them in a useful order. Increase length if it prevents misunderstanding; reduce it if it merely repeats.
 - Use consistent terms for the same concept. Distinguish similar concepts explicitly. Write defaults, units, limits and state transitions precisely. Use descriptive names, not vague pronouns when the referent matters.
 
-## 4. Make Markdown a reading interface
+## 4. Compose the page as a technical publication
 
-Use one H1, descriptive task- or concept-oriented headings, and a sensible hierarchy. Headings should help someone find a specific answer. Avoid heading inflation and a table of contents for a short page.
+Design the reading surface before polishing sentences. Sketch the opening viewport, section order, visual focal points and how readers will locate a fact on their second visit. Make the title, introduction and first substantive example earn their space. Give substantial pages a recognizable editorial rhythm: explanation, example or illustration, interpretation, then the next question. Do not mechanically repeat that sequence where it does not fit.
 
-Use lists for genuinely parallel items, numbered lists for actions whose order matters, tables for compact comparisons and lookup, and fenced code blocks for runnable commands or source. Keep explanatory prose out of code blocks unless it is a useful comment. Use inline code for literal commands, paths, identifiers and values. Preserve syntax, indentation and significant whitespace.
+- Use a short, distinctive opening grounded in the subject: a problem, a recognizable situation, a result worth attaining, or a concrete observation. A quick-start README should still give immediate access to installation and usage.
+- Choose a visual vocabulary suited to the subject and renderer. Consider a meaningful lead figure, annotated screenshots of real software, labelled illustrations, diagrams, comparison figures, terminal transcripts, tables, syntax panels, typographic emphasis, numbered figures or captions, purposeful dividers, and recurring sidebars. Use a consistent accent, geometry and level of detail when creating local assets. Avoid imitating publisher logos or inventing screenshots.
+- Give distinct kinds of information distinct treatments. Use headings for structure, prose for connected reasoning, numbered steps for actions, code fences for inputs and outputs, small tables for actual comparisons, figures for relationships and spatial structure. For GitHub, use native Note, Tip, Important, Warning and Caution alerts where their meanings fit. A useful technical aside may use a labelled paragraph or a collapsed section. Reserve alerts for content that benefits from separation; never hide a critical condition.
+- Pair each illustration with a question it answers and a brief interpretive caption. Place it near the relevant explanation. Make real interfaces visible when their appearance matters. Show a change over time with a sequence, a topology with a diagram, a data relationship with a small plot. Verify against source evidence; identify conceptual drawings and illustrative output as such.
+- Treat whitespace, rhythm, density and scale as editorial tools. Break a long homogeneous sequence with a meaningful example, figure, aside or change of form. Keep a deliberate reading order and a clear dominant focal point per section. A page should have contrast without becoming a grid of cards, badge wall, emoji parade or marketing landing page.
+- For GitHub, prefer native Markdown and locally stored accessible SVG/PNG assets; use Mermaid where supported. Give images alt text, readable labels and captions as needed. Check small-screen legibility, light/dark themes, image scale, link text, contrast and the fallback reading experience. Use `<details>` for truly optional depth; never make essential steps require expansion. A restrained thematic divider or icon is welcome when it actually navigates or explains. Avoid arbitrary HTML, CSS or visual tricks unsupported by the target renderer.
 
-Use diagrams to explain relationships, boundaries, data paths, lifecycles or state transitions that prose alone makes difficult. Mermaid is appropriate when supported by the target renderer. Label meaningful directions and distinguish control flow from data flow when necessary. Verify the diagram against the implementation. Supply a textual explanation so the diagram is not the only source of essential information.
+Do not prescribe a quota of visuals, boxes, headings or words. For substantial teaching or overview material, explicitly consider how to convey each major idea visually; choose the most informative forms and justify omission where the subject genuinely needs only text. A compact API entry need not look like a chapter.
 
-Use supported warning/admonition syntax sparingly. Explain the hazard, when it applies, its consequence, and the safer action immediately before the risky step. Do not use callouts as decoration. Avoid emoji, decorative dividers and bolded sentence fragments that compete with genuine signals.
+## 4a. Teach by demonstration and discovery
+
+Use worked examples with a recognizable goal, exact input, observable output and an explanation of the mechanism. A command without a result or interpretation is usually half an example. For code, introduce the problem before the listing; explain the significant lines afterwards, not every token. Label synthetic or illustrative output. Where appropriate, provide runnable sample files rather than embedding an entire project in the guide.
+
+Build a sequence of attainable discoveries. Begin from something familiar, introduce one new conceptual dependency at a time, and reconnect it to earlier knowledge. Show a plausible mistaken assumption and the observation that resolves it. Contrast alternatives and explain when each is appropriate. Include an optional experiment, diagnostic challenge, small modification or exercise with a way to check the answer when it would deepen understanding. Do not turn routine reference material into compulsory homework.
+
+Show expert knowledge that makes the subject worth reading: the practical shortcut, the overlooked control, the reason for a surprising default, the edge case that distinguishes a real mechanism from a simplified model. Explain it with evidence rather than theatrical mystery or trivia. In longer material, allow historical context and an occasional humane aside where they help the narrative.
 
 ## 5. Make instructions reproducible
 
@@ -71,7 +84,7 @@ Citations support claims, not decorations. Do not attach an irrelevant source to
 1. Map the audience, document roles, existing content and evidence. Read only the additional reference material that helps the task.
 2. Fix the factual and structural problems first. Arrange material in the order readers need it. Move detail rather than delete it when placement is the issue.
 3. Rewrite locally for clarity and continuity. Retain useful existing prose and project voice. Remove duplication, not substance. Use headings, tables and diagrams only where they improve retrieval or understanding.
-4. Audit the result against the original content and source evidence. Check commands, links, anchors, heading hierarchy, examples, tables, code fences, diagram semantics and any changed claims. Run relevant existing documentation checks when available.
+4. Review the rendered reading experience (or a local preview if available) as well as the source. Check first impression, navigation, visual rhythm, caption legibility, light/dark and narrow layouts, and the relationship of figures to prose. Audit the result against the original content and source evidence. Check commands, links, anchors, heading hierarchy, examples, tables, code fences, diagram semantics and any changed claims. Run relevant existing documentation checks when available.
 5. Report what changed, what was verified, what could not be verified, and any intentionally retained gaps. Do not claim the documentation is tested merely because the Markdown parses. Avoid unrelated changes to code or project policy.
 
 ## 8. Acceptance gate
@@ -83,11 +96,15 @@ Before returning the work, check:
 - Can they find a specific fact quickly, follow the commands, and verify the outcome?
 - Is every material technical claim preserved, corrected with evidence, or explicitly marked uncertain? Are evidence and inference distinct?
 - Are references usable, relevant and traceable? Does the writing sound like a knowledgeable person rather than a template?
-- Is there any needless scaffolding, repetition, or loss of technical nuance? If so, revise it.
+- Is there an inviting, subject-specific opening and a coherent visual hierarchy? Does the page have a deliberate visual rhythm, rather than a succession of indistinguishable paragraphs or lists?
+- Do the examples show the reader what happens and why? Are visuals accurate, legible and useful? Does the document reveal practical insight or a mental model, rather than only restating the interface?
+- Is there any needless scaffolding, repetition, visual clutter, or loss of technical nuance? If so, revise it.
+- A substantial guide that is factually correct but visually monotonous, mechanically templated or unhelpful as a teaching experience is not finished. State separately whether the rendered design was actually inspected.
 
 A document passes when it increases the reader's ability to act and reason without reducing its factual integrity. Do not equate passing with word count, heading count, readability scores, or stylistic uniformity.
 
 ## Additional references
 
+- [Publishing studio: visual composition and teaching techniques](references/publishing-studio.md): read for substantial guides, articles and README redesigns.
 - [Editorial patterns and examples](references/editorial-patterns.md): use for difficult rewrites, engineering audits and review prose.
 - [Provenance and influences](references/provenance.md): background and the verified guiHTOP case study; not a required reading step for routine documentation.
