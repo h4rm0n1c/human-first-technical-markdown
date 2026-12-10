@@ -1,98 +1,88 @@
 # Human-First Technical Markdown
 
-*The good computer book, reimagined for the repository.*
+![Open technical book with illustrated examples, code and notes. Read. Try. Understand. Return.](assets/bookshelf.svg)
 
-Remember the computer books that made you want to try something before you'd even finished the chapter? A diagram explained a mystery. A short program did something interesting. The little box in the margin told you about a trap you would otherwise have spent an afternoon finding.
+The best computer books made you want to sit down at a keyboard. They taught you something you could try, explained why it worked, and became the books you reached for again when you forgot a detail.
 
-Software documentation can do all of that. It doesn't have to look like a wall of text assembled from a project's source files.
+This project brings that craft to GitHub. It is an [Agent Skill](https://agentskills.io/specification) for writing and illustrating documentation that works as a tutorial, a guide and a reference — without sacrificing engineering accuracy.
 
-This is an [Agent Skill](https://agentskills.io/specification) for writing, illustrating and editing technical documentation. It brings the teaching craft of classic computer books into modern Markdown, without sacrificing the accuracy of an engineering manual.
-
-[See it in action](#one-file-three-versions) · [Install](#install-the-skill) · [Read the skill](skills/human-first-technical-markdown/SKILL.md) · [Explore the source material](skills/human-first-technical-markdown/references/publishing-studio.md)
+**[Install the skill](#install) · [Read a specimen chapter](docs/reading-a-counter.md) · [Study the source books](skills/human-first-technical-markdown/references/source-study.md) · [Open the skill](skills/human-first-technical-markdown/SKILL.md)**
 
 ---
 
-## One file, three versions
+## The reading room
 
-Consider a familiar problem: you've just staged a change in Git. You run `git diff` and the change seems to have vanished. Has Git lost it?
+A good technical publication offers several ways in. Choose the one that suits what you're doing.
 
-Not at all. The command is simply looking at a different pair of versions.
+| If you're here to… | Start with |
+| --- | --- |
+| Improve a real repository | [Install and invoke the skill](#install) |
+| See how the writing feels | [Workshop 01: Reading a counter](docs/reading-a-counter.md) |
+| Understand the editorial method | [The publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) |
+| Examine the research | [Field notes from the technical bookshelf](skills/human-first-technical-markdown/references/source-study.md) |
+| Review the agent's instructions | [SKILL.md](skills/human-first-technical-markdown/SKILL.md) |
 
-![Diagram of HEAD, index and working tree. git diff --cached compares HEAD with the index; git diff compares the index with the working tree.](assets/git-three-versions.svg)
+## A page should teach something
 
-*Figure 1. Git can compare the committed, staged and working copies of a file. Staging changes which comparison will reveal your edit.*
+Suppose you're building a network monitor. Two counter readings tell you that 600 bytes were transferred in two seconds. The calculation is simple. What happens when the next counter reading is smaller than the previous one?
 
-From the root of an existing Git repository with a tracked README, try these two read-only commands:
+![A counter reading changes from 1000 to 1600 bytes in two seconds, giving 300 bytes per second.](assets/counter-rate.svg)
 
-```sh
-git diff -- README.md
-git diff --cached -- README.md
-```
+*Figure 1. A change between two cumulative measurements gives a rate. The absolute reading alone doesn't.*
 
-The first shows unstaged changes to the file. The second shows staged changes relative to the last commit (assuming the repository has a commit). Either command can produce no output if the two versions it compares are identical. Neither alters your files.
+That little question leads into [a complete, runnable lesson](docs/reading-a-counter.md). You can predict an output, inspect the calculation, try a variation, and look up the function's contract. There is an optional deeper explanation for readers interested in counter resets and wraparound.
 
-> [!TIP]
-> When a change appears to have disappeared, run `git status --short` first. It tells you whether the changes are staged, unstaged or both. You can then choose the appropriate comparison.
+It is a small example, not a grand claim about the skill's performance. It demonstrates what a technical page can do when prose, illustration, examples and reference work together.
 
-The useful lesson isn't memorising two flags. It's understanding that Git has three states of the file and that the command chooses which two to compare. Once you see that, the apparently strange behaviour becomes predictable.
+## Install
 
-<details>
-<summary>Why this is a documentation example</summary>
+The skill is Markdown. It does not require an API key, executable or additional runtime. The optional workshop above uses Python 3; the skill itself does not.
 
-The opening introduces a specific problem. The figure supplies the mental model. The commands let a reader investigate their own repository; the paragraph explains the outcome. The tip teaches a related practical shortcut without interrupting the primary explanation. Each element has a different job.
-
-The diagram is original and conceptual, not a screenshot or a claimed test result. See Git's [diff manual](https://git-scm.com/docs/git-diff) for the exact command semantics.
-
-</details>
-
-## Install the skill
-
-The distributable unit is the directory containing `SKILL.md` and its references. It is plain Markdown; no executable, API key or additional runtime is needed.
-
-From the root of the project you want to document, clone this repository beside it. The following example assumes Git is installed and neither destination already exists.
+From the root of the project you want to document, clone this repository beside it. The commands assume Git is installed and the destination directories do not already contain a copy of the skill.
 
 ```sh
 git clone https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
 ```
 
-| Agent | Project skill directory |
+Choose the directory recognised by your coding agent.
+
+| Agent | Project skills directory |
 | --- | --- |
 | Codex | `.agents/skills/` |
 | Claude Code | `.claude/skills/` |
 | OpenCode | `.opencode/skills/` |
 
-For Codex, copy the complete directory:
+For Codex, install the complete directory with its reference material:
 
 ```sh
 mkdir -p .agents/skills
 cp -R ../human-first-technical-markdown/skills/human-first-technical-markdown .agents/skills/
 ```
 
-For other agents, substitute the corresponding path. Keep the reference files together with the skill. See the [Codex skills guide](https://developers.openai.com/codex/skills), [Claude Code skills](https://code.claude.com/docs/en/skills) and [OpenCode skills](https://opencode.ai/docs/skills) for their discovery rules.
+For another agent, substitute its directory. See the [Codex skills guide](https://developers.openai.com/codex/skills), [Claude Code skills guide](https://code.claude.com/docs/en/skills) or [OpenCode skills guide](https://opencode.ai/docs/skills) for discovery details.
 
-Start a new agent session, ask it to identify the skill, and try this on an existing README:
+Start a new agent session and ask it to identify the skill. Then give it a concrete task:
 
-> Apply human-first-technical-markdown to this README. Read the implementation and tests before editing. Design the reading experience as well as the prose. Preserve claims, requirements, examples, warnings and references; show me what you changed and what you couldn't verify.
+> Apply human-first-technical-markdown to our README. Inspect the implementation and tests before editing. Design both the first reading and the return visit. Preserve technical details, warnings and references. Verify what you can and tell me what remains unverified.
 
-Review its changes before committing. The skill guides the work but cannot guarantee correctness or access to the relevant hardware.
+Review the proposed changes before committing. A writing skill cannot guarantee factual correctness, agent compliance or access to the relevant hardware.
 
-## From the bookshelf to Markdown
+## From the bookshelf
 
-The old books had different strengths. Sams made the next lesson attainable. O'Reilly explained the machinery. Dummies gave readers visual landmarks and permission not to know everything yet. The Missing Manual supplied what the official manual left out. Head First made mechanisms visible. Coding Horror carried that tradition into the web through practical observation and screenshots.
+The method draws on actual examples from classic technical publishing, not nostalgia for a particular cover or typography. The [source-study notes](skills/human-first-technical-markdown/references/source-study.md) record the editions, passages and pages examined, along with access limitations.
 
-We are interested in their techniques rather than copying their branding. The goal is a document that a person wants to explore, learns something from, and can use again.
+Sams separates listings, results and analysis. Apple’s *Inside Macintosh* unites concept, usage and exact reference. Peachpit gives readers small visual tasks. Pogue gives beginners and experienced users different routes through a subject. O'Reilly's instructional books build competence through examples. Gookin and Coding Horror show how curiosity and practical insight make technical material worth reading.
 
-| Start here if you want to… | Read |
-| --- | --- |
-| Give an agent the complete workflow | [The skill](skills/human-first-technical-markdown/SKILL.md) |
-| Study figures, sidebars, worked examples and page composition | [The publishing studio](skills/human-first-technical-markdown/references/publishing-studio.md) |
-| Improve a precise technical paragraph or audit | [Editorial patterns](skills/human-first-technical-markdown/references/editorial-patterns.md) |
-| Trace the sources and history | [Provenance](skills/human-first-technical-markdown/references/provenance.md) |
+The aim is to preserve their useful mechanisms in the medium we actually use today. No fixed palette, mascot or heading scheme is imposed on other repositories.
 
-An early application was the Rust / Qt port of guiHTOP. Its [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) was carried into the upstream Rust branch unchanged at the time of verification. The [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) also illustrates the difference between implemented behaviour, passing builds and live hardware evidence. This establishes upstream inclusion, not a controlled reader study.
+## In practice
 
-## Work on the book
+An early editorial experiment was the Rust / Qt port of guiHTOP. The rewritten [native README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) appeared unchanged in the upstream Rust branch at verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) links behaviour and tests while distinguishing build evidence from live-platform verification.
 
-This repository is also a specimen of the method. Its [contributor instructions](AGENTS.md) require agents to use the skill on its own documentation. The first published version emphasised textual clarity and evidence; this proposed revision restores editorial composition and teaching as explicit requirements.
+The packaged skill is a reconstruction of that earlier methodology. Upstream inclusion is encouraging, but not a reader study. The current research revision remains experimental; comparative agent trials, rendered GitHub review and reader evaluation are outstanding.
 
-The revised skill still needs rendered-page review, reader trials and comparative agent evaluations. Improvements should be demonstrated in actual documents, not inferred from how persuasive the instruction file sounds.
+## Work on this publication
+
+The repository is a specimen of its own method. [Contributor instructions](AGENTS.md) require the editorial skill to be applied to its own documentation. When the skill changes, demonstrate the change in a real example and record the evidence. A polished instruction file alone is not proof that an agent can produce a good publication.
+
+*Sources, history and limitations: [Provenance](skills/human-first-technical-markdown/references/provenance.md).*

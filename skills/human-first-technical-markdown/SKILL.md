@@ -64,6 +64,20 @@ Build a sequence of attainable discoveries. Begin from something familiar, intro
 
 Show expert knowledge that makes the subject worth reading: the practical shortcut, the overlooked control, the reason for a surprising default, the edge case that distinguishes a real mechanism from a simplified model. Explain it with evidence rather than theatrical mystery or trivia. In longer material, allow historical context and an occasional humane aside where they help the narrative.
 
+## 4b. Design for two journeys through the same material
+
+For substantial documentation, design both the first reading and the return visit. A learner follows the sequence of discoveries; a returning practitioner jumps straight to a task, symbol, decision or error. Make both routes work without duplicating the whole document.
+
+- Give the reader a map of the publication: a compact, descriptive route to the task guide, explanation, reference and troubleshooting material as appropriate. In a longer guide, use stable anchors, meaningful headings, cross-references and a small topic index; in a short README, keep the map light. Link directly to specific sections rather than repeatedly sending the reader to a home page.
+- A substantial lesson can start with a whole working example and its result, then dissect it. Teach only the conceptual prerequisites needed to make the next discovery; name deferred details and link to them. Explain the invariant or transferable idea after the reader has something concrete to attach it to.
+- Offer optional on-ramps for readers missing a prerequisite and optional expert asides for people who want implementation depth or edge cases. Do not force every reader through both. Keep prerequisites, correctness conditions and warnings in the main path when essential. Use descriptive details summaries or short labelled insets where supported.
+- For a technical API or hardware chapter, provide concept, usage and exact reference as distinct routes when warranted. The reference can be dense: signatures, parameter meanings, units, limits, register layouts, return values, state conditions and error cases. Link the relevant references from the teaching path.
+- When an example teaches a mechanism, show its input, result, interpretation and a variation that changes one condition. Give a way to check the answer. Provide small runnable companion files or sample projects with dependencies and reproducible commands when helpful. Keep them in the repository and test them where safe; distinguish verified output from illustrative output. Avoid duplicating a large listing in several places.
+- Use pictures as evidence or explanation, not just as decoration. Annotate the exact region a reader needs to inspect; label the important fields, changes and relationships. A caption must tell the reader what the figure demonstrates, not merely identify the picture. Show a before/after or two contrasting conditions when the comparison reveals the mechanism.
+- Make the voice worth reading: anticipate a plausible misconception or frustration and answer it at the moment it occurs. Show why a detail matters in practice. Use a familiar analogy only when its correspondence is clear, and identify where it breaks. Let appropriate humour arise from the subject, not from obligatory jokes or fake enthusiasm.
+
+For difficult work, consult [the primary-source field notes](references/source-study.md) and the [publishing studio](references/publishing-studio.md). A counter-rate specimen in the distribution repository's documentation demonstrates several of these patterns together in this repository; it is an illustration of the method, not a requirement to use its particular design or runtime.
+
 ## 5. Make instructions reproducible
 
 - State the operating system, shell, working directory, prerequisites, permissions and version constraints when relevant. Separate materially different platforms or modes; do not imply one command fits all.
@@ -97,6 +111,8 @@ Before returning the work, check:
 - Is every material technical claim preserved, corrected with evidence, or explicitly marked uncertain? Are evidence and inference distinct?
 - Are references usable, relevant and traceable? Does the writing sound like a knowledgeable person rather than a template?
 - Is there an inviting, subject-specific opening and a coherent visual hierarchy? Does the page have a deliberate visual rhythm, rather than a succession of indistinguishable paragraphs or lists?
+- Can a first-time reader learn the subject in a coherent order, and can a returning reader jump directly to an answer? If the audience spans expertise levels, are both routes usable without forcing one group through the other's material?
+- Does a substantial lesson offer something the reader can actually try, with a checkable result and an interpretation? Is there a useful path to exact reference or troubleshooting when the task requires it?
 - Do the examples show the reader what happens and why? Are visuals accurate, legible and useful? Does the document reveal practical insight or a mental model, rather than only restating the interface?
 - Is there any needless scaffolding, repetition, visual clutter, or loss of technical nuance? If so, revise it.
 - A substantial guide that is factually correct but visually monotonous, mechanically templated or unhelpful as a teaching experience is not finished. State separately whether the rendered design was actually inspected.
@@ -105,6 +121,7 @@ A document passes when it increases the reader's ability to act and reason witho
 
 ## Additional references
 
+- [Primary-source field notes](references/source-study.md): edition-specific observations, evidence locations, limits and editorial translations.
 - [Publishing studio: visual composition and teaching techniques](references/publishing-studio.md): read for substantial guides, articles and README redesigns.
 - [Editorial patterns and examples](references/editorial-patterns.md): use for difficult rewrites, engineering audits and review prose.
 - [Provenance and influences](references/provenance.md): background and the verified guiHTOP case study; not a required reading step for routine documentation.

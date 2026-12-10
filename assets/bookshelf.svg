@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="t d">
+<title id="t">The technical bookshelf, translated into Markdown</title><desc id="d">An illustrated editorial mark: a small open book with a diagram, listing and note, beside the words Read, Try, Understand, Return.</desc>
+<rect width="900" height="230" rx="12" fill="#f5f0e5"/>
+<path d="M24 18H876" stroke="#1d625e" stroke-width="4"/>
+<g transform="translate(36 43)">
+<path d="M12 6Q89-11 159 10Q230-11 306 6V149Q231 135 159 155Q89 135 12 149Z" fill="#fffdf8" stroke="#365b5a" stroke-width="2.5"/>
+<path d="M159 10V155" stroke="#365b5a" stroke-width="2.5"/>
+<path d="M29 24h110M29 32h70" stroke="#365b5a" stroke-width="5" stroke-linecap="round"/>
+<g fill="#2b7770"><rect x="29" y="48" width="40" height="24" rx="3"/><rect x="99" y="48" width="40" height="24" rx="3"/></g><path d="M69 60h30" stroke="#365b5a" stroke-width="2"/>
+<g stroke="#9ca9a1" stroke-width="3" stroke-linecap="round"><path d="M29 85h110M29 94h100M29 103h110M29 112h80M178 25h105M178 34h75M178 119h106M178 128h82"/></g>
+<rect x="176" y="47" width="112" height="31" rx="3" fill="#e2eae5"/><path d="M184 56h63M184 65h90" stroke="#365b5a" stroke-width="3" stroke-linecap="round"/>
+<rect x="176" y="85" width="112" height="25" rx="3" fill="#f0dfb8"/><path d="M176 85v25" stroke="#9a681f" stroke-width="5"/><path d="M186 94h82M186 102h65" stroke="#946b2e" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g fill="#243b3d"><text x="386" y="80" font-family="Georgia,serif" font-size="37" font-weight="bold">Read. Try. Understand.</text><text x="386" y="126" font-family="Georgia,serif" font-size="37" font-weight="bold">Return.</text><text x="388" y="169" font-family="system-ui,sans-serif" font-size="21">The craft of the technical book,</text><text x="388" y="195" font-family="system-ui,sans-serif" font-size="21">made native to the repository.</text></g>
+</svg>

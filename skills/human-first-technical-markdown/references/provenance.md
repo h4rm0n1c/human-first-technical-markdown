@@ -34,6 +34,10 @@ The examples are linked rather than copied. Branch links may evolve; the blob ha
 
 The initial package underrepresented the visual and instructional craft of its influences. The [publishing studio](publishing-studio.md) now records specific techniques observed in samples, including Sams' differentiated listings and output, Dummies' visual cues, and Coding Horror's screenshot-led walkthrough. It distinguishes directly inspected material from publisher descriptions and translates the techniques into modern Markdown. This remains an editorial synthesis, not a controlled reader study.
 
+## Primary-source study (research revision)
+
+The [field notes](source-study.md) record the passages and available page images inspected on 10 December 2026, including their evidence limits. The revision translates them into dual reading routes, complete worked examples and companion files, optional prerequisite and expert layers, explanatory figures and exact reference material. The example in the distribution repository is a deterministic synthetic counter exercise. It is not evidence of human comprehension or a cross-agent benchmark.
+
 ## Packaging
 
 The skill uses the [Agent Skills specification](https://agentskills.io/specification): a named directory containing `SKILL.md` with YAML frontmatter and optional supporting references. No agent-specific tools, executable scripts, or network permissions are required by the skill itself. Agents may use their own repository inspection and validation tools when authorised.

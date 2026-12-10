@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d">
+<title id="t">A counter is not a rate</title><desc id="d">Two readings at zero and two seconds: 1000 and 1600 bytes. Difference 600 bytes over two seconds gives 300 bytes per second.</desc>
+<rect width="900" height="420" rx="12" fill="#f6f2e9"/>
+<path d="M30 24H870" stroke="#1d625e" stroke-width="5"/>
+<g font-family="Georgia,serif" fill="#243b3d"><text x="35" y="69" font-size="32" font-weight="bold">A counter is not a rate.</text><text x="35" y="100" font-size="20">Read twice. Subtract. Divide by time.</text></g>
+<g font-family="system-ui,sans-serif" fill="#243b3d">
+<rect x="35" y="129" width="320" height="132" rx="6" fill="#fffdf8" stroke="#678481" stroke-width="2"/>
+<rect x="545" y="129" width="320" height="132" rx="6" fill="#fffdf8" stroke="#678481" stroke-width="2"/>
+<text x="53" y="159" font-size="18" font-weight="600">FIRST READING · t = 0 s</text><text x="563" y="159" font-size="18" font-weight="600">SECOND READING · t = 2 s</text>
+<text x="53" y="210" font-size="40" font-weight="700">1,000</text><text x="563" y="210" font-size="40" font-weight="700">1,600</text>
+<text x="53" y="240" font-size="19">bytes</text><text x="563" y="240" font-size="19">bytes</text>
+<path d="M375 193H520l-13-10m13 10-13 10" fill="none" stroke="#1d625e" stroke-width="3"/>
+<text x="448" y="178" text-anchor="middle" font-size="22" font-weight="700" fill="#1d625e">+600 B</text>
+<text x="448" y="226" text-anchor="middle" font-size="20">2 s</text>
+<path d="M195 267V286H705V267" fill="none" stroke="#77756e" stroke-width="2"/>
+<rect x="174" y="302" width="552" height="82" rx="7" fill="#1d625e"/>
+<text x="450" y="353" text-anchor="middle" fill="#ffffff" font-size="31" font-weight="700">600 B ÷ 2 s = 300 B/s</text>
+</g></svg>

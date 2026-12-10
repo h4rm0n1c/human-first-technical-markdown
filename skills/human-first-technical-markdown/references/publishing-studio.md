@@ -4,6 +4,8 @@ A good computer book has several layers. Its narrative builds a mental model; it
 
 ## Read the source material, not just the brand names
 
+The [primary-source field notes](source-study.md) supersede the earlier sample-level research summary below where more precise evidence is now available. In particular, the follow-up includes Apple's developer reference tradition, Peachpit's visual task units and actual Pogue chapter excerpts. Use the access labels and page locations in the field notes rather than assuming a complete book was inspected.
+
 The table below records specific techniques observed in accessible source samples and identifies what to carry into Markdown. These are editorial influences, not a requirement to copy their look or text.
 
 | Source | Observed technique | Translation |
