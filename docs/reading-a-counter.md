@@ -8,7 +8,7 @@ A network monitor reports 1,600 bytes. That might be a busy interface, a quiet o
 
 ![Two counter observations at zero and two seconds, with a rise of 600 bytes and an interval of two seconds.](../assets/counter-rate.svg)
 
-*Figure 1. The slope between the observations measures change per unit of time.*
+*Figure 1. The slope of the line joining the observations measures average change per unit of time; it does not establish the path between them.*
 
 ## Try it
 
@@ -40,7 +40,7 @@ def rate(before, after, seconds):
     return (after - before) / seconds
 ```
 
-Subtracting removes the bytes accumulated before the measurement interval began. Dividing by elapsed seconds turns the interval's count into a rate. That is why idle and unknown must be different outcomes: zero is a valid measurement, whereas an invalid interval is not a measurement at all.
+Subtracting removes the bytes accumulated before the measurement interval began. Dividing by elapsed seconds turns the interval's count into its average rate. That is why idle and unknown must be different outcomes: zero is a valid measurement, whereas an invalid interval is not a measurement at all.
 
 A device may reset, or a fixed-width counter may wrap. Either can make the second reading smaller. Without the counter's width and independent evidence about resets and the number of wraps, the two readings cannot disambiguate those cases. This function declines to invent an answer.
 

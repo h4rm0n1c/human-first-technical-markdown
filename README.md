@@ -29,11 +29,11 @@ The two workshops include editable examples and a way to test your understanding
 
 A network interface has transferred 1,600 bytes. Is that fast or slow?
 
-On its own, the number tells us nothing about speed. A second reading, taken at a known interval, turns a running total into a rate.
+On its own, the number tells us nothing about speed. A second reading, taken at a known interval, turns a running total into an average rate over that interval.
 
 ![A plotted counter increases from 1,000 to 1,600 bytes over two seconds. The slope is 300 bytes per second.](assets/counter-rate.svg)
 
-*The slope, not the height, is the rate. A counter that resets requires different treatment from one that stands still.*
+*The slope between the observations, not their height, is the average rate. A counter that resets requires different treatment from one that stands still.*
 
 That distinction is the beginning of [a complete, runnable chapter](docs/reading-a-counter.md), not just a definition. It demonstrates what the skill asks for: a question worth answering, a visible mechanism, exact conditions, an experiment and a route back to the reference.
 
