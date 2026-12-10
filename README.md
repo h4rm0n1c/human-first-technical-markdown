@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://agentskills.io/"><img src="assets/badge-format.svg" alt="Format: Agent Skills"></a>
   <a href="#quick-start"><img src="assets/badge-runtime.svg" alt="Runtime: none"></a>
-  <a href="#project-status"><img src="assets/badge-edition.svg" alt="Edition 08: research"></a>
+  <a href="#project-status"><img src="assets/badge-edition.svg" alt="Edition 08: initial"></a>
   <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/stargazers"><img src="https://img.shields.io/github/stars/h4rm0n1c/human-first-technical-markdown?style=flat&amp;color=176c69" alt="GitHub stars"></a>
 </p>
 
@@ -27,7 +27,7 @@ Install the complete skill directory in the project you want to document. No run
 From the target project's root, with Git and a POSIX shell, assuming the sibling clone and destination skill directory do not already exist:
 
 ```sh
-git clone --branch fresh-synthesis-v8 https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
+git clone --branch main https://github.com/h4rm0n1c/human-first-technical-markdown.git ../human-first-technical-markdown
 mkdir -p .agents/skills
 cp -R ../human-first-technical-markdown/skills/human-first-technical-markdown .agents/skills/
 ```
@@ -110,13 +110,13 @@ CONTRIBUTING.md        Feedback and review
 ## Project status
 
 > [!NOTE]
-> Edition 08 is a research candidate. The small graphics have been rendered and inspected locally; the entire hosted README, human aesthetic approval and comparative agent trials remain unverified. A distribution license has not yet been chosen.
+> Edition 08 is the initial public baseline on `main` (version 0.1.0). The small graphics have been rendered and inspected locally. Full hosted rendering across themes and widths, independent aesthetic review and comparative agent trials remain outstanding. A distribution license has not yet been chosen.
 
 The earlier Rust/Qt [guiHTOP README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) reached upstream unchanged at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) distinguished cross-build from live-platform evidence. That is encouraging adoption, not a general effectiveness study.
 
-This repository is a diagnostic specimen of the skill. Read the [contribution guide](CONTRIBUTING.md) and [compare editions 07 and 08](https://github.com/h4rm0n1c/human-first-technical-markdown/compare/fresh-synthesis-v7...fresh-synthesis-v8).
+This repository is a diagnostic specimen of the skill. See the [initial release notes](RELEASE.md), [edition archive](docs/editions.md), and [contribution guide](CONTRIBUTING.md). The seven research branches remain accessible at their original tips for historical comparison; `main` is the maintained baseline.
 
 <p align="center"><img src="assets/colophon.svg" alt="" width="600"></p>
 <p align="center"><sub>THE TECHNICAL READING ROOM / EDITION 08<br>
-<a href="https://github.com/h4rm0n1c/human-first-technical-markdown/graphs/contributors">Contributors</a> · <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/issues">Issues</a> · <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/commits/fresh-synthesis-v8/">Edition history</a><br>
+<a href="https://github.com/h4rm0n1c/human-first-technical-markdown/graphs/contributors">Contributors</a> · <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/issues">Issues</a> · <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/commits/main/">Edition history</a><br>
 Read with curiosity. Leave able to do something.</sub></p>
