@@ -1,7 +1,5 @@
-# Working on Human-First Technical Markdown
+# Working on this publication
 
-Before writing or revising documentation in this repository, read [the skill](skills/human-first-technical-markdown/SKILL.md) and apply its editorial workflow to the changes. This includes changes to the skill itself, not just the README.
+Apply [human-first-technical-markdown](skills/human-first-technical-markdown/SKILL.md) to its own repository. Read the [design charter](skills/human-first-technical-markdown/references/charter.md) before a substantial edit or any skill revision. The charter is normative; preserve the eight user-confirmed influences, two language registers and six independent quality dimensions. Never silently substitute a different canon, drop references, equate simplicity with brevity, or make visual beauty merely a proxy for comprehension.
 
-Use the existing [editorial patterns](skills/human-first-technical-markdown/references/editorial-patterns.md) for examples and evaluation cases. Preserve the distinction between verified upstream adoption and unmeasured reader or agent outcomes. Check the [provenance notes](skills/human-first-technical-markdown/references/provenance.md) before changing claims about the project's influences or history.
-
-Keep the distributable skill self-contained. For any change to its instructions, explain the problem the change addresses, check for lost or contradictory guidance, and add or revise an evaluation example if needed. Verify paths and commands against the repository and report the limits of any checks performed.
+Inspect source material and actual page rendering where possible. Record edition and page references; distinguish source observations, interpretations and application decisions. Do not upload supplied books or copied illustrations. Use original assets and examples. Follow the [acceptance protocol](skills/human-first-technical-markdown/references/acceptance.md); report unverified gates rather than declaring success. Preserve earlier revisions and do not merge a research branch without approval.

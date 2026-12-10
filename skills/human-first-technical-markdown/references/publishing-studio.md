@@ -1,62 +1,55 @@
 # The publishing studio
 
-A good computer book has several layers. Its narrative builds a mental model; its figures make mechanisms visible; its listings let the reader reproduce results; its sidebars offer shortcuts and warnings; its index and headings make the same material useful a second time. Modern Markdown can reproduce much of that functionality without trying to look like a scanned book.
+*Composition, illustration, prose and teaching are the same design problem.*
 
-## Read the source material, not just the brand names
+Read [the charter](charter.md) for the normative requirements and [the source shelf](corpus-study.md) for evidence. Use this studio to make decisions, not to impose a visual template.
 
-The [primary-source field notes](source-study.md) supersede the earlier sample-level research summary below where more precise evidence is now available. In particular, the follow-up includes Apple's developer reference tradition, Peachpit's visual task units and actual Pogue chapter excerpts. Use the access labels and page locations in the field notes rather than assuming a complete book was inspected.
+## Select an editorial character
 
-The table below records specific techniques observed in accessible source samples and identifies what to carry into Markdown. These are editorial influences, not a requirement to copy their look or text.
-
-| Source | Observed technique | Translation |
+| Publication mood | Useful source mechanism | Digital treatment |
 | --- | --- | --- |
-| Aitken and Jones, *Teach Yourself C in 21 Days*, 4th ed. [1] | Distinct program, output and analysis treatments; syntax examples; do/don't panels; workshops; debugging exercises | A complete worked example, exact code, result and explanation; optional challenge; contrasting choices |
-| Taylor and Armstrong, *Sams Teach Yourself UNIX in 24 Hours*, 2nd ed. (1998) [2] | Short instructional units with objectives and workshops | Reachable milestones, a concrete first result, cumulative understanding |
-| Wiley's history of *For Dummies* [3] | Recurring illustrated cues for tips, reminders, danger and technical asides; distinct typographic hierarchy | Native alerts, optional deeper explanation, deliberate headings, consistent visual language |
-| Schwartz and Christiansen, *Learning Perl*, 2nd ed. (1997) [4] | Carefully paced lessons, short code examples and exercises; deeper reference distinguished from introductory study | Teach a small concept in context, then provide a route to detailed reference |
-| Pogue, *Mac OS 9: The Missing Manual* (2000) [5] | Addresses missing practical documentation; publisher account and contemporary review describe useful explanation of memory and other everyday tasks | Explain the hidden operational detail and connect it to a real problem. This source was reviewed via publisher and contemporary descriptions, not a full scan |
-| Freeman et al., *Head First Design Patterns* (2004) [6] | Concrete scenario develops into a design problem, alternative approaches, implementation and testing; illustrations support the explanation | A meaningful example that evolves; show why the first solution fails; visualise the mechanism |
-| Atwood, Task Manager article (2005) [7] | Opens with a familiar predecessor; proceeds through actual interface screenshots, overlooked controls, metric meanings and practical judgement | An illustrated walk through a system from familiar to surprising, with evidence and useful personal observation |
+| A practical expedition | Sams progression and Dummies approachability | Distinct section openings, short achievable goals, examples, task routes and occasional illustrated asides. |
+| An elegant explanation | Oxford's argument and Feynman-style reconstruction | A compelling question, continuous prose, a precise conceptual distinction, a carefully selected figure and further reading. |
+| A visual atlas | DK's topic spread and contextual diagrams | Original thematic illustration, high contrast title, clear conceptual maps, meaningful colour and cross-links. |
+| A serious engineering desk reference | O'Reilly's examples and exact reference | Precise tables, listings, input/output, labelled diagrams, reference anchors and citations. |
+| An experienced user's companion | Missing Manual's expertise-specific panels | Practical discoveries, traps, alternate workflows, actual interface evidence and optional background. |
 
-Sams and Dummies are especially important: their visual signals are not decoration. They tell the reader what kind of information they are looking at before the reader processes it. That distinction was underdeveloped in the initial skill.
+Most substantial publications combine several modes. Select the blend from the subject and audience; do not copy a publisher's colours, logo or branded layouts.
 
-## A grammar for the reading surface
+## Art direction in a constrained medium
 
-| Reader needs to… | Prefer… |
-| --- | --- |
-| Recognise a system or screen | A real screenshot with restrained labels and a caption |
-| Understand components, boundaries or flow | A small, accurate diagram with a reading direction and meaningful labels |
-| Compare related alternatives | A compact table or paired illustrations; explain the decision |
-| Learn a command or API | Goal, runnable input, result, interpretation; optional extension |
-| Avoid a mistake | A specific warning immediately before the risky action |
-| Remember a useful invariant | An emphasized note or short labelled inset |
-| Find an overlooked capability | A short tip embedded at the moment it becomes relevant |
-| Explore without derailing a tutorial | A technical aside or genuinely optional collapsed section |
-| Recognize recurring ideas across chapters | Consistent headings, figure treatment, navigation and terminology |
+Start with a thumbnail sketch of the opening, a typical interior section and a reference section. Think in terms of visual mass, alignment, density, scale, empty space and sequence. Decide what the eye encounters first and where it rests. Let a dominant visual moment breathe. Keep the text readable beside it.
 
-These are choices, not quotas. A compact reference entry may need only a table. A GUI guide normally needs the actual interface. A dense architectural chapter may require several small, carefully scoped figures rather than one enormous flowchart. Preserve technical substance and do not turn all prose into list items.
+Make an original, reusable visual vocabulary. Select a limited palette with enough contrast in the target theme, a recurring shape or motif appropriate to the subject, a consistent illustration line weight and label system, a coherent caption convention and a hierarchy of headings. Allow intentional variation: a striking part opening and restrained reference pages are not contradictory. An ornamental mark can establish personality even when it teaches nothing; don't make it masquerade as a technical figure. Avoid arbitrary repetition of the same composition on every page.
 
-## From a listing to a lesson
+On GitHub, typography and layout are host-controlled. Design with the rendered hierarchy, native paragraphs, code fences, alert semantics, images, relative links and details. Create original SVG artwork where exact geometry or a distinctive visual system helps; use PNG for real screenshots. A self-contained coloured figure can work on light and dark surfaces. A purely visual panel must not contain the only copy of critical instructions or source evidence. Decorative artwork has empty alt text where appropriate; explanatory artwork has meaningful alt text and text equivalents.
 
-Suppose a Git tutorial needs to explain why a file disappears from ordinary diff output after staging. Give a mental model before asking the reader to remember two commands. A diagram of the committed, staged and working copies of a tracked file, followed by read-only comparisons with `git diff` and `git diff --cached`, makes this relationship concrete. The point is to connect an observation to the mechanism, then allow the reader to test it in their own project.
+Use whitespace and typographic contrast without gimmicks. Check the first viewport, scroll sequence, and image/paragraph relationship. Test native light and dark themes and narrow widths when possible. If only a local preview is available, label it as such.
 
-For larger guides, design an opening spread: orientation, a meaningful visual or first result, and a small map of the paths through the material. A figure can serve as an anchor that the reader recognizes when scrolling. Use a consistent, subject-appropriate palette for local graphics, not a fixed brand theme for all projects. Never make invented images look like actual results.
+## Eight practical devices
 
-## Editorial proof
+| Device | Use it when | Avoid |
+| --- | --- | --- |
+| Editorial opener | A substantial page needs identity or an inviting entry | Giant unrelated cover or repeated marketing slogans |
+| Annotated anatomy | Parts and their relationships matter | Dense unlabelled screenshot or fictional interface evidence |
+| Controlled comparison | One change reveals a mechanism | Comparing unrelated states without explaining confounders |
+| In-context panel | Background or a neighbouring concept helps | Dumping prerequisites into optional content |
+| Workshop | The reader can change a condition and check the result | Unnecessary quizzes in lookup material |
+| Expert aside | A subtle exception, shortcut or deeper mechanism deserves its own route | Hiding essential constraints |
+| Term review / exact contract | Precision and later lookup matter | Redefining already familiar vocabulary just to fill a template |
+| Source trail | A claim or method needs verification or deeper study | Generic homepage link or invented citation |
 
-Assess a substantial draft in four independent dimensions: technical fidelity, teaching, retrieval and visual composition. Do not let high marks in one conceal failure in another. Examine the rendered page in the target renderer when available. Check the first viewport, a typical middle section, and the return visit. Ask whether a reader can recognize what a figure means, find a command, understand why it works, and remember the central idea. If no render or human trial is available, distinguish a source inspection from actual visual or comprehension validation.
+## Prose and references
 
-For GitHub-specific design, consult the supported Markdown syntax [8], expandable sections [9], and theme-aware images [10]. Do not depend on arbitrary CSS or hide essential instructions.
+Build a paragraph around a single connected idea. Teach the important mechanism before piling on incidental facts. Alternate connected explanation with visual or operational material where the content calls for it. Vary paragraph and sentence lengths naturally. Prefer a sustained argument when the subject requires it. For a procedure, use exact action sentences and visible outcomes; do not bury a hazardous condition in a joke.
 
-## References
+When using analogy, identify the correspondence and limits. When making an empirical or technical assertion, cite primary evidence near the assertion, link to actual files and tests, and label what is illustrative. In substantial reports use a consistent clickable references scheme. Do not turn a bibliography into a substitute for supporting a specific claim.
 
-1. Peter Aitken and Bradley L. Jones, *Teach Yourself C in 21 Days*, 4th ed., introduction and Day 7: https://kldp.org/files/c%2Bin%2B21%2Bdays.pdf
-2. Dave Taylor and James C. Armstrong Jr., *Sams Teach Yourself UNIX in 24 Hours*, 2nd ed., 1998: https://www.oreilly.com/library/view/sams-teach-yourself/0672314800/
-3. Wiley, *Dummies through the Ages*, chapter 1, especially printed pp. 8–9: https://catalogimages.wiley.com/images/db/pdf/9781118027332.excerpt.pdf
-4. Randal L. Schwartz and Tom Christiansen, *Learning Perl*, 2nd ed., 1997: https://www.oreilly.com/library/view/learning-perl-second/1565922840/
-5. O'Reilly, *Mac OS 9: The Missing Manual*, publisher announcement, 2000: https://www.oreilly.com/pub/pr/742 ; contemporary TidBITS review: https://tidbits.com/2000/08/28/bookbits-mac-os-9-the-missing-manual/
-6. Eric Freeman, Elisabeth Robson, Bert Bates and Kathy Sierra, *Head First Design Patterns*, 2004, chapter 1 preview: https://www.oreilly.com/library/view/head-first-design/0596007124/ch01.html
-7. Jeff Atwood, “Everything you always wanted to know about Task Manager but were afraid to ask,” 21 September 2005: https://blog.codinghorror.com/everything-you-always-wanted-to-know-about-task-manager-but-were-afraid-to-ask/
-8. GitHub, “Basic writing and formatting syntax”: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-9. GitHub, “Organizing information with collapsed sections”: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections
-10. GitHub Blog, “How to make your images in Markdown on GitHub adjust for dark mode and light mode”: https://github.blog/developer-skills/github/how-to-make-your-images-in-markdown-on-github-adjust-for-dark-mode-and-light-mode/
+## Work examples at the right scale
+
+- **Short PR:** change summary, mechanism, evidence, limitation and relevant links; use a table or one figure only if warranted. Strong explanatory prose is the aesthetic at this scale.
+- **Repository README:** a composed introduction and immediate useful action, navigational routes and a recognisable project identity. Use art if it adds beauty or insight; keep actual instructions textual.
+- **Technical chapter:** establish a real question, develop the mechanism, show a worked comparison, provide exact reference and an optional experiment. Use a deliberate visual composition.
+- **Multi-chapter collection:** choose recurring part/chapter identifiers, figure styles, motifs and an overview plus a detailed navigation system. Individual chapters may take very different forms.
+
+See the distribution repository's original specimen, **The drawing and the window**, for one possible interpretation. The older counter exercise is a separate, simpler example. Neither is a mandatory template. Review the work using [the independent gates](acceptance.md).

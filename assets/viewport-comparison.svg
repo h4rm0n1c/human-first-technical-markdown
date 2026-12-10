@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" role="img" aria-labelledby="title desc">
+<title id="title">Three ways to fit a drawing</title><desc id="desc">A square drawing in three 2:1 windows. Meet preserves and fits, slice preserves and clips, none stretches.</desc>
+<defs><g id="drawing"><rect width="100" height="100" fill="#dfe8df"/><circle cx="50" cy="50" r="40" fill="#246a75"/><circle cx="50" cy="50" r="10" fill="#f5bd58"/></g><clipPath id="frame"><rect width="240" height="120"/></clipPath></defs>
+<rect width="720" height="580" rx="9" fill="#f5f0e5"/>
+<path d="M20 20H700" stroke="#246a75" stroke-width="4"/>
+<g font-family="Georgia,serif" fill="#243b3d"><text x="28" y="58" font-weight="bold" font-size="32">One drawing. Three choices.</text></g>
+<g font-family="Arial,sans-serif" fill="#243b3d">
+<g transform="translate(30 88)"><rect width="240" height="120" fill="#fffdf7"/><use href="#drawing" transform="translate(60 0) scale(1.2)"/><rect width="240" height="120" fill="none" stroke="#243b3d" stroke-width="2"/><path d="M0 130H60m-60-5v10m60-10v10" stroke="#b64a34" stroke-width="2"/><text x="30" y="153" text-anchor="middle" font-size="16" fill="#b64a34">60 px</text></g>
+<text x="300" y="115" font-size="25" font-weight="bold">01 / MEET</text><text x="300" y="147" font-size="21">Fit the whole drawing.</text><text x="300" y="176" font-size="19">Uniform scale: 1.2</text><text x="300" y="201" font-size="18">60 px unused at each side.</text>
+<path d="M30 249H690" stroke="#a3b9b9"/>
+<g transform="translate(30 264)"><g clip-path="url(#frame)"><use href="#drawing" transform="translate(0 -60) scale(2.4)"/></g><rect width="240" height="120" fill="none" stroke="#243b3d" stroke-width="2"/></g>
+<text x="300" y="291" font-size="25" font-weight="bold">02 / SLICE</text><text x="300" y="323" font-size="21">Fill the window.</text><text x="300" y="352" font-size="19">Uniform scale: 2.4</text><text x="300" y="377" font-size="18">60 px beyond top and bottom.</text>
+<path d="M30 401H690" stroke="#a3b9b9"/>
+<g transform="translate(30 419)"><use href="#drawing" transform="scale(2.4 1.2)"/><rect width="240" height="120" fill="none" stroke="#243b3d" stroke-width="2"/></g>
+<text x="300" y="446" font-size="25" font-weight="bold">03 / NONE</text><text x="300" y="478" font-size="21">Stretch to fit.</text><text x="300" y="507" font-size="19">Scale: x 2.4, y 1.2</text><text x="300" y="532" font-size="18">The circle becomes an ellipse.</text>
+</g></svg>
