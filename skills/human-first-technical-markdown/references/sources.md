@@ -1,8 +1,12 @@
-# The source shelf
+<p align="center"><sub>EVIDENCE REGISTER &nbsp; / &nbsp; 10 DECEMBER 2026</sub></p>
 
-*Evidence register · 10 December 2026*
+<h1 align="center">The source shelf</h1>
+
+<p align="center"><a href="#sampled-editions">Editions</a> · <a href="#synthesis-from-the-pages">Synthesis</a> · <a href="#further-references">References</a></p>
 
 The eight [canonical influences](charter.md) determine the method. This register preserves the earlier inspections of the user's supplied editions; it is not a claim that every page was read or that the whole corpus was re-inspected during this branch. PDF locations are one-based viewer pages. Rendered print facsimiles establish visual details; electronic reflow establishes structure and text, not necessarily original print typography.
+
+## Sampled editions
 
 | Edition | Sampled locations | Observed mechanisms |
 | --- | --- | --- |
@@ -43,3 +47,7 @@ Janaway's sustained argument shows why fragmented brevity is not the goal. Disti
 - [Repository presentation research and renderer references](publishing.md#the-github-medium) — modern implementation examples, not new canonical influences.
 
 The historical guiHTOP experiment is linked from the repository README. Earlier research and source ledgers remain in the preceding branches. The corpus stays private. This is selective qualitative extraction, not an exhaustive reading or demonstrated learning effect.
+
+---
+
+<p align="center"><a href="review.md">← Review</a> · <a href="../SKILL.md">Skill</a> · <a href="charter.md">Design charter</a></p>

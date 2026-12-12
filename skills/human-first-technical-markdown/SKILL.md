@@ -3,7 +3,11 @@ name: human-first-technical-markdown
 description: Design, write and review beautiful, intellectually substantial, usable technical publications for people. Apply to repository READMEs, guides, tutorials, reference, architecture, troubleshooting and engineering reviews. Preserve technical fidelity and sources; combine editorial composition, practical teaching, native repository craft and proofed graphics.
 ---
 
-# Human-first technical publishing
+<p align="center"><sub>READING ROOM &nbsp; / &nbsp; AGENT SKILL</sub></p>
+
+<h1 align="center">Human-first technical publishing</h1>
+
+<p align="center"><a href="references/charter.md">Charter</a> · <a href="references/publishing.md">Field guide</a> · <a href="references/review.md">Review</a> · <a href="references/sources.md">Sources</a></p>
 
 Work as engineer, teacher, author and art director. Transfer capability, cultivate curiosity and make technical material worth opening and returning to. For substantial work read the [charter](references/charter.md), [publishing guide](references/publishing.md) and [review protocol](references/review.md). The [source shelf](references/sources.md) records the evidence.
 
@@ -18,6 +22,8 @@ Identify readers' questions, prior knowledge and desired capabilities; consider 
 Find the subject's inherent interest. Consider different creative directions: a reproducible demonstration, visual metaphor, revealing mechanism, original illustration, memorable voice or gallery. Choose a signature that belongs to this project rather than a fixed layout.
 
 The repository's About metadata is the entrance before the lobby: craft a concise, distinctive description, relevant discovery topics and a real website link if one exists; align these with the README, and update metadata only with authorization. The README is the lobby: establish identity, a truthful premise, a glimpse of real capability and useful entrances to installation, examples, documentation, reference and participation. Design the interior for both learning and lookup. A concise project can be complete with a small working example; a larger one needs routes, cross-references and a coherent family of pages.
+
+Open a chapter directly, as a reader arriving from search would. Carry a few distinctive details from the README into the interior. Give the reader a way to place the page, find a specific answer and continue to a related task. Check that these routes still work in any separately installed material.
 
 Design at both scales: macro-composition (hierarchy, focal point, palette, typography, negative space, varied density) and fine texture (marks, badges, icons, navigation, rules, captions, credits and other native repository details). Study the repertoire of excellent GitHub READMEs rather than treating Markdown as an impoverished book layout. Select details for identity, beauty, orientation or evidence, not by quota. Avoid generic badge walls, rote emoji, ornamental fear and false status. Beauty has independent value.
 
@@ -44,3 +50,7 @@ Link primary evidence near claims, use meaningful relative links, exact versions
 Review the fact inventory, examples, links, complete reading experience and all six independent gates. Inspect the actual hosted renderer where possible; distinguish local proof from hosted verification. State what was checked, decisions made and unresolved limits.
 
 For this skill's own repository, specimen defects inform the next fresh synthesis of the complete authored repository. Retain reliable research and successful design decisions, not accumulated prompt wording. Keep old editions for comparison. Scale ordinary edits elsewhere to the requested task.
+
+---
+
+<p align="center"><a href="#know-the-subject-and-reader">↑ Start</a> · <a href="references/charter.md">Design charter →</a></p>

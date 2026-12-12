@@ -1,6 +1,8 @@
-# The art of the repository
+<p align="center"><sub>FIELD GUIDE &nbsp; / &nbsp; TECHNICAL PUBLISHING</sub></p>
 
-*Field guide / Identity, composition, visual craft and discovery*
+<h1 align="center">The art of the repository</h1>
+
+<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
 
 The [charter](charter.md) supplies the aims; this guide describes their implementation. The book corpus establishes the editorial foundation, while actual repositories reveal the expressive possibilities of GitHub.
 
@@ -11,6 +13,12 @@ Start with the reader's real curiosity and the subject's personality. Consider d
 Compose the lobby within the surrounding repository interface. Give it a premise, memorable focal point, practical entrance and routes to documentation, examples, precise reference and contributions. Avoid duplicating the manual. The first reading and the hundredth visit require different navigation. Use maps, stable anchors, task indexes and lateral links when justified.
 
 Visual identity comes from the large arrangement and the small finish: palette, alignment, typography, scale, breathing room, recurring motifs, marks, badges, caption treatments and a thoughtful footer. Decorative details can legitimately exist for beauty. Vary density and composition instead of repeating identical sections.
+
+### Beyond the cover
+
+Open a workshop halfway down the page. Can you reach the example file from the instructions? Can you move from the worked result to the reference and back?
+
+A chapter number above the title ties a lesson to its cover. A short row of links gives returning readers a shortcut to the experiment. At the foot of the page, name the next lesson so readers can decide whether to follow it. Save the full masthead for the entrance.
 
 ## The GitHub medium
 
@@ -62,3 +70,7 @@ Give the reader a meaningful question, a mechanism, evidence and an opportunity 
 Let the subject dictate the form. An expert reference can be dense and restrained; a tutorial can be richly illustrated; a PR can rely on excellent connected prose and one telling comparison. Use the precise operational register for conditions, actions and safety, the natural explanatory register for understanding. Do not make accessibility synonymous with reduction.
 
 End with the [review](review.md): does the project feel unmistakably itself, at both the large and small scales? Is it beautiful in its own right? Can the visitor learn, act, verify and return?
+
+---
+
+<p align="center"><a href="charter.md">← Charter</a> · <a href="../SKILL.md">Skill</a> · <a href="review.md">Review →</a></p>

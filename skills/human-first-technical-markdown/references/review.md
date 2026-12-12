@@ -1,6 +1,12 @@
-# Review the publication
+<p align="center"><sub>REVIEW DESK &nbsp; / &nbsp; SIX INDEPENDENT GATES</sub></p>
+
+<h1 align="center">Review the publication</h1>
+
+<p align="center"><a href="#quality-gates">Quality gates</a> · <a href="#visual-proof">Visual proof</a> · <a href="#research-iterations">Research</a></p>
 
 Evaluate independent gates as pass, fail, not applicable with reason, or unverified. Do not average them into a score that hides a failure.
+
+## Quality gates
 
 | Gate | Evidence to inspect |
 | --- | --- |
@@ -11,6 +17,10 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 | Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
 | Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
+## Visual proof
+
+Enter through a deep link. Compare the chapter with its cover, follow a local example and use the closing links. Repeat at a narrow width. Record where the visual identity or the reading route breaks down.
+
 For a substantial new visual system inspect the first render and the refined render; record defects and remedies. Check native display sizes rather than only magnified artwork. Include related assets in a common proof and test theme contrast, fallback, alignment and clipping. Distinguish visual proof, factual figure validation and actual hosted-page review. A local SVG proof does not prove GitHub HTML layout or user preference. Review the lobby's large composition and its native small details together, including whether the repository's About description, topics and any website accurately express the project in search results and the sidebar.
 
 ## Research iterations
@@ -19,4 +29,8 @@ Record the user's observed defect and the underlying hypothesis: missing guidanc
 
 To compare skills, freeze the input, agent/model/settings and evidence. Test a substantial README, conceptual lesson, engineering review and exact reference/procedure with both versions. Preserve outputs, blind labels when possible, compare factual inventories, run safe tests, render publications and gather human judgement independently for all six gates. Do not claim performance improvement merely from shorter prompts or better self-authored examples.
 
-Edition 08 includes local actual-size graphic proofs, not independent agent or human trials. Hosted light/dark/narrow review remains open. Consult [art direction](../../../docs/art-direction.md) in the distribution repository for this specimen's local proofing notes; the portable skill does not require that file for normal use.
+Edition 08 includes local actual-size graphic proofs, not independent agent or human trials. Hosted light/dark/narrow review remains open. Consult [art direction](https://github.com/h4rm0n1c/human-first-technical-markdown/blob/main/docs/art-direction.md) in the distribution repository for this specimen's local proofing notes; the portable skill does not require that file for normal use.
+
+---
+
+<p align="center"><a href="publishing.md">← Field guide</a> · <a href="../SKILL.md">Skill</a> · <a href="sources.md">Source shelf →</a></p>

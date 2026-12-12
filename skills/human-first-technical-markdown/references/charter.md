@@ -1,8 +1,12 @@
-# Design charter
+<p align="center"><sub>USER-CONFIRMED · 10 DECEMBER 2026</sub></p>
 
-*User-confirmed foundations · 10 December 2026*
+<h1 align="center">Design charter</h1>
+
+<p align="center"><a href="#eight-influences">Influences</a> · <a href="#two-registers">Registers</a> · <a href="#research-method">Method</a></p>
 
 The aim is a technical publishing skill: intellectual depth, practical capability, editorial warmth, visual craft and pleasure in reading. High information density with low cognitive friction. Beauty is a deliverable, not merely a consequence of clarity.
+
+## Eight influences
 
 | Canonical influence | What and why | Visual character |
 | --- | --- | --- |
@@ -17,9 +21,13 @@ The aim is a technical publishing skill: intellectual depth, practical capabilit
 
 ASD-STE100 supports language precision; Markdown/GitHub are the medium; [Awesome README](https://github.com/matiassingers/awesome-readme) and related repositories provide implementation research. They cannot replace the eight canonical influences. See [sources](sources.md).
 
-Two complementary registers: controlled technical language for exact actions, contracts, conditions and safety; natural explanatory language for sustained reasoning, curiosity, context and discovery.
+## Two registers
 
-Six independent dimensions: technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability. Each matters. A substantial publication that is accurate but unattractive fails aesthetically; beauty cannot compensate for missing truth. Preserve evidence, technical nuance and clickable references.
+Use controlled technical language for exact actions, contracts, conditions and safety. Use natural explanatory language for sustained reasoning, curiosity, context and discovery.
+
+## Six independent dimensions
+
+Assess technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability separately. A substantial publication that is accurate but unattractive fails aesthetically; beauty cannot compensate for missing truth. Preserve evidence, technical nuance and clickable references.
 
 The README is the lobby, not the whole publication. Compose a recognisable project-specific identity at the scale of the page and the smaller native repository details. Graphics deserve independent design, rendering, criticism and refinement; first-pass source correctness is not visual approval.
 
@@ -28,3 +36,7 @@ The README is the lobby, not the whole publication. Compose a recognisable proje
 Feedback on the skill's specimen identifies potential capability deficiencies. Diagnose whether guidance was missing, poorly applied, unsupported by evidence or constrained by the medium. For each research edition synthesize the accumulated knowledge into a fresh complete authored repository tree, rather than bolting on prompt patches. Keep the source ledger, technical contracts and successful art deliberately; earlier branches preserve obsolete wording. Do not rewrite prior branches or merge main without approval. Ordinary minor edits to other repositories do not require whole-project regeneration.
 
 The fresh-generation method reflects the user's prompt research, not yet a comparative result for this skill. Apply the [review protocol](review.md). Do not redistribute the supplied books, copy protected artwork or claim unavailable evidence.
+
+---
+
+<p align="center"><a href="../SKILL.md">Skill</a> · <a href="publishing.md">Field guide →</a></p>

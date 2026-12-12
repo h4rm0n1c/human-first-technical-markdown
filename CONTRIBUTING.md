@@ -1,9 +1,24 @@
-# Contributing to the reading room
+<p align="center"><img src="assets/icon-review.svg" width="25" alt=""><br>
+<sub>READING ROOM &nbsp; / &nbsp; READER FEEDBACK</sub></p>
 
-Useful feedback identifies where a publication loses something: a technical qualification, a reader's route, an intelligible mechanism, its visual character or the pleasure of exploration.
+<h1 align="center">Contributing to the reading room</h1>
+
+<p align="center"><a href="#report-a-problem">Report a problem</a> · <a href="#develop-an-edition">Develop an edition</a></p>
+
+Where did the page lose you? A missing condition in a command, a dead end after a lesson and a diagram that disappears in dark mode all make useful reports.
+
+## Report a problem
 
 Use [Issues](https://github.com/h4rm0n1c/human-first-technical-markdown/issues) to identify the edition, page or asset, what you saw, and the effect on the reader. For graphics, a screenshot at actual display size in the affected theme or renderer is more useful than a description of the source code. Link the relevant evidence. Keep supplied books and private material out of public reports.
 
+## Develop an edition
+
 Base new contributions on `main`, not the retired research branches listed in the [edition archive](docs/editions.md). Those branches remain available for reading and comparison.
 
-A research edition follows [AGENTS.md](AGENTS.md) and the [review protocol](skills/human-first-technical-markdown/references/review.md). Improve the method, not only the specimen; preserve the charter and retain earlier editions for comparison. Separate evidence-based corrections from independent trials. A distribution license remains undecided; this contribution guide grants no additional rights.
+A research edition follows [AGENTS.md](AGENTS.md) and the [review protocol](skills/human-first-technical-markdown/references/review.md). Improve the method, not only the specimen; preserve the charter and retain earlier editions for comparison. Separate evidence-based corrections from independent trials.
+
+A distribution license remains undecided; this contribution guide grants no additional rights.
+
+<p align="center"><img src="assets/colophon.svg" width="400" alt=""></p>
+
+<p align="center"><a href="README.md#reading-room">Reading room</a> · <a href="skills/human-first-technical-markdown/references/review.md">Review protocol →</a></p>

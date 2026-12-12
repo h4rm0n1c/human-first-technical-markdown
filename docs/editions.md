@@ -1,6 +1,9 @@
-# The edition archive
+<p align="center"><img src="../assets/icon-evidence.svg" width="25" alt=""><br>
+<sub>ARCHIVE &nbsp; / &nbsp; 10 DECEMBER 2026</sub></p>
 
-[← Reading room](../README.md) · [Initial release notes](../RELEASE.md)
+<h1 align="center">The edition archive</h1>
+
+<p align="center"><a href="../RELEASE.md">Release notes</a> · <a href="#preservation-policy">Preservation policy</a></p>
 
 On 10 December 2026, the owner approved Edition 08 as the first public baseline. Development now proceeds from `main`. All seven earlier research refs are retired as historical snapshots, not deleted or renamed. Their exact tip commits are recorded here for future comparison.
 
@@ -22,3 +25,7 @@ On 10 December 2026, the owner approved Edition 08 as the first public baseline.
 - This policy is recorded in the repository and in its agent instructions. It is not an enforced GitHub branch protection rule. If administrators want technical enforcement, configure rulesets that restrict updates and deletions on these seven exact branch names without blocking new research branches.
 
 The pre-promotion `main` tip was `f7932503a6308fa83ff369ed39cdcd8336b5dcc4a78dd49b3c3d06599fdfc47b`. It remains an ancestor of the public baseline.
+
+<p align="center"><img src="../assets/colophon.svg" width="400" alt=""></p>
+
+<p align="center"><a href="art-direction.md">← Art direction</a> · <a href="../README.md#reading-room">Reading room</a> · <a href="../CONTRIBUTING.md">Contribute →</a></p>

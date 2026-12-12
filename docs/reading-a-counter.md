@@ -1,14 +1,16 @@
-# Reading a counter
+<p align="center"><img src="../assets/icon-discovery.svg" width="25" alt=""><br>
+<sub>WORKSHOP 02 &nbsp; / &nbsp; TELEMETRY</sub></p>
 
-<p><sub>WORKSHOP 02 / TELEMETRY</sub></p>
+<h1 align="center">Reading a counter</h1>
 
-[← Reading room](../README.md#reading-room) · [Try it](#try-it) · [The mechanism](#the-mechanism) · [Reference](#reference)
+<p align="center"><a href="#try-it">Try it</a> · <a href="#the-mechanism">Mechanism</a> · <a href="#reference">Reference</a> · <a href="#experiment">Experiment</a><br>
+<sub>Companion file · <a href="../examples/counter_rate.py">counter_rate.py</a></sub></p>
 
 Your monitor says an interface transferred 1,600 bytes. Is the interface busy? A running total cannot answer that. Observe the same counter twice and measure the interval. Now you can find its average rate.
 
 ![Counter readings of 1,000 and 1,600 bytes over two seconds.](../assets/counter-rate.svg)
 
-*Figure 1. The line between the observations represents average change, not a measurement of the path between them.*
+**Figure 2.1** · *The line between the observations represents average change, not a measurement of the path between them.*
 
 ## Try it
 
@@ -73,4 +75,6 @@ The increment is 1,000 bytes in two seconds, or 500 B/s on average.
 
 The figure and program use synthetic values, not measurements of actual network performance.
 
-<p align="center"><sub><a href="the-drawing-and-the-window.md">← PREVIOUS / SVG</a> · <a href="../README.md#reading-room">READING ROOM</a></sub></p>
+<p align="center"><img src="../assets/colophon.svg" width="400" alt=""></p>
+
+<p align="center"><a href="the-drawing-and-the-window.md">← SVG</a> · <a href="../README.md#reading-room">Reading room</a> · <a href="../skills/human-first-technical-markdown/references/publishing.md">Field guide →</a></p>

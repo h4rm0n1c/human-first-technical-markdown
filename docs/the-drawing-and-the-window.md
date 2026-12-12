@@ -1,14 +1,16 @@
-# The drawing and the window
+<p align="center"><img src="../assets/icon-art.svg" width="25" alt=""><br>
+<sub>WORKSHOP 01 &nbsp; / &nbsp; SVG COORDINATES</sub></p>
 
-<p><sub>WORKSHOP 01 / SVG COORDINATES</sub></p>
+<h1 align="center">The drawing and the window</h1>
 
-[← Reading room](../README.md#reading-room) · [Try it](#try-it) · [The mechanism](#the-mechanism) · [Reference](#reference)
+<p align="center"><a href="#try-it">Try it</a> · <a href="#the-mechanism">Mechanism</a> · <a href="#reference">Reference</a> · <a href="#experiment">Experiment</a><br>
+<sub>Companion file · <a href="../examples/window.svg">window.svg</a></sub></p>
 
 A square drawing meets a wide window. To display it, SVG can preserve its shape and show everything, preserve its shape and fill the window, or stretch it in each direction. The original drawing is the same in every case; the mapping between two coordinate rectangles changes.
 
 ![Meet fits the full drawing; slice fills and crops above and below; none stretches.](../assets/viewport-comparison.svg)
 
-*Figure 1. Three transformations of the same drawing.*
+**Figure 1.1** · *Three transformations of the same drawing.*
 
 ## Try it
 
@@ -68,4 +70,6 @@ Meet uses scale 1.2 and leaves 60 pixels above and below. Slice uses 2.4, extend
 
 **Further reading:** [SVG 2 — coordinate systems and units](https://www.w3.org/TR/SVG/coords.html). Figure 1 is original conceptual art, not a screenshot.
 
-<p align="center"><sub><a href="../README.md#reading-room">READING ROOM</a> · <a href="reading-a-counter.md">NEXT / TELEMETRY →</a></sub></p>
+<p align="center"><img src="../assets/colophon.svg" width="400" alt=""></p>
+
+<p align="center"><a href="../README.md#reading-room">Reading room</a> · <a href="reading-a-counter.md">Reading a counter →</a></p>
