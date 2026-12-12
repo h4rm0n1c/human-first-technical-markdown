@@ -2,9 +2,15 @@
 
 <h1 align="center">The art of the repository</h1>
 
+<p align="center">
+  <a href="https://agentskills.io/"><img src="../assets/badge-format.svg" alt="Format · Agent Skills"></a>
+  <a href="../SKILL.md"><img src="../assets/badge-runtime.svg" alt="Runtime · none"></a>
+  <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/stargazers"><img src="https://img.shields.io/github/stars/h4rm0n1c/human-first-technical-markdown?style=flat&amp;color=176c69" alt="GitHub stars"></a>
+</p>
+
 <p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
 
-The [charter](charter.md) supplies the aims; this guide describes their implementation. The book corpus establishes the editorial foundation, while actual repositories reveal the expressive possibilities of GitHub.
+**[Try the live examples](#the-github-medium)** · [Trace a decision](#a-decision-you-can-trace) · [Edit a caption](#at-the-editors-desk) · [Design charter](charter.md)
 
 ## A publication has a signature
 
@@ -21,6 +27,137 @@ Open a workshop halfway down the page. Can you reach the example file from the i
 A chapter number above the title ties a lesson to its cover. A short row of links gives returning readers a shortcut to the experiment. At the foot of the page, name the next lesson so readers can decide whether to follow it. Save the full masthead for the entrance.
 
 ## The GitHub medium
+
+### One figure, two themes
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/night.svg">
+    <img src="../assets/day.svg" width="344" alt="The byte counter rises from 1,000 to 1,600 in two seconds. What happened at one second?">
+  </picture>
+</p>
+
+The two dots are observations. What reading would you put above the one-second tick?
+
+<details>
+<summary>Reveal two possible answers</summary>
+
+<p align="center">
+  <a href="#at-the-editors-desk"><img src="../assets/even.svg" width="344" alt="Even increments · edit the caption"></a>
+  <a href="review.md#a-review-that-changes-the-page"><img src="../assets/burst.svg" width="344" alt="Early burst · review the plot"></a>
+</p>
+
+**[A · Edit the caption](#at-the-editors-desk)** · **[B · Review the plot](review.md#a-review-that-changes-the-page)**
+
+Both counters rose by 600 bytes. Only A rose during the last second. The pictures double as links. Choose one to continue.
+
+</details>
+
+<details>
+<summary>Compare the day and night artwork without switching themes</summary>
+
+<p align="center">
+  <img src="../assets/day.svg" width="344" alt="Day · ink on paper">
+  <img src="../assets/night.svg" width="344" alt="Night · paper on ink">
+</p>
+
+The axes stay put. The paper and ink trade places. The teal line gets lighter on dark paper.
+
+</details>
+
+<details>
+<summary>View the source for the theme switch and linked gallery</summary>
+
+```html
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/night.svg">
+    <img src="../assets/day.svg" width="344" alt="The byte counter rises from 1,000 to 1,600 in two seconds. What happened at one second?">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="#at-the-editors-desk"><img src="../assets/even.svg" width="344" alt="Even increments · edit the caption"></a>
+  <a href="review.md#a-review-that-changes-the-page"><img src="../assets/burst.svg" width="344" alt="Early burst · review the plot"></a>
+</p>
+```
+
+The browser picks the dark source when its colour preference matches. The ordinary image supplies the fallback. Keep the destination in text as well as on the picture.
+
+</details>
+
+### A decision you can trace
+
+Follow the readings 1,600 → 100 over two seconds. Then try 1,600 → 1,600. Where do the paths separate?
+
+```mermaid
+flowchart TD
+  A{"Elapsed time positive?"} -->|No| U["Unknown"]
+  A -->|Yes| B{"Counter decreased?"}
+  B -->|Yes| U
+  B -->|No| C["Divide the increase by elapsed time"]
+  C --> D["Average rate, including zero"]
+```
+
+<details>
+<summary>View the Mermaid source</summary>
+
+````markdown
+```mermaid
+flowchart TD
+  A{"Elapsed time positive?"} -->|No| U["Unknown"]
+  A -->|Yes| B{"Counter decreased?"}
+  B -->|Yes| U
+  B -->|No| C["Divide the increase by elapsed time"]
+  C --> D["Average rate, including zero"]
+```
+````
+
+</details>
+
+The decrease takes the first pair to **unknown**. Equal readings take the second through the division and give **0 B/s**.
+
+$$
+\frac{1600 - 1600}{2\,\mathrm{s}} = 0\,\mathrm{B/s}
+$$
+
+> [!WARNING]
+> A graph that draws both results at zero invents an idle interval. [Compare the two plots](review.md#a-review-that-changes-the-page).
+
+<details>
+<summary>View the maths and alert markup</summary>
+
+````markdown
+$$
+\frac{1600 - 1600}{2\,\mathrm{s}} = 0\,\mathrm{B/s}
+$$
+
+> [!WARNING]
+> A graph that draws both results at zero invents an idle interval. [Compare the two plots](review.md#a-review-that-changes-the-page).
+````
+
+</details>
+
+### Inside the opening
+
+The first two badges travel with the skill. The star count comes from Shields.io and depends on its availability. Follow the badges to inspect the format, the skill and the people who starred the repository.
+
+<details>
+<summary>View the source for the badges and navigation</summary>
+
+```html
+<p align="center">
+  <a href="https://agentskills.io/"><img src="../assets/badge-format.svg" alt="Format · Agent Skills"></a>
+  <a href="../SKILL.md"><img src="../assets/badge-runtime.svg" alt="Runtime · none"></a>
+  <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/stargazers"><img src="https://img.shields.io/github/stars/h4rm0n1c/human-first-technical-markdown?style=flat&amp;color=176c69" alt="GitHub stars"></a>
+</p>
+
+<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
+```
+
+</details>
+
+### Further examples on GitHub
 
 [Awesome README](https://github.com/matiassingers/awesome-readme) is a useful catalogue of techniques. Earlier research directly examined these five README openings, as source markup rather than independently verified hosted views:
 
@@ -71,20 +208,44 @@ Let the subject dictate the form. An expert reference can be dense and restraine
 
 ### At the editor's desk
 
-Consider a draft caption for a graph of a byte counter.
+Read the caption against both drawings. Which one disproves it?
+
+<p align="center">
+  <img src="../assets/even.svg" width="344" alt="A. Counter readings 1000, 1300 and 1600 bytes.">
+  <img src="../assets/burst.svg" width="344" alt="B. Counter readings 1000, 1600 and 1600 bytes.">
+</p>
 
 > The interface transferred 300 bytes every second.
 
 The counter read 1,000 at the start and 1,600 two seconds later. The arithmetic works. The word *every* is the problem. All 600 bytes could have arrived in the first second. The two endpoints would look exactly the same.
 
-> The counter rose by 600 bytes in two seconds, an average of 300 B/s. The straight line joins the two readings. We took no samples in between.
+```diff
+- The interface transferred 300 bytes every second.
++ The counter rose by 600 bytes in two seconds, an average of 300 B/s.
++ The two endpoints alone cannot tell us when the bytes arrived.
+```
 
-Now the caption tells readers how to read the line. A table beside it could do a different job. Give two histories the same endpoints and different middle readings. Let readers cover the middle column, then reveal it. They have just performed the argument themselves.
+<details>
+<summary>View the diff markup</summary>
+
+````markdown
+```diff
+- The interface transferred 300 bytes every second.
++ The counter rose by 600 bytes in two seconds, an average of 300 B/s.
++ The two endpoints alone cannot tell us when the bytes arrived.
+```
+````
+
+</details>
+
+Fold the [two answers](#one-figure-two-themes) away again. The revised caption still holds when all you can see is the original pair of readings.
 
 **Try the edit on another subject.** A diagram shows a square extending 60 pixels above a window. The caption says “The top 60 pixels of the logo are missing.” What else would you need to know?
 
 <details>
 <summary>Compare an editor’s answer</summary>
+
+<img src="../assets/clip.svg" width="344" alt="The top 60 px comprise 24 px of margin and 36 px of the circle.">
 
 Where does the painted logo begin, and does the window clip its contents? If the logo starts 24 pixels below the square’s top edge, clipping at the window hides only 36 pixels of the logo at the top. Label the square and the painted shape separately.
 

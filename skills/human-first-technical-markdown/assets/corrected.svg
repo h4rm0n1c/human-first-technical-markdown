@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="184" viewBox="0 0 344 184">
+<title>Average bytes per second by interval</title>
+<rect width="344" height="184" rx="9" fill="#fbf4e6"/>
+<text x="16" y="24" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="start" fill="#176c69">CORRECTED   /   B/s</text>
+<path d="M46 48H316 M46 90H316 M46 132H316" fill="none" stroke="#a6b5b6" stroke-width="1" stroke-linejoin="round"/>
+<text x="35" y="53" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="12" text-anchor="end" fill="#20344b">300</text>
+<text x="35" y="95" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="12" text-anchor="end" fill="#20344b">150</text>
+<text x="35" y="137" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="12" text-anchor="end" fill="#20344b">0</text>
+<path d="M60 48L120 132L180 90" fill="none" stroke="#176c69" stroke-width="3" stroke-linejoin="round"/>
+<text x="60" y="162" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#20344b">A</text>
+<circle cx="60" cy="48" r="5" fill="#176c69"/>
+<text x="120" y="162" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#20344b">B</text>
+<circle cx="120" cy="132" r="5" fill="#176c69"/>
+<text x="180" y="162" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#20344b">C</text>
+<circle cx="180" cy="90" r="5" fill="#176c69"/>
+<text x="240" y="162" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#20344b">D</text>
+<text x="300" y="162" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#20344b">E</text>
+<circle cx="300" cy="48" r="5" fill="#176c69"/>
+<text x="240" y="82" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#a8432d">unknown</text>
+</svg>

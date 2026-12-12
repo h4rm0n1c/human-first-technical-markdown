@@ -57,7 +57,7 @@ Confirm the agent has discovered the skill, then ask it to work on a real docume
 
 <p align="center"><sub><a href="docs/the-drawing-and-the-window.md">01 · SVG coordinates</a> &nbsp;|&nbsp; <a href="docs/reading-a-counter.md">02 · Telemetry rates</a> &nbsp;|&nbsp; <a href="skills/human-first-technical-markdown/references/publishing.md">Field guide · Publishing</a></sub></p>
 
-**Here to learn the craft?** Read the [counter workshop](docs/reading-a-counter.md) first. Then [sit at the editor’s desk](skills/human-first-technical-markdown/references/publishing.md#at-the-editors-desk) to see how a single word changes what the reader thinks the instrument measured.
+**Try the [GitHub demonstrations](skills/human-first-technical-markdown/references/publishing.md#the-github-medium).** Switch between day and night artwork, reveal two possible histories and open the markup behind each example.
 
 Both workshops are authored examples with editable companion files. They have yet to undergo a controlled comparison between coding agents.
 
@@ -102,6 +102,7 @@ Controlled technical language handles precision; natural explanatory prose carri
 skills/human-first-technical-markdown/
   SKILL.md             Agent instructions
   references/         Charter, sources, publishing and review
+  assets/             Figures and badges used by the portable guides
 docs/                  Specimens and art direction
 examples/              Companion files
 assets/                Editable SVGs

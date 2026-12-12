@@ -17,6 +17,11 @@ The reading room combines an independent technical publisher's editorial identit
 
 ## First proof
 
+| Edition | Discovery | Review | End of chapter |
+| --- | :---: | :---: | :---: |
+| [07](editions.md) | <img src="../assets/proof/v7-icon-discovery.svg" width="25" alt="Radiating bulb"> | <img src="../assets/proof/v7-icon-review.svg" width="25" alt="Earlier review mark"> | <img src="../assets/proof/v7-colophon.svg" width="400" alt="Geometric ornament"> |
+| 08 | <img src="../assets/icon-discovery.svg" width="25" alt="Compass"> | <img src="../assets/icon-review.svg" width="25" alt="Review mark"> | <img src="../assets/colophon.svg" width="400" alt="Open book"> |
+
 The v7 micrographics were a first design. A local CairoSVG proof at their intended sizes showed that its decorative badge glyphs could appear as missing-character boxes in that renderer. The five icons also differed in optical weight; the discovery mark read ambiguously, and the footer was abstract rather than related to the editorial theme.
 
 ## Refinement

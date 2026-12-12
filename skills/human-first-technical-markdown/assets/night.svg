@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="180" viewBox="0 0 344 180">
+<title>Two samples, one missing reading</title>
+<rect width="344" height="180" rx="9" fill="#20344b"/>
+<text x="16" y="25" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="15" text-anchor="start" fill="#fff5de">THE MISSING SECOND</text>
+<text x="326" y="25" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="11" text-anchor="end" fill="#7dddc7">NIGHT</text>
+<path d="M34 48V134H310 M172 80V134" fill="none" stroke="#fff5de" stroke-width="1" stroke-linejoin="round"/>
+<path d="M34 134L310 48" fill="none" stroke="#7dddc7" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="34" cy="134" r="5" fill="#7dddc7"/>
+<circle cx="310" cy="48" r="5" fill="#7dddc7"/>
+<text x="34" y="99" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="start" fill="#fff5de">1,000</text>
+<text x="304" y="81" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="14" text-anchor="end" fill="#fff5de">1,600</text>
+<text x="172" y="69" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="22" text-anchor="middle" fill="#fff5de">?</text>
+<text x="34" y="160" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#fff5de">0 s</text>
+<text x="172" y="160" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#fff5de">1 s</text>
+<text x="310" y="160" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#fff5de">2 s</text>
+</svg>

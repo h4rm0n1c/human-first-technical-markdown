@@ -14,14 +14,22 @@ Was anything moving during the last second?
 
 **Figure 2.1** · *The line between the observations represents average change, not a measurement of the path between them.*
 
-Two histories fit the picture equally well.
+<details>
+<summary>Take a sample at one second. Compare two possible histories.</summary>
+
+<p align="center">
+  <img src="../skills/human-first-technical-markdown/assets/even.svg" width="344" alt="A. Counter readings 1000, 1300 and 1600 bytes.">
+  <img src="../skills/human-first-technical-markdown/assets/burst.svg" width="344" alt="B. Counter readings 1000, 1600 and 1600 bytes.">
+</p>
 
 | Bytes on the counter | Start | After 1 s | After 2 s |
 | --- | ---: | ---: | ---: |
 | Steady increments | 1,000 | 1,300 | 1,600 |
 | Early burst | 1,000 | 1,600 | 1,600 |
 
-Cover the middle column. The histories become indistinguishable. Uncover it and the last second gives you 300 B/s in the first case and zero in the second. Even that extra reading leaves the timing *within* each second a mystery.
+The last second gives you 300 B/s in the first case and zero in the second. Even that extra reading leaves the timing *within* each second a mystery.
+
+</details>
 
 ## Try it
 
@@ -57,6 +65,8 @@ Subtract the earlier total to isolate the increment in the interval; divide by e
 
 > [!TIP]
 > Treating missing or invalid data as zero can make a collection failure appear to be an idle device.
+
+[See what happens when a graph turns unknown into zero](../skills/human-first-technical-markdown/references/review.md#a-review-that-changes-the-page).
 
 ## Reference
 

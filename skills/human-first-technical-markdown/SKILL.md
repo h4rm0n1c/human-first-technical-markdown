@@ -33,6 +33,8 @@ Treat an asset as a designed object, not completed SVG markup. Plan its subject,
 
 Create a first design, render it, look at the pixels and critique it, then refine it. For a substantial new visual system or asset set, perform a separate second design pass even if the first looks plausible. Judge typography, optical balance, silhouette, line weight, spacing, alignment, contrast, clipping and consistency with adjacent assets at actual display size. Inspect light/dark, normal/narrow presentation where applicable; test font fallback and simplify tiny graphics instead of shrinking large artwork. Correct defects and re-render the changed assets. Preserve successful artwork when regenerating a publication; change it deliberately, not for novelty.
 
+When teaching a visual feature, put the working feature beside the explanation. Let readers inspect its source, change one input and see the result. Walk through each experiment, including the variations. Check that readers can see the state being discussed at that point. A catalogue of links or an opening illustration alone leaves the demonstration unfinished.
+
 Use supported Markdown and native renderer features: prose, tables, code, math, alerts, details, diagrams, local SVG/PNG, theme-aware and linked images, real demos and relevant badges. Keep important facts, commands and destinations as text. Provide meaningful alt text and interpretive captions; decorative imagery may use empty alt text. Do not rely on unsupported scripting or CSS. When rendering is unavailable, mark the graphic review unverified.
 
 ## Explain and teach

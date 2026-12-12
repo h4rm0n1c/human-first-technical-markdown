@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="302" viewBox="0 0 344 302">
+<title>Clipping a 240 pixel square to a 120 pixel window</title>
+<rect width="344" height="302" rx="9" fill="#fbf4e6"/>
+<rect x="20" y="34" width="240" height="240" fill="#d9e6df"/><circle cx="140" cy="154" r="96" fill="#176c69"/><circle cx="140" cy="154" r="24" fill="#f4bd68"/><path d="M20 34h240v60H20zM20 214h240v60H20z" fill="#fff" opacity=".68"/><path d="M20 94H260V214H20Z" fill="none" stroke="#20344b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M140 58H278 M260 34H278 M260 94H278 M274 34V94" fill="none" stroke="#a8432d" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="282" y="51" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="start" fill="#a8432d">24 px</text>
+<text x="282" y="81" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="start" fill="#a8432d">36 px</text>
+<text x="140" y="22" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#20344b">240 px square</text>
+<text x="140" y="204" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#fbf4e6">120 px window</text>
+<text x="140" y="293" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#20344b">60 px outside each edge</text>
+</svg>

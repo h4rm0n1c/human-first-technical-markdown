@@ -30,8 +30,16 @@ Open [window.svg](../examples/window.svg) in an SVG-capable browser, or save thi
 ```
 
 1. With `xMidYMid meet`, look for a 120 × 120 square centred in a 240 × 120 viewport. The outer circle should be 96 CSS pixels across.
+
+   <a href="../examples/window.svg"><img src="../examples/window.svg" width="240" alt="wide · meet"></a>
+
 2. Change `meet` to `slice`, save and reload. The square now spans 240 × 240 pixels. It extends 60 pixels past each horizontal edge. The circle stays round.
+
+   <a href="../examples/window-wide-slice.svg"><img src="../examples/window-wide-slice.svg" width="240" alt="wide · slice"></a>
+
 3. Replace the **whole** attribute value with `none`. The square fills the rectangle exactly. The circle becomes an ellipse 192 pixels wide and 96 high.
+
+   <a href="../examples/window-wide-none.svg"><img src="../examples/window-wide-none.svg" width="240" alt="wide · none"></a>
 
 These are predictions for the stated viewport. If the page scales the entire image, check the ratio of width to height first. A uniformly enlarged circle still has equal diameters.
 
@@ -45,6 +53,8 @@ A 100-unit span must map to 240 pixels horizontally and 120 vertically. The cand
 Alignment sets the translation. `xMidYMid` centres the scaled rectangle in both directions. For the full algorithm, see the [SVG 2 specification](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform).
 
 ### Where did the missing pixels go?
+
+<img src="../skills/human-first-technical-markdown/assets/clip.svg" width="344" alt="The viewport clips 24 pixels of margin and 36 pixels of the circle at each end.">
 
 Under `slice`, the vertical offset is `(120 − 240) / 2 = −60`. The outer circle starts at drawing coordinate `y = 50 − 40 = 10`. Its top therefore lands at `10 × 2.4 − 60 = −36` CSS pixels.
 
@@ -76,11 +86,15 @@ Swap the width and height to 120 × 240. Predict which direction contains spare 
 <details>
 <summary>Check your prediction</summary>
 
+| Meet | Slice | None |
+| :---: | :---: | :---: |
+| <a href="../examples/window-tall-meet.svg"><img src="../examples/window-tall-meet.svg" width="120" alt="tall · meet"></a> | <a href="../examples/window-tall-slice.svg"><img src="../examples/window-tall-slice.svg" width="120" alt="tall · slice"></a> | <a href="../examples/window-tall-none.svg"><img src="../examples/window-tall-none.svg" width="120" alt="tall · none"></a> |
+
 Meet uses scale 1.2 and leaves 60 pixels above and below. Slice uses 2.4, extending 60 pixels to either side. None uses 1.2 horizontally and 2.4 vertically.
 
 </details>
 
-**Further reading:** [SVG 2 — coordinate systems and units](https://www.w3.org/TR/SVG/coords.html). Figure 1 is original conceptual art, not a screenshot.
+**Further reading:** [SVG 2 — coordinate systems and units](https://www.w3.org/TR/SVG/coords.html). The diagrams show calculated geometry.
 
 <p align="center"><img src="../assets/colophon.svg" width="400" alt=""></p>
 

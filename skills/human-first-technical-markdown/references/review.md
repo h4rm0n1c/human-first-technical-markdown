@@ -19,7 +19,32 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 
 ### A review that changes the page
 
-Suppose a lesson prints `unknown` after a counter decreases, but the accompanying graph plots the point at zero. A reader looking for idle periods will count it as one.
+Which intervals were idle? Read the draft first, then compare it with the correction.
+
+<p align="center">
+  <img src="../assets/draft.svg" width="344" alt="Draft shows zero at B and D.">
+  <img src="../assets/corrected.svg" width="344" alt="Only B is zero. D is unknown, with a gap on both sides.">
+</p>
+
+| Synthetic interval | A | B | C | D | E |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Byte count after each second, starting at 1,000 | 1,300 | 1,300 | 1,450 | 100 | 400 |
+| Average B/s | 300 | 0 | 150 | unknown | 300 |
+
+**B** is the only measured zero. At **D** the counter fell. Connecting C directly to E would also tell a story we cannot support. Leave E as an isolated observation.
+
+<details>
+<summary>Reproduce the five values with Python 3</summary>
+
+```python
+counts = [1000, 1300, 1300, 1450, 100, 400]
+for before, after in zip(counts, counts[1:]):
+    print(after - before if after >= before else "unknown")
+```
+
+Each interval lasts one second. The numeric difference therefore gives the rate in bytes per second.
+
+</details>
 
 | Gate | Finding from this example |
 | --- | --- |
