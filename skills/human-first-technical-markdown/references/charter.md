@@ -25,6 +25,12 @@ ASD-STE100 supports language precision; Markdown/GitHub are the medium; [Awesome
 
 Use controlled technical language for exact actions, contracts, conditions and safety. Use natural explanatory language for sustained reasoning, curiosity, context and discovery.
 
+The same fact can need both voices on one page.
+
+**At the keyboard** · Replace `xMidYMid meet` with `none` in the `preserveAspectRatio` attribute. Save the file and reload it.
+
+**At the drawing board** · The window is twice as wide as it is high. Giving each axis its own scale makes the square fit perfectly. The circle pays for that convenience by becoming an ellipse.
+
 ## Six independent dimensions
 
 Assess technical fidelity, intellectual quality, pedagogical quality, aesthetic quality, editorial character and navigability separately. A substantial publication that is accurate but unattractive fails aesthetically; beauty cannot compensate for missing truth. Preserve evidence, technical nuance and clickable references.

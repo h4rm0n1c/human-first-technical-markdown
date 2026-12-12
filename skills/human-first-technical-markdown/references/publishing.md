@@ -69,6 +69,27 @@ Give the reader a meaningful question, a mechanism, evidence and an opportunity 
 
 Let the subject dictate the form. An expert reference can be dense and restrained; a tutorial can be richly illustrated; a PR can rely on excellent connected prose and one telling comparison. Use the precise operational register for conditions, actions and safety, the natural explanatory register for understanding. Do not make accessibility synonymous with reduction.
 
+### At the editor's desk
+
+Consider a draft caption for a graph of a byte counter.
+
+> The interface transferred 300 bytes every second.
+
+The counter read 1,000 at the start and 1,600 two seconds later. The arithmetic works. The word *every* is the problem. All 600 bytes could have arrived in the first second. The two endpoints would look exactly the same.
+
+> The counter rose by 600 bytes in two seconds, an average of 300 B/s. The straight line joins the two readings. We took no samples in between.
+
+Now the caption tells readers how to read the line. A table beside it could do a different job. Give two histories the same endpoints and different middle readings. Let readers cover the middle column, then reveal it. They have just performed the argument themselves.
+
+**Try the edit on another subject.** A diagram shows a square extending 60 pixels above a window. The caption says “The top 60 pixels of the logo are missing.” What else would you need to know?
+
+<details>
+<summary>Compare an editor’s answer</summary>
+
+Where does the painted logo begin, and does the window clip its contents? If the logo starts 24 pixels below the square’s top edge, clipping at the window hides only 36 pixels of the logo at the top. Label the square and the painted shape separately.
+
+</details>
+
 End with the [review](review.md): does the project feel unmistakably itself, at both the large and small scales? Is it beautiful in its own right? Can the visitor learn, act, verify and return?
 
 ---

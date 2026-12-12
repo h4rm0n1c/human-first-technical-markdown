@@ -6,11 +6,13 @@
 <p align="center"><a href="#try-it">Try it</a> · <a href="#the-mechanism">Mechanism</a> · <a href="#reference">Reference</a> · <a href="#experiment">Experiment</a><br>
 <sub>Companion file · <a href="../examples/window.svg">window.svg</a></sub></p>
 
-A square drawing meets a wide window. To display it, SVG can preserve its shape and show everything, preserve its shape and fill the window, or stretch it in each direction. The original drawing is the same in every case; the mapping between two coordinate rectangles changes.
+Your logo contains a circle. In a wide banner it turns into an oval. A colleague fixes the oval, but now the top and bottom are missing. You compare the two files. Every coordinate in the drawing is identical.
+
+The choice lies in how the drawing’s square coordinate system (the **viewBox**) fits the rectangular space on screen (the **viewport**). Would you accept empty space around the drawing, crop its edges or stretch the circle?
 
 ![Meet fits the full drawing; slice fills and crops above and below; none stretches.](../assets/viewport-comparison.svg)
 
-**Figure 1.1** · *Three transformations of the same drawing.*
+**Figure 1.1** · *Watch the circle and the outer rectangle separately. A round circle can survive even when the rectangle extends beyond the window.*
 
 ## Try it
 
@@ -27,7 +29,11 @@ Open [window.svg](../examples/window.svg) in an SVG-capable browser, or save thi
 </svg>
 ```
 
-The transformed viewBox should be 120 × 120 CSS pixels, centred in the 240 × 120 viewport. Change `meet` to `slice` and reload. The viewBox now covers 240 × 240 pixels, extending 60 pixels above and below. These predictions follow the specification; they are not browser measurements.
+1. With `xMidYMid meet`, look for a 120 × 120 square centred in a 240 × 120 viewport. The outer circle should be 96 CSS pixels across.
+2. Change `meet` to `slice`, save and reload. The square now spans 240 × 240 pixels. It extends 60 pixels past each horizontal edge. The circle stays round.
+3. Replace the **whole** attribute value with `none`. The square fills the rectangle exactly. The circle becomes an ellipse 192 pixels wide and 96 high.
+
+These are predictions for the stated viewport. If the page scales the entire image, check the ratio of width to height first. A uniformly enlarged circle still has equal diameters.
 
 > [!TIP]
 > Inspect the viewBox, viewport and preserveAspectRatio before changing paths to fix an apparent distortion.
@@ -37,6 +43,12 @@ The transformed viewBox should be 120 × 120 CSS pixels, centred in the 240 × 1
 A 100-unit span must map to 240 pixels horizontally and 120 vertically. The candidate scale factors are 2.4 and 1.2. To keep the drawing's proportions, choose a common scale: the smaller fits everything, the larger fills the window. With `none`, use both factors independently.
 
 Alignment sets the translation. `xMidYMid` centres the scaled rectangle in both directions. For the full algorithm, see the [SVG 2 specification](https://www.w3.org/TR/SVG/coords.html#ComputingAViewportsTransform).
+
+### Where did the missing pixels go?
+
+Under `slice`, the vertical offset is `(120 − 240) / 2 = −60`. The outer circle starts at drawing coordinate `y = 50 − 40 = 10`. Its top therefore lands at `10 × 2.4 − 60 = −36` CSS pixels.
+
+With clipping at the viewport, **36 pixels of the circle’s height** disappear at the top. The other 24 pixels belong to the margin above it. Measuring the missing part of the circle alone would give you the wrong offset.
 
 ## Reference
 

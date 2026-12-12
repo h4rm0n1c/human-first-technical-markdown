@@ -25,6 +25,10 @@ The v7 micrographics were a first design. A local CairoSVG proof at their intend
 
 Edition 08 uses 20-pixel-high rounded badge segments, centred labels without special glyph dependencies, and a shared 24-unit icon grid with simplified silhouettes, navy outlines, restrained accents and a paper medallion. The colophon uses a small open-book motif. Native GitHub metadata remains a separate linked Shields.io badge, whose availability and freshness depend on that service.
 
+### A test for a small mark
+
+Look at the compass above. At 25 pixels, can you pick out the needle? Now look at the [workshop opening](reading-a-counter.md). Cover the compass with a fingertip. You can still identify the lesson from its number, subject and title. The mark helps you recognise the series without carrying information you would lose if the image failed to load.
+
 ## Local proofs
 
 The v7 and v8 custom assets were rendered locally with CairoSVG on white and GitHub-like dark backgrounds; badges at native height, icons at 25 pixels and the colophon at 400 pixels. The comparison was visually inspected. This is a local raster proof, not a browser-hosted page test. The old symbol issue was observed in that renderer; it is not proof of a universal GitHub failure.

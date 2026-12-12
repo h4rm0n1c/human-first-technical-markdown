@@ -18,7 +18,9 @@
   <img src="assets/reading-room-light.svg" alt="Original illustrated reading room masthead: Read. Reason. Experiment.">
 </picture>
 
-An agent skill for designing beautiful, intellectually substantial and usable technical publications. It combines the best of classic instructional books with the native character of modern repositories, without sacrificing engineering precision.
+Give a coding agent a program and ask it to explain a result. Can the reader predict what will happen when they change one input?
+
+Human-First Technical Markdown is a portable agent skill for writing and illustrating technical publications. It brings the worked examples, visual landmarks and exact reference material of a good technical book into the repository beside the code.
 
 ## Quick start
 
@@ -55,7 +57,9 @@ Confirm the agent has discovered the skill, then ask it to work on a real docume
 
 <p align="center"><sub><a href="docs/the-drawing-and-the-window.md">01 · SVG coordinates</a> &nbsp;|&nbsp; <a href="docs/reading-a-counter.md">02 · Telemetry rates</a> &nbsp;|&nbsp; <a href="skills/human-first-technical-markdown/references/publishing.md">Field guide · Publishing</a></sub></p>
 
-The two workshops combine original illustrations, exact reference material and editable examples. They are authored specimens, not a controlled comparison between coding agents.
+**Here to learn the craft?** Read the [counter workshop](docs/reading-a-counter.md) first. Then [sit at the editor’s desk](skills/human-first-technical-markdown/references/publishing.md#at-the-editors-desk) to see how a single word changes what the reader thinks the instrument measured.
+
+Both workshops are authored examples with editable companion files. They have yet to undergo a controlled comparison between coding agents.
 
 ## Features
 
@@ -75,7 +79,7 @@ Your network monitor reports 1,600 bytes. Is the interface busy? The number alon
 
 *The line between the observations gives the average rate, not the actual path taken between them.*
 
-The [complete telemetry lesson](docs/reading-a-counter.md) explores that distinction, reset and wrap conditions, a runnable [companion program](examples/counter_rate.py) and a variation to try. The example disk lives in the repository.
+The [complete telemetry lesson](docs/reading-a-counter.md) explores that distinction, reset and wrap conditions, a runnable [companion program](examples/counter_rate.py) and a variation to try. Try changing the interval while keeping both readings fixed. Which part of the graph changes?
 
 ## Under the cover
 

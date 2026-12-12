@@ -11,6 +11,12 @@ Where did the page lose you? A missing condition in a command, a dead end after 
 
 Use [Issues](https://github.com/h4rm0n1c/human-first-technical-markdown/issues) to identify the edition, page or asset, what you saw, and the effect on the reader. For graphics, a screenshot at actual display size in the affected theme or renderer is more useful than a description of the source code. Link the relevant evidence. Keep supplied books and private material out of public reports.
 
+### Example report
+
+> In Workshop 01, I expected 60 pixels of the circle to disappear at the top. I calculated 36. The table measures the square, while I measured the circle. Could the caption identify which edge the offset refers to?
+
+This hypothetical report gives the author two numbers to reconcile and a place to start. A proposed fix is welcome. The observation alone is useful.
+
 ## Develop an edition
 
 Base new contributions on `main`, not the retired research branches listed in the [edition archive](docs/editions.md). Those branches remain available for reading and comparison.

@@ -17,6 +17,21 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 | Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
 | Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
+### A review that changes the page
+
+Suppose a lesson prints `unknown` after a counter decreases, but the accompanying graph plots the point at zero. A reader looking for idle periods will count it as one.
+
+| Gate | Finding from this example |
+| --- | --- |
+| Technical fidelity | **Fail.** The graph assigns a value the program withheld. |
+| Intellectual quality | **Fail** if the lesson gives no way to distinguish an invalid interval from an idle one. |
+| Pedagogical quality | **Unverified.** Ask the reader to predict both cases before running them. |
+| Aesthetic quality | **Unverified.** Inspect the rendered figure and legend at reading size. |
+| Editorial character | **Unverified.** Read the surrounding explanation in sequence. |
+| Navigability | **Unverified.** Follow the route from the figure to the input cases. |
+
+Mark the missing observation explicitly and leave a gap in the line. Run one equal pair and one decreasing pair over the same positive interval. Check that only the equal pair appears at zero. Keep the other findings open until you have the corresponding evidence.
+
 ## Visual proof
 
 Enter through a deep link. Compare the chapter with its cover, follow a local example and use the closing links. Repeat at a narrow width. Record where the visual identity or the reading route breaks down.
