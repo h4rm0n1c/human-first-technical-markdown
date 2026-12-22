@@ -45,6 +45,8 @@ Both versions were composed for this page. To see what your agent does, try the 
 
 ## Quick start
 
+> **What we assume about you.** You have a project, and a coding agent that supports skills, such as Codex, Claude Code or OpenCode. You can paste a command into a terminal. You do not need to be a writer, and you needn't have read any of the books. New to all this? [So what is a skill?](docs/how-it-works.md#so-what-is-a-skill) starts from the beginning.
+
 The skill is a folder of Markdown and pictures. It needs no runtime, service or API key.
 
 **1. Copy it into your project.** Run this from the project's root, in a POSIX shell with Git. It expects that `../human-first-technical-markdown` does not exist yet.
@@ -65,12 +67,12 @@ grep '^name:' .agents/skills/human-first-technical-markdown/SKILL.md
 
 > Use the human-first-technical-markdown skill on our troubleshooting page. Read the code first and keep every fact. Tell me which reader's question you are answering, and what you could not verify.
 
-One page is a good first test, because you can read the whole result and disagree with it.
+Would you rather practise on something small? [Your first page](docs/your-first-page.md) supplies a tiny program and a README with four planted mistakes, so you can mark the agent's work.
 
 <details>
 <summary><strong>The agent can't find the skill</strong></summary>
 
-Agents look in different folders. Claude Code reads project skills from `.claude/skills/`, so use that path in place of `.agents/skills/` in the commands above. For other agents, check the current instructions: [Codex](https://developers.openai.com/codex/skills), [Claude Code](https://code.claude.com/docs/en/skills), [OpenCode](https://opencode.ai/docs/skills/). Copy the whole folder, since `SKILL.md` relies on the files beside it, and start a new session afterwards.
+Agents look in different folders. Claude Code reads project skills from `.claude/skills/`, so use that path in place of `.agents/skills/` in the commands above. Then start a new session. [More causes and cures](docs/what-the-manual-leaves-out.md#the-agent-ignores-the-skill), and [every install location](docs/reference.md#install-locations).
 
 </details>
 
@@ -83,44 +85,52 @@ Delete the `human-first-technical-markdown` folder from your skills directory. T
 
 ## Reading room
 
-<p align="center"><em>Pick a cover. Each one opens a chapter that teaches something real.</em></p>
+<p align="center"><em>Read these to use the skill, or to argue with it.</em></p>
 
 <p align="center">
-  <a href="skills/human-first-technical-markdown/references/influences.md"><img src="assets/cover-influences.svg" width="24%" alt="Start here: Eight ways into one small panic"></a>
+  <a href="docs/your-first-page.md"><img src="assets/cover-first-page.svg" width="24%" alt="Lesson 01: Your first page"></a>
+  <a href="docs/how-it-works.md"><img src="assets/cover-how.svg" width="24%" alt="The big picture: How it works"></a>
+  <a href="docs/ten-ways-to-lose-a-reader.md"><img src="assets/cover-ten.svg" width="24%" alt="The part of tens: Ten ways to lose a reader"></a>
+  <a href="docs/why-documentation-loses-people.md"><img src="assets/cover-why.svg" width="24%" alt="An essay: Why documentation loses people"></a>
+</p>
+
+<p align="center"><em>And these to watch it teach something else.</em></p>
+
+<p align="center">
+  <a href="skills/human-first-technical-markdown/references/influences.md"><img src="assets/cover-influences.svg" width="24%" alt="Sampler: Eight ways into one small panic"></a>
   <a href="docs/the-drawing-and-the-window.md"><img src="assets/cover-window.svg" width="24%" alt="Workshop 01: The drawing and the window"></a>
   <a href="docs/reading-a-counter.md"><img src="assets/cover-counter.svg" width="24%" alt="Workshop 02: Reading a counter"></a>
   <a href="skills/human-first-technical-markdown/references/publishing.md"><img src="assets/cover-publishing.svg" width="24%" alt="Field guide: The art of the repository"></a>
 </p>
 
-- **[Eight ways into one small panic](skills/human-first-technical-markdown/references/influences.md)** rescues a lost Git commit, and explains it eight times over.
-- **[The drawing and the window](docs/the-drawing-and-the-window.md)** finds out why a round logo turned into an egg.
-- **[Reading a counter](docs/reading-a-counter.md)** asks whether 1,600 bytes is a lot, and why nobody can answer yet.
-- **[The art of the repository](skills/human-first-technical-markdown/references/publishing.md)** shows what GitHub can do with a page, with the source beside each example.
+<sub><b>Marks in the margin</b> &nbsp; <img src="assets/icon-discovery.svg" width="18" alt="Compass"> try it &nbsp; <img src="assets/icon-art.svg" width="18" alt="Pen"> see it &nbsp; <img src="assets/icon-evidence.svg" width="18" alt="Document"> look it up &nbsp; <img src="assets/icon-portal.svg" width="18" alt="Window"> a way round &nbsp; <img src="assets/icon-review.svg" width="18" alt="Magnifier"> judge it</sub>
 
-### The shelf behind it
+### The shelf at work
 
-Think of the last technical page that lost you. Which of these were you asking? Eight traditions shaped this skill, and each is unusually good at one question. Follow a question to see it answered.
+Eight traditions of technical books shaped this skill, and each was unusually good at one question. The skill asks a project to answer all eight about itself. Here is ours.
 
-| You were asking | Taken from the shelf |
-| --- | --- |
-| [How do I do it?](skills/human-first-technical-markdown/references/influences.md#how-do-i-do-it) | **Sams Teach Yourself** |
-| [Am I the only one lost?](skills/human-first-technical-markdown/references/influences.md#am-i-the-only-one-lost) | **For Dummies** |
-| [What does that word mean?](skills/human-first-technical-markdown/references/influences.md#what-does-that-word-mean) | **The Complete Idiot's Guide** |
-| [Why is it like this?](skills/human-first-technical-markdown/references/influences.md#why-is-it-like-this) | **Oxford Very Short Introductions** |
-| [What does it look like?](skills/human-first-technical-markdown/references/influences.md#what-does-it-look-like) | **DK Big Ideas Simply Explained** |
-| [What exactly does it do?](skills/human-first-technical-markdown/references/influences.md#what-exactly-does-it-do) | **O'Reilly** |
-| [What did nobody tell me?](skills/human-first-technical-markdown/references/influences.md#what-did-nobody-tell-me) | **The Missing Manual** |
-| [Do I really understand it?](skills/human-first-technical-markdown/references/influences.md#do-i-really-understand-it) | **Feynman technique** |
+| You're asking | We learned to answer from | Our answer | The technique |
+| --- | --- | --- | --- |
+| How do I do it? | **Sams Teach Yourself** | [Your first page](docs/your-first-page.md) | [Shown](skills/human-first-technical-markdown/references/influences.md#how-do-i-do-it) |
+| Am I the only one lost? | **For Dummies** | [Ten ways to lose a reader](docs/ten-ways-to-lose-a-reader.md) | [Shown](skills/human-first-technical-markdown/references/influences.md#am-i-the-only-one-lost) |
+| What does that word mean? | **The Complete Idiot's Guide** | [So what is a skill?](docs/how-it-works.md#so-what-is-a-skill) | [Shown](skills/human-first-technical-markdown/references/influences.md#what-does-that-word-mean) |
+| Why is it like this? | **Oxford Very Short Introductions** | [Why documentation loses people](docs/why-documentation-loses-people.md) | [Shown](skills/human-first-technical-markdown/references/influences.md#why-is-it-like-this) |
+| What does it look like? | **DK Big Ideas Simply Explained** | [The whole trip](docs/how-it-works.md#the-whole-trip) | [Shown](skills/human-first-technical-markdown/references/influences.md#what-does-it-look-like) |
+| What exactly does it do? | **O'Reilly** | [Reference](docs/reference.md) | [Shown](skills/human-first-technical-markdown/references/influences.md#what-exactly-does-it-do) |
+| What did nobody tell me? | **The Missing Manual** | [What the manual leaves out](docs/what-the-manual-leaves-out.md) | [Shown](skills/human-first-technical-markdown/references/influences.md#what-did-nobody-tell-me) |
+| Do I really understand it? | **Feynman technique** | [Now explain it back](docs/how-it-works.md#now-explain-it-back) | [Shown](skills/human-first-technical-markdown/references/influences.md#do-i-really-understand-it) |
 
 ## Find your way
 
 | You want to | Go to |
 | --- | --- |
-| Read what your agent will be told | [The skill](skills/human-first-technical-markdown/SKILL.md) |
+| Find an install path, option or limit | [Reference](docs/reference.md) |
+| Fix a result you don't like | [What the manual leaves out](docs/what-the-manual-leaves-out.md) |
+| Copy a good opening, warning or pull request | [Patterns by kind of page](skills/human-first-technical-markdown/references/patterns.md) |
 | Improve a README yourself, no agent involved | [The art of the repository](skills/human-first-technical-markdown/references/publishing.md) |
-| Judge a page before you publish it | [The review protocol](skills/human-first-technical-markdown/references/review.md), with a worked example |
-| Know why these eight influences | [The design charter](skills/human-first-technical-markdown/references/charter.md) |
-| See which books were studied, and which pages | [The source shelf](skills/human-first-technical-markdown/references/sources.md) |
+| Judge a page before you publish it | [The review protocol](skills/human-first-technical-markdown/references/review.md) |
+| Read what your agent will be told | [The skill](skills/human-first-technical-markdown/SKILL.md) |
+| See which books were studied, and why these | [The source shelf](skills/human-first-technical-markdown/references/sources.md) and [the charter](skills/human-first-technical-markdown/references/charter.md) |
 | Look behind the artwork | [Art direction](docs/art-direction.md) |
 | Tell us where a page lost you | [Contributing](CONTRIBUTING.md) |
 

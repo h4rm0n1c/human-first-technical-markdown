@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="430" viewBox="0 0 780 430" role="img" aria-labelledby="t d"><title id="t">How the skill works</title><desc id="d">Evidence and questions enter a loop: find the question, choose who answers, write and draw, check against the source. Failed checks return to the evidence. Finished pages leave.</desc><rect width="780" height="430" rx="6" fill="#f4eee1"/><g font-family="Arial, Helvetica, sans-serif" fill="#20344b">
+<text x="105" y="42" font-size="13" font-weight="700" fill="#a9432e" text-anchor="middle">WHAT GOES IN</text>
+<text x="390" y="42" font-size="13" font-weight="700" fill="#a9432e" text-anchor="middle">WHAT THE AGENT DOES</text>
+<text x="680" y="42" font-size="13" font-weight="700" fill="#a9432e" text-anchor="middle">WHAT COMES OUT</text>
+<rect x="24" y="66" width="162" height="62" rx="4" fill="#fff9e8" stroke="#20344b" stroke-width="2"/>
+<text x="105" y="93" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">Code and tests</text>
+<text x="105" y="113" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">what is true</text>
+<rect x="24" y="144" width="162" height="62" rx="4" fill="#fff9e8" stroke="#20344b" stroke-width="2"/>
+<text x="105" y="171" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">Pages you have</text>
+<text x="105" y="191" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">what you said</text>
+<rect x="24" y="222" width="162" height="62" rx="4" fill="#f4bd68" stroke="#20344b" stroke-width="2"/>
+<text x="105" y="249" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">Issues, questions</text>
+<text x="105" y="269" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">what people asked</text>
+<rect x="24" y="300" width="162" height="62" rx="4" fill="#fff9e8" stroke="#20344b" stroke-width="2"/>
+<text x="105" y="327" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">Your request</text>
+<text x="105" y="347" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">what you want</text>
+<path d="M196 66V362" stroke="#20344b" stroke-width="4"/><path d="M196 110H212" stroke="#20344b" stroke-width="4"/><path d="M210 102l12 8-12 8z" fill="#20344b"/>
+<path d="M376 110L392.0 110.0" stroke="#20344b" stroke-width="4"/><path d="M392.0 118.0L392.0 102.0L404 110z" fill="#20344b"/>
+<path d="M480 150L480.0 236.0" stroke="#20344b" stroke-width="4"/><path d="M472.0 236.0L488.0 236.0L480 248z" fill="#20344b"/>
+<path d="M404 290L388.0 290.0" stroke="#20344b" stroke-width="4"/><path d="M388.0 282.0L388.0 298.0L376 290z" fill="#20344b"/>
+<path d="M300 252V201H214" fill="none" stroke="#a9432e" stroke-width="7"/><path d="M216 190l-16 11 16 11z" fill="#a9432e"/>
+<text x="318" y="190" font-size="14" font-weight="700" fill="#a9432e" text-anchor="start">It fails:</text>
+<text x="318" y="209" font-size="14" font-weight="400" fill="#a9432e" text-anchor="start">back to the</text>
+<text x="318" y="228" font-size="14" font-weight="400" fill="#a9432e" text-anchor="start">evidence</text>
+<rect x="226" y="72" width="148" height="76" rx="6" fill="#176c69"/>
+<text x="300" y="106" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Whose question</text>
+<text x="300" y="126" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">is it?</text>
+<circle cx="226" cy="72" r="13" fill="#f4bd68" stroke="#20344b" stroke-width="2"/>
+<text x="226" y="77" font-size="14" font-weight="700" fill="#20344b" text-anchor="middle">1</text>
+<rect x="406" y="72" width="148" height="76" rx="6" fill="#176c69"/>
+<text x="480" y="106" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Who answers</text>
+<text x="480" y="126" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">it best?</text>
+<circle cx="406" cy="72" r="13" fill="#f4bd68" stroke="#20344b" stroke-width="2"/>
+<text x="406" y="77" font-size="14" font-weight="700" fill="#20344b" text-anchor="middle">2</text>
+<rect x="406" y="252" width="148" height="76" rx="6" fill="#176c69"/>
+<text x="480" y="286" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Write it.</text>
+<text x="480" y="306" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Draw it.</text>
+<circle cx="406" cy="252" r="13" fill="#f4bd68" stroke="#20344b" stroke-width="2"/>
+<text x="406" y="257" font-size="14" font-weight="700" fill="#20344b" text-anchor="middle">3</text>
+<rect x="226" y="252" width="148" height="76" rx="6" fill="#20344b"/>
+<text x="300" y="286" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Check it against</text>
+<text x="300" y="306" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">the source</text>
+<circle cx="226" cy="252" r="13" fill="#f4bd68" stroke="#20344b" stroke-width="2"/>
+<text x="226" y="257" font-size="14" font-weight="700" fill="#20344b" text-anchor="middle">4</text>
+<path d="M300 328V366H572V216H583" fill="none" stroke="#20344b" stroke-width="4"/><path d="M582 208l12 8-12 8z" fill="#20344b"/>
+<text x="430" y="388" font-size="14" font-weight="700" fill="#20344b" text-anchor="middle">It holds</text>
+<path d="M600 66h142l18 18v44h-160z" fill="#fff9e8" stroke="#20344b" stroke-width="2"/><path d="M742 66v18h18" fill="none" stroke="#20344b" stroke-width="2"/>
+<text x="676" y="93" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">A lesson</text>
+<text x="676" y="113" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">to learn it</text>
+<path d="M600 144h142l18 18v44h-160z" fill="#fff9e8" stroke="#20344b" stroke-width="2"/><path d="M742 144v18h18" fill="none" stroke="#20344b" stroke-width="2"/>
+<text x="676" y="171" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">A reference</text>
+<text x="676" y="191" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">to look it up</text>
+<path d="M600 222h142l18 18v44h-160z" fill="#fff9e8" stroke="#20344b" stroke-width="2"/><path d="M742 222v18h18" fill="none" stroke="#20344b" stroke-width="2"/>
+<text x="676" y="249" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">An essay</text>
+<text x="676" y="269" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">to understand it</text>
+<path d="M600 300h142l18 18v44h-160z" fill="#fff9e8" stroke="#20344b" stroke-width="2"/><path d="M742 300v18h18" fill="none" stroke="#20344b" stroke-width="2"/>
+<text x="676" y="327" font-size="15" font-weight="700" fill="#20344b" text-anchor="middle">A warning</text>
+<text x="676" y="347" font-size="14" font-weight="400" fill="#20344b" text-anchor="middle">before it bites</text>
+</g></svg>

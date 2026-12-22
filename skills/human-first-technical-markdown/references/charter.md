@@ -8,7 +8,7 @@ The aim is a technical publishing skill: intellectual depth, practical capabilit
 
 ## Eight influences
 
-See all eight at work on one subject in [Eight ways into one small panic](influences.md). The table records what each contributes; that chapter shows it.
+See all eight at work on one subject in [Eight ways into one small panic](influences.md). The table records what each contributes, and that chapter shows it. They are working principles for a whole publication: a project documented with this skill should answer all eight kinds of question about *itself*, and so should this repository.
 
 | Canonical influence | What and why | Visual character |
 | --- | --- | --- |

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="396" viewBox="0 0 300 396" role="img" aria-labelledby="title desc">
+<title id="title">How it works</title><desc id="desc">Four stations joined in a loop around a question mark. Original editorial cover.</desc>
+<rect width="300" height="396" rx="4" fill="#176c69"/><path d="M8 0V396" stroke="#f4bd68" stroke-width="7"/>
+<path d="M24 27H276M24 369H276" stroke="#fff9e8" opacity=".65"/>
+<g font-family="Arial,sans-serif" fill="#fff9e8"><text x="24" y="19" font-size="9.5" letter-spacing="2.1" font-weight="bold">THE TECHNICAL READING ROOM</text><text x="24" y="49" font-size="13" font-weight="bold" letter-spacing="1.7">THE BIG PICTURE</text></g>
+<g fill="none" stroke="#fff9e8" stroke-width="5"><path d="M111 109A58 58 0 0 1 189 109"/><path d="M203 131A58 58 0 0 1 189 193"/><path d="M165 207A58 58 0 0 1 111 193"/></g><path d="M99 175A58 58 0 0 1 100 127" fill="none" stroke="#f4bd68" stroke-width="8"/><path d="M92 131l12-16 7 19z" fill="#f4bd68"/><circle cx="98" cy="115" r="15" fill="#20344b" stroke="#fff9e8" stroke-width="3"/><circle cx="202" cy="118" r="15" fill="#20344b" stroke="#fff9e8" stroke-width="3"/><circle cx="180" cy="204" r="15" fill="#20344b" stroke="#fff9e8" stroke-width="3"/><circle cx="104" cy="190" r="15" fill="#20344b" stroke="#fff9e8" stroke-width="3"/><text x="150" y="166" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="46" fill="#f4bd68">?</text>
+<g font-family="Georgia,serif" fill="#fff9e8" font-weight="bold"><text x="24" y="274" font-size="29">How it</text><text x="24" y="308" font-size="29">works</text></g>
+<text x="25" y="339" font-family="Arial,sans-serif" font-size="12.5" fill="#fff9e8">A question goes round</text>
+<circle cx="259" cy="382" r="5" fill="#f4bd68"/><text x="24" y="384" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3" fill="#fff9e8">ILLUSTRATED TECHNICAL EDITION</text>
+</svg>

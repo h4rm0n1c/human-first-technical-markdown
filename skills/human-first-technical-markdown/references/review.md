@@ -17,6 +17,8 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 | Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
 | Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
+For a documentation set, first check its reach: which of the [eight questions](../SKILL.md#3-give-the-whole-publication-all-eight) does it answer about its own subject, and where? A technique shown off on one page and missing from the rest is a failure of application.
+
 For editorial character and pedagogy, name the [moves](influences.md) the page set out to make and quote the passage that makes each one. A heading that announces a move does not count.
 
 ### A review that changes the page

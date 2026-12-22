@@ -40,7 +40,7 @@ The v7 and v8 custom assets were rendered locally with CairoSVG on white and Git
 
 ### Added after Edition 08
 
-The *Eight ways* cover reverses the family's colours, ink on paper, so the starting point stands apart from the three chapters beside it. That cover, the figure of Git's HEAD and the two proof panels were rendered in Chrome with GitHub's published stylesheet and inspected on light and dark pages. They have not been checked on GitHub's mobile apps.
+Five covers joined the first three. The lesson takes the amber that had only been an accent, so the starting point is the brightest thing on the shelf. The essay's cover is nearly empty, a line with a gap in it. The first draft of the *How it works* figure sent a failed check back to step 1; the published one sends it back to the evidence, which is what the skill asks. Those covers, that figure, the figure of Git's HEAD and the two proof panels were rendered in Chrome with GitHub's published stylesheet and inspected on light and dark pages. They have not been checked on GitHub's mobile apps.
 
 The illustrations and covers are original, editable SVG; diagrams are conceptual or synthetic as labelled. Essential facts and destinations are also available as text. No publisher artwork is copied. The artwork establishes this project's identity, not a template for every repository.
 

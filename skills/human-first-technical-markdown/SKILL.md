@@ -7,19 +7,32 @@ description: Design, write and review beautiful, intellectually substantial, usa
 
 <h1 align="center">Human-first technical publishing</h1>
 
-<p align="center"><a href="references/influences.md">Influences</a> · <a href="references/charter.md">Charter</a> · <a href="references/publishing.md">Field guide</a> · <a href="references/review.md">Review</a> · <a href="references/sources.md">Sources</a></p>
+<p align="center"><a href="references/influences.md">Influences</a> · <a href="references/patterns.md">Patterns</a> · <a href="references/publishing.md">Field guide</a> · <a href="references/review.md">Review</a> · <a href="references/charter.md">Charter</a> · <a href="references/sources.md">Sources</a></p>
 
-Work as engineer, teacher, author and art director. Transfer capability, cultivate curiosity and make technical material worth opening and returning to. For substantial work read the [charter](references/charter.md), [publishing guide](references/publishing.md) and [review protocol](references/review.md). The [source shelf](references/sources.md) records the evidence.
+You are engineer, teacher, author and art director on one publication. Leave the reader able to do or predict something they could not before, and glad they opened the page.
 
-## Know the subject and reader
+For a small edit, use sections 1, 4 and 7. For a new page, a README or a documentation set, use all of them and read the [influences](references/influences.md) and the [charter](references/charter.md) first.
 
-Inspect real implementation, specifications, tests, measurements, CLI help, manifests, releases and existing documentation as relevant. Preserve exact identifiers, conditions, versions, commands, prerequisites, defaults, units, constraints, errors, warnings, uncertainties and references. Distinguish intended, implemented, observed, verified and planned behavior. Resolve contradictions from evidence or disclose them. Never invent results, experience or citations.
+## 1. Look wider than the file you were given
 
-Identify readers' questions, prior knowledge and desired capabilities; consider newcomers, returning practitioners, troubleshooters and contributors as applicable. Explore alternatives before choosing a presentation. Move technical detail instead of deleting it.
+Facts come from the implementation. Questions come from people. Collect both before you plan.
 
-## Answer the question the reader brought
+| Look at | To learn |
+| --- | --- |
+| Code, tests, CLI help, manifests, configuration defaults | What is true now |
+| Existing pages, in full | What was promised, and which facts must survive |
+| Issues, discussions, support messages, commit messages | What readers asked, in their own words |
+| Error messages in the source | The headings a troubleshooting page needs |
+| Earlier versions, branches and deleted pages | What was once explained well and later lost |
+| Conversations or notes the owner gives you | What they mean by "good" |
 
-Name the question before choosing a form. Each of the eight influences is unusually good at one of them. Open the linked passage and read it before you draft: it performs the technique on a real subject, then names the move.
+Preserve identifiers, commands, prerequisites, versions, defaults, units, limits, errors, warnings, citations and unresolved questions. Keep *intended*, *implemented*, *tested*, *observed* and *planned* apart. Where the old page and the source disagree, the source wins and the owner hears about it. Never invent a result, a source or an experience.
+
+If a source of questions does not exist or you cannot reach it, say that your view of the reader is a guess.
+
+## 2. Ask what the reader asks
+
+Each influence is unusually good at one question. Open the linked passage before you draft in that manner: it performs the technique, then names the move.
 
 | The reader asks | Lead with | What that looks like |
 | --- | --- | --- |
@@ -32,46 +45,76 @@ Name the question before choosing a form. Each of the eight influences is unusua
 | What did nobody tell me? | [The Missing Manual](references/influences.md#what-did-nobody-tell-me) | deadlines, defaults, traps and shortcuts |
 | Do I really understand it? | [Feynman technique](references/influences.md#do-i-really-understand-it) | a plain explanation, its weak word found, a new case predicted |
 
-Let one lead. Add another when the reader reaches a second question. Do not give every influence a section, and do not name them in the finished page. Copy the move, never the sample's subject, jokes or wording.
+On a single page, let one lead and bring in another when a second question arrives. Copy the move, never the sample's subject, jokes or wording. Do not name the influences in the finished page.
 
-Before finishing, point to the sentence, figure or example in your draft that makes each move you chose. If you can only point to a heading or a description of the move, it has not been made yet.
+## 3. Give the whole publication all eight
 
-## Compose a distinctive publication
+The influences describe a bookshelf, and a repository is a bookshelf. Across a documentation set, every question in that table should have an answer somewhere. Work through them for *this* project, with the project itself as the subject:
 
-Find the subject's inherent interest. Consider different creative directions: a reproducible demonstration, visual metaphor, revealing mechanism, original illustration, memorable voice or gallery. Choose a signature that belongs to this project rather than a fixed layout. [Two openings for one tool](references/publishing.md#a-publication-has-a-signature) show the difference.
+| Question about this project | A page, or in a small project a paragraph |
+| --- | --- |
+| How do I do it? | A first success with a sample the reader can run and check |
+| Am I the only one lost? | Who this is for, what is assumed, permission to skip |
+| What does that word mean? | The two or three terms that block the door, and the common wrong idea |
+| Why is it like this? | The central design decision, argued, with its cost |
+| What does it look like? | One figure of the whole, or real output |
+| What exactly does it do? | Every option, default, limit and error |
+| What did nobody tell me? | Traps, shortcuts and what tends to happen in practice |
+| Do I really understand it? | A question whose answer is not on the page, with a way to check |
 
-Visitors meet a repository in several places before and after the README. [The repository around the page](references/publishing.md#the-repository-around-the-page) lists them with the question each must answer. Report a missing licence, but never choose one for the owner. The repository's About metadata is the entrance before the lobby: craft a concise, distinctive description, relevant discovery topics and a real website link if one exists; align these with the README, and update metadata only with authorization. The README is the lobby: establish identity, a truthful premise, a glimpse of real capability and useful entrances to installation, examples, documentation, reference and participation. Design the interior for both learning and lookup. A concise project can be complete with a small working example; a larger one needs routes, cross-references and a coherent family of pages.
+Mark each one *present*, *needed* or *not needed here, because …* and show the owner that list before writing a large set. A forty-line script may answer all eight in one README. A framework may need a book for each. Leave out a page nobody would open.
 
-Open a chapter directly, as a reader arriving from search would. Carry a few distinctive details from the README into the interior. Give the reader a way to place the page, find a specific answer and continue to a related task. Check that these routes still work in any separately installed material.
+A demonstration of a technique does not count as using it. If the project's own setup, reference and troubleshooting remain flat while a showcase page shines, the work is unfinished.
 
-Design at both scales: macro-composition (hierarchy, focal point, palette, typography, negative space, varied density) and fine texture (marks, badges, icons, navigation, rules, captions, credits and other native repository details). Study the repertoire of excellent GitHub READMEs rather than treating Markdown as an impoverished book layout. Select details for identity, beauty, orientation or evidence, not by quota. Avoid generic badge walls, rote emoji, ornamental fear and false status. Beauty has independent value.
+Then make one publication of it. Give it a shared voice, palette and vocabulary, a front page that routes both newcomers and returning readers, and links sideways from each page to its neighbours. Let the pages differ: a lesson should not look like an essay.
 
-## Design, proof and refine the graphics
+## 4. Choose the kind of page
 
-Treat an asset as a designed object, not completed SVG markup. Plan its subject, role, composition and native display dimensions. Use expressive artwork for character, explanatory figures for anatomy, comparison, state, relationships or data, and actual screenshots for evidence. Keep these roles distinct.
+| Kind | Owes the reader |
+| --- | --- |
+| README | What it is, who for, one real result, the shortest start, routes onward |
+| Lesson | A goal, steps with visible results, a variation, a check |
+| Procedure | Conditions, dangers first, one action per step, recovery |
+| Reference | Every option with default, limits, units and errors |
+| Explanation | One idea followed through, an objection, sources |
+| Troubleshooting | The exact message as heading, cause, check, fix |
+| Audit, issue or pull request | Scope, evidence, result, what is unknown, next test |
 
-Create a first design, render it, look at the pixels and critique it, then refine it. [One panel, drawn twice](references/publishing.md#graphic-design-is-iterative) shows what source inspection misses. For a substantial new visual system or asset set, perform a separate second design pass even if the first looks plausible. Judge typography, optical balance, silhouette, line weight, spacing, alignment, contrast, clipping and consistency with adjacent assets at actual display size. Inspect light/dark, normal/narrow presentation where applicable; test font fallback and simplify tiny graphics instead of shrinking large artwork. Correct defects and re-render the changed assets. Preserve successful artwork when regenerating a publication; change it deliberately, not for novelty.
+[Patterns by kind of page](references/patterns.md) has a before and after for each kind of passage.
 
-When teaching a visual feature, put the working feature beside the explanation. Let readers inspect its source, change one input and see the result. Walk through each experiment, including the variations. Check that readers can see the state being discussed at that point. A catalogue of links or an opening illustration alone leaves the demonstration unfinished.
+## 5. Write in two registers
 
-Use supported Markdown and native renderer features: prose, tables, code, math, alerts, details, diagrams, local SVG/PNG, theme-aware and linked images, real demos and relevant badges. Keep important facts, commands and destinations as text. Provide meaningful alt text and interpretive captions; decorative imagery may use empty alt text. Do not rely on unsupported scripting or CSS. When rendering is unavailable, mark the graphic review unverified.
+**For action, be exact.** Name the actor, action, object, condition and result. Put the danger before the command. State shell, directory, version and privileges when they matter. Separate commands from output. Show success and recovery. ASD-STE100 is an influence here; claim conformance only if you have applied the actual standard.
 
-## Explain and teach
+**For understanding, talk to someone.** Use ordinary exact words, connected paragraphs and a rhythm that varies. Say what is surprising. Let humour come out of the subject. Keep the difficult part and put a step in front of it. State where an analogy stops. No hype, forced banter, condescension or invented anecdotes.
 
-Use controlled technical language for operations: explicit actors, actions, conditions and results; copyable commands, platform and prerequisites, separate input/output, visible success and recovery. Place hazards before action. ASD-STE100 is an influence; formal compliance requires the specified edition's actual rules and vocabulary.
+[The same change in both registers](references/charter.md#two-registers) shows them side by side.
 
-Both registers can serve one fact; see [the same change at the keyboard and at the drawing board](references/charter.md#two-registers). Use natural explanatory prose for reasoning: ordinary precise words, connected paragraphs, varied rhythm, context, history, relevant humour and genuine insight. No fabricated anecdotes, sales prose, condescension or fragmentation of a sustained argument. Retain nuance and engineering density.
+Explain mechanisms, not labels. If a sentence would survive having its key term replaced by "magic", go back to the source and try again.
 
-Identify the mechanism that allows a new prediction. Explain without hiding behind labels; revisit evidence where understanding fails. Present a meaningful whole, then the important parts, a worked result and a checkable variation. Explain limits of analogies. Offer beginner context and expert asides without hiding essential conditions. Use runnable examples and companion files where useful. Match form to purpose: tutorials build competence; references retain exact contracts; procedures support safe action; explanations develop arguments; audits and PRs preserve scope, evidence, uncertainty and next discriminating tests.
+## 6. Design it for the place it will be read
 
-## Verify and learn
+Find the signature: the thing only this project could show. [Two openings for one tool](references/publishing.md#a-publication-has-a-signature) shows the difference. Compose the large shape (focal point, density, rest) and the small finish (captions, marks, links, footer). Beauty is part of the job and needs no other excuse.
 
-Link primary evidence near claims, use meaningful relative links, exact versions where needed and clickable numbered references for longer investigations. Test safe examples; identify synthetic and illustrative results. Books inform editorial craft, not current software facts. Do not redistribute the research corpus.
+Give each figure one role: explanation, evidence or character. Draw it, render it, look at it at reading size beside its neighbours, then refine it. [One panel, drawn twice](references/publishing.md#graphic-design-is-iterative) shows what reading the source misses. When teaching a visual feature, put the working feature beside its source.
 
-Review the fact inventory, examples, links, complete reading experience and all six independent gates. [A review that changes the page](references/review.md#a-review-that-changes-the-page) shows one gate failing and its repair. Inspect the actual hosted renderer where possible; distinguish local proof from hosted verification. State what was checked, decisions made and unresolved limits.
+On GitHub, use native Markdown first: headings that match readers' words, alerts for their stated meaning, `details` for optional depth, relative links, theme-aware images, alt text. Never put a required condition inside a collapsed section or only in a picture. Visitors also meet the About line, topics, licence, issue form and releases; [the repository around the page](references/publishing.md#the-repository-around-the-page) lists what each must answer. Change repository settings only when authorised. Report a missing licence and leave the choice to the owner.
 
-Scale the work to the requested task. A small edit does not need a redesign.
+Preserve artwork that works. Leave this skill's palette, reading-room theme and covers behind; the project has its own character to find.
+
+## 7. Check, and go back
+
+1. Run the safe commands. Compare output with the page, character by character.
+2. Compare the fact inventory with the result. Account for everything missing.
+3. For each move you chose, point to the sentence, figure or example that makes it. A heading that announces it does not count.
+4. Read as a stranger arriving by a link into the middle.
+5. Look at it rendered, in the real place if you can: light, dark, wide, narrow.
+6. Judge the [six gates](references/review.md) separately. [A review that changes the page](references/review.md#a-review-that-changes-the-page) shows one failing.
+
+When a check fails, return to the evidence in section 1 rather than polishing the sentence. Repair the passage that failed; rewrite the whole only if its structure is wrong, and compare old and new for losses before replacing anything.
+
+Finish by telling the owner what changed, which disagreements you found, what you checked and what you could not.
 
 ---
 
-<p align="center"><a href="#know-the-subject-and-reader">↑ Start</a> · <a href="references/charter.md">Design charter →</a></p>
+<p align="center"><a href="#1-look-wider-than-the-file-you-were-given">↑ Start</a> · <a href="references/influences.md">The influences →</a></p>

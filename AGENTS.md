@@ -13,8 +13,8 @@ User feedback on this repository is diagnostic evidence about the skill. Identif
 
 Four rules keep the repository a reflection of the skill:
 
-1. **Show it, then name it.** Every technique the skill asks for needs a passage here that performs it, with a link from the instruction to the passage.
-2. **Teach something other than this project.** Examples explain Git, SVG or a byte counter. A page about how well this repository demonstrates itself has nothing left to demonstrate.
+1. **Use it, don't only display it.** The influences shape how this project explains *itself*: its lesson, overview, reference, essay and tips. The [README table](README.md#the-shelf-at-work) shows which page answers for each. A new page or a rewrite must keep every one of them working.
+2. **Show it, then name it.** Every technique the skill asks for needs a passage that performs it, with a link from the instruction to the passage. Portable examples in `skills/` teach other subjects; pages in `docs/` teach this one.
 3. **Talk to the visitor.** Put review status in [Project status](README.md#project-status) and proofing notes in [art direction](docs/art-direction.md). Keep both out of the lessons.
 4. **Account for the influences.** Run the check below before and after a rewrite.
 
@@ -22,7 +22,7 @@ Four rules keep the repository a reflection of the skill:
 python3 scripts/check_influences.py
 ```
 
-The check catches a lost influence. It cannot tell you whether a passage is any good. For that, give the page to someone who has not seen the project and ask what they can now do.
+The check catches an influence that is missing from the skill, the sampler or the working pages. It cannot tell you whether a passage is any good. For that, give the page to someone who has not seen the project and ask what they can now do.
 
 `main` is the maintained public baseline. The seven branches in the [edition archive](docs/editions.md) are retired, logically read-only historical snapshots: do not commit to, merge from, rename, delete or rewrite their refs without explicit owner authorization. Start new research from the current `main` in a new branch. Promote an accepted edition to `main` only with owner approval; keep publication and version metadata in sync.
 

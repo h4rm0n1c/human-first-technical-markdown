@@ -182,7 +182,9 @@ If you predicted that, you understood names and commits. If you only learned a c
 
 ## Choosing
 
-This page is a tasting tray. A real page should not serve all eight. Ask what the reader has come with, let one tradition lead, and bring in another only when a second question turns up.
+This page is a tasting tray. A single real page should not serve all eight. Ask what the reader has come with, let one tradition lead, and bring in another only when a second question turns up.
+
+A whole *publication* is different. Over its lifetime a project will be asked every one of these questions, so its documentation needs an answer to each somewhere, [written about the project itself](../SKILL.md#3-give-the-whole-publication-all-eight).
 
 Here is the same subject as it might appear in a project's troubleshooting guide:
 

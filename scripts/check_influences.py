@@ -1,4 +1,5 @@
-"""Check that all eight influences are named in SKILL.md and shown in influences.md."""
+"""Check that all eight influences are named in the skill, shown in the sampler
+and used by a page about this project."""
 
 import pathlib
 import re
@@ -39,8 +40,24 @@ def check(skill_dir):
     return problems
 
 
+def check_use(root):
+    """Each README row must name an influence and link to a real section in docs/."""
+    readme = (root / "README.md").read_text(encoding="utf-8")
+    problems = []
+    for name in NAMES:
+        row = re.search(r"^\|.*\*\*" + re.escape(name) + r"\*\*.*$", readme, re.M)
+        link = row and re.search(r"\]\((docs/[\w-]+\.md)(?:#([\w-]+))?\)", row[0])
+        if not link or not (root / link[1]).exists():
+            problems.append(f"{name}: no working page about this project")
+        elif link[2]:
+            page = (root / link[1]).read_text(encoding="utf-8")
+            if link[2] not in map(anchor, re.findall(r"^#+ (.+)$", page, re.M)):
+                problems.append(f"{name}: {link[1]} has no section #{link[2]}")
+    return problems
+
+
 if __name__ == "__main__":
     root = pathlib.Path(__file__).resolve().parent.parent
-    found = check(root / "skills" / "human-first-technical-markdown")
-    print("\n".join(found) or "All eight influences are named and shown.")
+    found = check(root / "skills" / "human-first-technical-markdown") + check_use(root)
+    print("\n".join(found) or "All eight influences are named, shown and used.")
     sys.exit(bool(found))
