@@ -8,6 +8,8 @@ The aim is a technical publishing skill: intellectual depth, practical capabilit
 
 ## Eight influences
 
+See all eight at work on one subject in [Eight ways into one small panic](influences.md). The table records what each contributes; that chapter shows it.
+
 | Canonical influence | What and why | Visual character |
 | --- | --- | --- |
 | Sams Teach Yourself | Attainable progression, examples, Q&A, terminology and workshops develop independent competence. | Recurring lesson identity, chapter openers, annotated figures and margin landmarks. |
@@ -39,9 +41,9 @@ The README is the lobby, not the whole publication. Compose a recognisable proje
 
 ## Research method
 
-Feedback on the skill's specimen identifies potential capability deficiencies. Diagnose whether guidance was missing, poorly applied, unsupported by evidence or constrained by the medium. For each research edition synthesize the accumulated knowledge into a fresh complete authored repository tree, rather than bolting on prompt patches. Keep the source ledger, technical contracts and successful art deliberately; earlier branches preserve obsolete wording. Do not rewrite prior branches or merge main without approval. Ordinary minor edits to other repositories do not require whole-project regeneration.
+Feedback on the skill's specimen identifies potential capability deficiencies. Diagnose whether guidance was missing, poorly applied, unsupported by evidence or constrained by the medium. Repair the passage that failed. Rewrite the whole tree only when the structure itself is at fault, and then account for every influence before replacing the old text. Keep the source ledger, technical contracts and successful art deliberately; earlier branches preserve obsolete wording. Do not rewrite prior branches or merge main without approval. Ordinary minor edits to other repositories do not require whole-project regeneration.
 
-The fresh-generation method reflects the user's prompt research, not yet a comparative result for this skill. Apply the [review protocol](review.md). Do not redistribute the supplied books, copy protected artwork or claim unavailable evidence.
+The first fresh synthesis, edition 06, removed all eight influences from `SKILL.md`, and three later editions inherited the loss. Apply the [review protocol](review.md). Do not redistribute the supplied books, copy protected artwork or claim unavailable evidence.
 
 ---
 

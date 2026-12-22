@@ -17,6 +17,8 @@ Evaluate independent gates as pass, fail, not applicable with reason, or unverif
 | Editorial character | Connected, knowledgeable, interested prose; appropriate humour and curiosity without hype or invented experience. |
 | Navigability | First-use and later lookup routes, meaningful links, anchors, actual destinations and contribution entry points. |
 
+For editorial character and pedagogy, name the [moves](influences.md) the page set out to make and quote the passage that makes each one. A heading that announces a move does not count.
+
 ### A review that changes the page
 
 Which intervals were idle? Read the draft first, then compare it with the correction.
@@ -65,7 +67,7 @@ For a substantial new visual system inspect the first render and the refined ren
 
 ## Research iterations
 
-Record the user's observed defect and the underlying hypothesis: missing guidance, poor application, conflicting requirements, incomplete evidence or renderer limits. Regenerate the authored repository from the combined knowledge in a new branch; preserve factual research and intentional successful design. Record manual corrections transparently.
+Record the user's observed defect and the underlying hypothesis: missing guidance, poor application, conflicting requirements, incomplete evidence or renderer limits. Repair the passage in a new branch. If the structure is at fault and you rewrite the tree, compare it with the old one influence by influence; preserve factual research and intentional successful design. Record manual corrections transparently.
 
 To compare skills, freeze the input, agent/model/settings and evidence. Test a substantial README, conceptual lesson, engineering review and exact reference/procedure with both versions. Preserve outputs, blind labels when possible, compare factual inventories, run safe tests, render publications and gather human judgement independently for all six gates. Do not claim performance improvement merely from shorter prompts or better self-authored examples.
 

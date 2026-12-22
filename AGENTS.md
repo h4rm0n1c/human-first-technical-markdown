@@ -9,7 +9,20 @@ Read the portable [skill](skills/human-first-technical-markdown/SKILL.md), [char
 
 ## Research editions
 
-User feedback on this repository is diagnostic evidence about the skill. Identify the underlying capability or application failure. Synthesize the accumulated requirements into a fresh skill and repository tree for each research edition, rather than appending prompts or manually decorating the previous specimen. Reauthor the publication; carry forward verified observations, technical contracts and successful assets deliberately. Earlier branches preserve the previous wordings and experiments.
+User feedback on this repository is diagnostic evidence about the skill. Identify the underlying capability or application failure. Repair the passage that failed. Rewrite the whole tree only when its structure is at fault.
+
+Four rules keep the repository a reflection of the skill:
+
+1. **Show it, then name it.** Every technique the skill asks for needs a passage here that performs it, with a link from the instruction to the passage.
+2. **Teach something other than this project.** Examples explain Git, SVG or a byte counter. A page about how well this repository demonstrates itself has nothing left to demonstrate.
+3. **Talk to the visitor.** Put review status in [Project status](README.md#project-status) and proofing notes in [art direction](docs/art-direction.md). Keep both out of the lessons.
+4. **Account for the influences.** Run the check below before and after a rewrite.
+
+```sh
+python3 scripts/check_influences.py
+```
+
+The check catches a lost influence. It cannot tell you whether a passage is any good. For that, give the page to someone who has not seen the project and ask what they can now do.
 
 `main` is the maintained public baseline. The seven branches in the [edition archive](docs/editions.md) are retired, logically read-only historical snapshots: do not commit to, merge from, rename, delete or rewrite their refs without explicit owner authorization. Start new research from the current `main` in a new branch. Promote an accepted edition to `main` only with owner approval; keep publication and version metadata in sync.
 
@@ -19,7 +32,7 @@ Design graphics as part of the publication, proof them at intended display size 
 
 ## Sources
 
-Respect the eight canonical influences, two registers, six independent gates and traceable references. Keep the uploaded books private; do not reproduce their protected art or assign an unchosen license. The research regeneration contract does not require wholesale changes to unrelated repositories.
+Respect the eight canonical influences, two registers, six independent gates and traceable references. Keep the uploaded books private; do not reproduce their protected art or assign an unchosen license.
 
 <p align="center"><img src="assets/colophon.svg" width="400" alt=""></p>
 

@@ -57,9 +57,9 @@ Confirm the agent has discovered the skill, then ask it to work on a real docume
 
 <p align="center"><sub><a href="docs/the-drawing-and-the-window.md">01 · SVG coordinates</a> &nbsp;|&nbsp; <a href="docs/reading-a-counter.md">02 · Telemetry rates</a> &nbsp;|&nbsp; <a href="skills/human-first-technical-markdown/references/publishing.md">Field guide · Publishing</a></sub></p>
 
-**Try the [GitHub demonstrations](skills/human-first-technical-markdown/references/publishing.md#the-github-medium).** Switch between day and night artwork, reveal two possible histories and open the markup behind each example.
+**Start with [Eight ways into one small panic](skills/human-first-technical-markdown/references/influences.md).** One lost Git commit, explained eight ways, by the traditions this skill learned from.
 
-Both workshops are authored examples with editable companion files. They have yet to undergo a controlled comparison between coding agents.
+**Try the [GitHub demonstrations](skills/human-first-technical-markdown/references/publishing.md#the-github-medium).** Switch between day and night artwork, reveal two possible histories and open the markup behind each example.
 
 ## Features
 
@@ -83,12 +83,24 @@ The [complete telemetry lesson](docs/reading-a-counter.md) explores that distinc
 
 ## Under the cover
 
-The eight influences are **Sams Teach Yourself**, **For Dummies**, **The Complete Idiot's Guide**, **Oxford Very Short Introductions**, **DK Big Ideas Simply Explained**, **O'Reilly**, **The Missing Manual** and the **Feynman technique**. Each contributes something the others do not.
+Think of the last technical page that lost you. Which of these were you asking? Follow it to see how the books on that shelf would answer.
+
+| You were asking | Taken from the shelf |
+| --- | --- |
+| [How do I do it?](skills/human-first-technical-markdown/references/influences.md#how-do-i-do-it) | **Sams Teach Yourself** |
+| [Am I the only one lost?](skills/human-first-technical-markdown/references/influences.md#am-i-the-only-one-lost) | **For Dummies** |
+| [What does that word mean?](skills/human-first-technical-markdown/references/influences.md#what-does-that-word-mean) | **The Complete Idiot's Guide** |
+| [Why is it like this?](skills/human-first-technical-markdown/references/influences.md#why-is-it-like-this) | **Oxford Very Short Introductions** |
+| [What does it look like?](skills/human-first-technical-markdown/references/influences.md#what-does-it-look-like) | **DK Big Ideas Simply Explained** |
+| [What exactly does it do?](skills/human-first-technical-markdown/references/influences.md#what-exactly-does-it-do) | **O'Reilly** |
+| [What did nobody tell me?](skills/human-first-technical-markdown/references/influences.md#what-did-nobody-tell-me) | **The Missing Manual** |
+| [Do I really understand it?](skills/human-first-technical-markdown/references/influences.md#do-i-really-understand-it) | **Feynman technique** |
 
 Controlled technical language handles precision; natural explanatory prose carries context, insight and curiosity. Beauty matters independently of either. The [design charter](skills/human-first-technical-markdown/references/charter.md) explains the contribution of each influence.
 
 | Document | Inside |
 | --- | --- |
+| [The eight influences](skills/human-first-technical-markdown/references/influences.md) | One subject, eight treatments, and the move behind each |
 | [Charter](skills/human-first-technical-markdown/references/charter.md) | The agreed method and independent quality gates |
 | [Source shelf](skills/human-first-technical-markdown/references/sources.md) | Actual editions, page observations and limitations |
 | [Publishing field guide](skills/human-first-technical-markdown/references/publishing.md) | Repository composition, editorial devices, visual proofing and GitHub examples |
@@ -101,11 +113,12 @@ Controlled technical language handles precision; natural explanatory prose carri
 ```text
 skills/human-first-technical-markdown/
   SKILL.md             Agent instructions
-  references/         Charter, sources, publishing and review
+  references/         Influences, charter, sources, publishing and review
   assets/             Figures and badges used by the portable guides
 docs/                  Specimens and art direction
 examples/              Companion files
 assets/                Editable SVGs
+scripts/               Influence check for maintainers
 AGENTS.md              Research workflow
 CONTRIBUTING.md        Feedback and review
 ```
@@ -119,7 +132,7 @@ CONTRIBUTING.md        Feedback and review
 
 The earlier Rust/Qt [guiHTOP README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) reached upstream unchanged at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) distinguished cross-build from live-platform evidence. That is encouraging adoption, not a general effectiveness study.
 
-This repository is a diagnostic specimen of the skill. See the [initial release notes](RELEASE.md), [edition archive](docs/editions.md), and [contribution guide](CONTRIBUTING.md). The seven research branches remain accessible at their original tips for historical comparison; `main` is the maintained baseline.
+See the [initial release notes](RELEASE.md), [edition archive](docs/editions.md), and [contribution guide](CONTRIBUTING.md). The seven research branches remain accessible at their original tips for historical comparison; `main` is the maintained baseline.
 
 <p align="center"><img src="assets/colophon.svg" alt="" width="600"></p>
 <p align="center"><sub>THE TECHNICAL READING ROOM / EDITION 08<br>
