@@ -86,10 +86,10 @@ Delete the `human-first-technical-markdown` folder from your skills directory. T
 <p align="center"><em>Pick a cover. Each one opens a chapter that teaches something real.</em></p>
 
 <p align="center">
-  <a href="skills/human-first-technical-markdown/references/influences.md"><img src="assets/cover-influences.svg" width="190" alt="Start here: Eight ways into one small panic"></a>
-  <a href="docs/the-drawing-and-the-window.md"><img src="assets/cover-window.svg" width="190" alt="Workshop 01: The drawing and the window"></a>
-  <a href="docs/reading-a-counter.md"><img src="assets/cover-counter.svg" width="190" alt="Workshop 02: Reading a counter"></a>
-  <a href="skills/human-first-technical-markdown/references/publishing.md"><img src="assets/cover-publishing.svg" width="190" alt="Field guide: The art of the repository"></a>
+  <a href="skills/human-first-technical-markdown/references/influences.md"><img src="assets/cover-influences.svg" width="24%" alt="Start here: Eight ways into one small panic"></a>
+  <a href="docs/the-drawing-and-the-window.md"><img src="assets/cover-window.svg" width="24%" alt="Workshop 01: The drawing and the window"></a>
+  <a href="docs/reading-a-counter.md"><img src="assets/cover-counter.svg" width="24%" alt="Workshop 02: Reading a counter"></a>
+  <a href="skills/human-first-technical-markdown/references/publishing.md"><img src="assets/cover-publishing.svg" width="24%" alt="Field guide: The art of the repository"></a>
 </p>
 
 - **[Eight ways into one small panic](skills/human-first-technical-markdown/references/influences.md)** rescues a lost Git commit, and explains it eight times over.
