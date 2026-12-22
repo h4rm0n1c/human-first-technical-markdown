@@ -49,6 +49,7 @@ A request can set these. Anything you leave out, the agent decides and should re
 | [`references/charter.md`](../skills/human-first-technical-markdown/references/charter.md) | What the skill is for | On substantial work |
 | [`references/sources.md`](../skills/human-first-technical-markdown/references/sources.md) | Editions and pages studied | When tracing a claim |
 | `assets/` | Figures used by the files above | Not needed |
+| [`LICENSE`](../skills/human-first-technical-markdown/LICENSE) | MIT terms and the project address. Keep it with any copy | Not needed |
 
 `SKILL.md` directs the agent to these files. Whether a given agent opens them is that agent's decision; to be certain, name the file in your request.
 

@@ -32,7 +32,7 @@ Design graphics as part of the publication, proof them at intended display size 
 
 ## Sources
 
-Respect the eight canonical influences, two registers, six independent gates and traceable references. Keep the uploaded books private; do not reproduce their protected art or assign an unchosen license.
+Respect the eight canonical influences, two registers, six independent gates and traceable references. Keep the uploaded books private; do not reproduce their protected art. The project is under the [MIT licence](LICENSE), chosen by the owner. Keep `LICENSE` and its copy in the skill folder identical, and do not change the terms without the owner.
 
 <p align="center"><img src="assets/colophon.svg" width="400" alt=""></p>
 

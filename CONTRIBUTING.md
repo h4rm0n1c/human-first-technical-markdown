@@ -25,7 +25,7 @@ Base new contributions on `main`, not the retired research branches listed in th
 
 A research edition follows [AGENTS.md](AGENTS.md) and the [review protocol](skills/human-first-technical-markdown/references/review.md). Improve the method, not only the specimen; preserve the charter and retain earlier editions for comparison. Separate evidence-based corrections from independent trials.
 
-A distribution license remains undecided; this contribution guide grants no additional rights.
+The project uses the [MIT licence](LICENSE), and contributions are accepted under the same terms. Send only work you have the right to share.
 
 <p align="center"><img src="assets/colophon.svg" width="400" alt=""></p>
 

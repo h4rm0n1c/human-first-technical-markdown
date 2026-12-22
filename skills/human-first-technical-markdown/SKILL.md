@@ -1,6 +1,10 @@
 ---
 name: human-first-technical-markdown
 description: Design, write and review beautiful, intellectually substantial, usable technical publications for people. Apply to repository READMEs, guides, tutorials, reference, architecture, troubleshooting and engineering reviews. Preserve technical fidelity and sources; combine editorial composition, practical teaching, native repository craft and proofed graphics.
+license: MIT. LICENSE has complete terms
+metadata:
+  author: Harrison Mclean
+  source: https://github.com/h4rm0n1c/human-first-technical-markdown
 ---
 
 <p align="center"><sub>READING ROOM &nbsp; / &nbsp; AGENT SKILL</sub></p>

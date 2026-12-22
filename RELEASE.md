@@ -26,7 +26,7 @@ Follow the [quick start](README.md#quick-start) on the maintained `main` branch.
 
 ## Scope and limitations
 
-Edition 08 received the owner's approval as an initial publication. The local graphic proofs and internal reference checks support the specimen; full hosted rendering across themes and widths, independent aesthetic review and controlled comparative agent trials remain outstanding. No broad performance or formal ASD-STE100 compliance claim is made. A distribution license has not yet been chosen.
+Edition 08 received the owner's approval as an initial publication. The local graphic proofs and internal reference checks support the specimen; full hosted rendering across themes and widths, independent aesthetic review and controlled comparative agent trials remain outstanding. No broad performance or formal ASD-STE100 compliance claim is made. The project is available under the [MIT licence](LICENSE).
 
 The source books remain private; no book copies are distributed. Earlier research branches are retained at their recorded tips. This version designation is the repository's initial release baseline; GitHub tag and Release publication are separate administrative steps.
 

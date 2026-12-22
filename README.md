@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://agentskills.io/"><img src="assets/badge-format.svg" alt="Format: Agent Skills"></a>
   <a href="#quick-start"><img src="assets/badge-runtime.svg" alt="Runtime: none"></a>
+  <a href="LICENSE"><img src="assets/badge-license.svg" alt="Licence: MIT"></a>
   <a href="#project-status"><img src="assets/badge-edition.svg" alt="Edition 08: initial"></a>
 </p>
 
@@ -138,10 +139,13 @@ Eight traditions of technical books shaped this skill, and each was unusually go
 
 Version 0.1.0 is the first public release, and it is young. We have not yet measured whether agents write better with the skill than without it. A documentation rewrite for [guiHTOP](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md) reached that project unchanged. That is encouraging, and it is one example.
 
-> [!IMPORTANT]
-> No licence has been chosen yet, so all rights are reserved by default. If you need permission to reuse the skill, [open an issue](https://github.com/h4rm0n1c/human-first-technical-markdown/issues).
-
 The [release notes](RELEASE.md) list what is included and what is still untested. The [edition archive](docs/editions.md) keeps the seven earlier versions.
+
+## Licence
+
+[MIT](LICENSE). Use the skill, change it, share it or sell something built on it. If you pass on a copy or a substantial part, keep the `LICENSE` file with it, so people can find their way back here. The skill folder carries its own copy, so the install commands above already do this.
+
+Pages your agent writes for you are yours, and need no credit. A link back is always welcome.
 
 <p align="center"><img src="assets/colophon.svg" alt="" width="600"></p>
 <p align="center"><sub>THE TECHNICAL READING ROOM / EDITION 08<br>
