@@ -5,20 +5,36 @@
 <p align="center">
   <a href="https://agentskills.io/"><img src="../assets/badge-format.svg" alt="Format · Agent Skills"></a>
   <a href="../SKILL.md"><img src="../assets/badge-runtime.svg" alt="Runtime · none"></a>
-  <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/stargazers"><img src="https://img.shields.io/github/stars/h4rm0n1c/human-first-technical-markdown?style=flat&amp;color=176c69" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
+<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#the-repository-around-the-page">Repository</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
 
 **[Try the live examples](#the-github-medium)** · [Trace a decision](#a-decision-you-can-trace) · [Edit a caption](#at-the-editors-desk) · [Design charter](charter.md)
 
 ## A publication has a signature
 
-Start with the reader's real curiosity and the subject's personality. Consider distinct approaches: a visual metaphor, a striking real result, a gallery, a progressive tour or an elegant argument. A driver might open with a revealing hardware trace; a creative tool with actual outputs; an educational collection with illustrated volumes. The signature should lead somewhere useful. Do not impose a shelf, mascot or marketing slogan on every project.
+Tidewatch is an imaginary command-line tool that prints tide times. Here is the opening its README would probably get:
 
-Compose the lobby within the surrounding repository interface. Give it a premise, memorable focal point, practical entrance and routes to documentation, examples, precise reference and contributions. Avoid duplicating the manual. The first reading and the hundredth visit require different navigation. Use maps, stable anchors, task indexes and lateral links when justified.
+> Tidewatch is a powerful, flexible and easy-to-use CLI for retrieving tidal information.
 
-Visual identity comes from the large arrangement and the small finish: palette, alignment, typography, scale, breathing room, recurring motifs, marks, badges, caption treatments and a thoughtful footer. Decorative details can legitimately exist for beauty. Vary density and composition instead of repeating identical sections.
+Swap "tidal" for "weather" and you have another project's README. Now start with what only Tidewatch can show:
+
+> ```console
+> $ tidewatch cottesloe
+> High 16:05   0.9 m
+> Low  22:40   0.3 m
+> Rock pools uncover around 20:50.
+> ```
+>
+> Tide tables tell you when the water turns. Tidewatch tells you when to put your shoes on.
+
+The second opening has a *signature*. It shows one real thing the project does, in the project's own voice, and it could not be pasted into another repository. Look for yours in whatever made the subject interesting to you. A driver might open with a puzzling hardware trace, a drawing tool with a drawing, a library with the three lines that replaced thirty.
+
+**Try it.** Cover your project's name and read the first two sentences of its README. Could a stranger still tell what it is?
+
+A README is the lobby of the building. It answers what this is, why anyone would want it, how to start and where to go next, then lets people through. Keep the manual in other pages. Someone on their hundredth visit wants a direct route, so give frequent tasks their own headings and link to them.
+
+The identity continues in small things: one palette, captions written in one style, a mark that recurs, a footer that says goodbye properly. Some of that is there because it is lovely, and that is reason enough.
 
 ### Beyond the cover
 
@@ -140,7 +156,7 @@ $$
 
 ### Inside the opening
 
-The first two badges travel with the skill. The star count comes from Shields.io and depends on its availability. Follow the badges to inspect the format, the skill and the people who starred the repository.
+Both badges are small local files, so they load with the page and make no outside request. Each states something true and links to the evidence. A badge that only repeats what GitHub already shows beside the README, such as the star count, can go.
 
 <details>
 <summary>View the source for the badges and navigation</summary>
@@ -149,13 +165,32 @@ The first two badges travel with the skill. The star count comes from Shields.io
 <p align="center">
   <a href="https://agentskills.io/"><img src="../assets/badge-format.svg" alt="Format · Agent Skills"></a>
   <a href="../SKILL.md"><img src="../assets/badge-runtime.svg" alt="Runtime · none"></a>
-  <a href="https://github.com/h4rm0n1c/human-first-technical-markdown/stargazers"><img src="https://img.shields.io/github/stars/h4rm0n1c/human-first-technical-markdown?style=flat&amp;color=176c69" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
+<p align="center"><a href="#a-publication-has-a-signature">Identity</a> · <a href="#the-github-medium">GitHub</a> · <a href="#the-repository-around-the-page">Repository</a> · <a href="#graphic-design-is-iterative">Graphics</a> · <a href="#teach-through-the-publication">Teaching</a></p>
 ```
 
 </details>
+
+### The repository around the page
+
+A visitor may meet your project in a search result, a chat preview or an issue form long before reading the README. Each of those places has its own question to answer.
+
+| Where they meet you | What they are asking | What to put there |
+| --- | --- | --- |
+| Search results and the sidebar | Is this the thing I need? | An About description that names the thing and what it is for, plus topics people search for |
+| A link pasted into a chat | Is this worth a click? | A [social preview image](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview) that is legible when small |
+| The README | What is it, and how do I start? | The premise, one real result, the shortest working path |
+| The Outline menu, or a deep link | Where is my answer? | Headings in the reader's words. GitHub builds the outline from them |
+| The licence | Am I allowed to use this? | A `LICENSE` file. [Without one, default copyright applies](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) |
+| New issue | What do you need from me? | An [issue form](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) that asks only what you will use |
+| Releases | What changed, and does it affect me? | Notes that lead with what the reader must do |
+
+Three habits prevent most broken pages:
+
+- **Link relatively inside the repository.** `docs/setup.md` works on any branch, in a fork and in a clone. A full `github.com` address always leads back to one branch.
+- **Pin a link to code.** Press <kbd>y</kbd> while viewing a file on GitHub and the address changes to the exact commit. Line numbers drift; that link won't.
+- **Look at it on GitHub.** Check light and dark themes and a phone-width window before you call a page finished.
 
 ### Further examples on GitHub
 
@@ -187,7 +222,16 @@ Primary renderer references: [README behavior](https://docs.github.com/en/reposi
 
 ## Graphic design is iterative
 
-A syntactically valid vector drawing can still be a poor graphic. Design around the actual display context rather than the zoomed-in editor. A 20-pixel badge and a 700-pixel explanatory plate demand different treatment.
+Here is one panel from a figure about [Git's HEAD](influences.md#what-does-it-look-like), as first drawn and as published. The source of the first was valid, and every coordinate was where its author intended. Look at the two labels.
+
+<p align="center">
+  <img src="../assets/head-first-draft.svg" width="250" alt="First draft. The HEAD label covers part of the main label, and its arrow crosses the line between A and B.">
+  <img src="../assets/head-refined.svg" width="250" alt="Refined. HEAD sits to the left of commit C, with a short arrow that crosses nothing.">
+</p>
+
+In the draft, HEAD sits on top of `main` and its arrow cuts through the line of history, suggesting a connection that does not exist. That is easy to miss in the code and obvious on the rendered page.
+
+Look at the size readers will see. A 20-pixel badge and a 700-pixel plate need different drawings.
 
 Use a design/proof/refine sequence for substantial new art:
 

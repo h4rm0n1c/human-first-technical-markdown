@@ -9,7 +9,7 @@ Where did the page lose you? A missing condition in a command, a dead end after 
 
 ## Report a problem
 
-Use [Issues](https://github.com/h4rm0n1c/human-first-technical-markdown/issues) to identify the edition, page or asset, what you saw, and the effect on the reader. For graphics, a screenshot at actual display size in the affected theme or renderer is more useful than a description of the source code. Link the relevant evidence. Keep supplied books and private material out of public reports.
+[Open an issue](https://github.com/h4rm0n1c/human-first-technical-markdown/issues/new/choose). The form asks for the page, what you expected and what happened. For graphics, a screenshot at actual display size in the affected theme or renderer is more useful than a description of the source code. Link the relevant evidence. Keep supplied books and private material out of public reports.
 
 ### Example report
 
@@ -18,6 +18,8 @@ Use [Issues](https://github.com/h4rm0n1c/human-first-technical-markdown/issues) 
 This hypothetical report gives the author two numbers to reconcile and a place to start. A proposed fix is welcome. The observation alone is useful.
 
 ## Develop an edition
+
+For a small repair, open a pull request that links the passage you changed and says what you checked. The rest of this section is for larger work.
 
 Base new contributions on `main`, not the retired research branches listed in the [edition archive](docs/editions.md). Those branches remain available for reading and comparison.
 

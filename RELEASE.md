@@ -16,6 +16,10 @@ Human-First Technical Markdown brings the craft of excellent technical books to 
 - [Two illustrated workshops](README.md#reading-room) with editable SVG and Python examples.
 - A fresh-synthesis research method and a preserved [edition archive](docs/editions.md).
 
+## Used on
+
+An earlier version of the method shaped the Rust/Qt [guiHTOP README](https://github.com/an80sPWNstar/guiHTOP/blob/an80sPWNstar/rust-ification/native/README.md), which reached that project unchanged at the time of verification. Its [port audit](https://github.com/h4rm0n1c/guiHTOP/blob/rust-qt/native/PORT-AUDIT.md) separates evidence from building the program and evidence from running it. This is one adoption, not a study of effectiveness.
+
 ## Installation
 
 Follow the [quick start](README.md#quick-start) on the maintained `main` branch. Install the entire skill directory, including its references, and consult the agent-specific discovery instructions.

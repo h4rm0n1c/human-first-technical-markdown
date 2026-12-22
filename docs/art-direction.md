@@ -38,6 +38,10 @@ Look at the compass above. At 25 pixels, can you pick out the needle? Now look a
 
 The v7 and v8 custom assets were rendered locally with CairoSVG on white and GitHub-like dark backgrounds; badges at native height, icons at 25 pixels and the colophon at 400 pixels. The comparison was visually inspected. This is a local raster proof, not a browser-hosted page test. The old symbol issue was observed in that renderer; it is not proof of a universal GitHub failure.
 
+### Added after Edition 08
+
+The *Eight ways* cover reverses the family's colours, ink on paper, so the starting point stands apart from the three chapters beside it. That cover, the figure of Git's HEAD and the two proof panels were rendered in Chrome with GitHub's published stylesheet and inspected on light and dark pages. They have not been checked on GitHub's mobile apps.
+
 The illustrations and covers are original, editable SVG; diagrams are conceptual or synthetic as labelled. Essential facts and destinations are also available as text. No publisher artwork is copied. The artwork establishes this project's identity, not a template for every repository.
 
 <p align="center"><img src="../assets/colophon.svg" width="400" alt=""></p>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="330" viewBox="263 0 250 330" role="img" aria-labelledby="t d"><title id="t">First draft: HEAD covers main</title><desc id="d">Panel two of the figure showing where HEAD points.</desc>
+<rect width="780" height="330" rx="6" fill="#f4eee1"/><g font-family="Arial, Helvetica, sans-serif" fill="#20334b">
+<circle cx="34" cy="40" r="14" fill="#ad3f2c"/>
+<text x="34" y="46" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="56" y="46" font-size="16" font-weight="700" fill="#20334b" text-anchor="start" >On a branch</text>
+<path d="M75 215H185" stroke="#20334b" stroke-width="3"/>
+<circle cx="75" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="75" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >A</text>
+<circle cx="185" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="185" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >B</text>
+<rect x="153.0" y="127" width="64" height="30" rx="4" fill="#176c69"/>
+<text x="185" y="147" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >main</text>
+<path d="M185 157L185 185" stroke="#176c69" stroke-width="3"/><path d="M178 184h14l-7 10z" fill="#176c69"/>
+<rect x="153.0" y="71" width="64" height="30" rx="4" fill="#20334b"/>
+<text x="185" y="91" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >HEAD</text>
+<path d="M185 101L185 117" stroke="#20334b" stroke-width="3"/><path d="M178 116h14l-7 10z" fill="#20334b"/>
+<text x="130" y="312" font-size="15" font-weight="400" fill="#20334b" text-anchor="middle" >HEAD follows the name.</text>
+<path d="M260 28V302" stroke="#20334b" stroke-opacity=".25"/>
+<circle cx="294" cy="40" r="14" fill="#ad3f2c"/>
+<text x="294" y="46" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="316" y="46" font-size="16" font-weight="700" fill="#20334b" text-anchor="start" >Detached, then a commit</text>
+<path d="M335 215H445" stroke="#20334b" stroke-width="3"/>
+<path d="M335 215L390 268" stroke="#20334b" stroke-width="3" />
+<circle cx="335" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="335" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >A</text>
+<circle cx="445" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="445" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >B</text>
+<rect x="413.0" y="127" width="64" height="30" rx="4" fill="#176c69"/>
+<text x="445" y="147" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >main</text>
+<path d="M445 157L445 185" stroke="#176c69" stroke-width="3"/><path d="M438 184h14l-7 10z" fill="#176c69"/>
+<rect x="358" y="127" width="64" height="30" rx="4" fill="#20334b"/>
+<text x="390" y="147" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >HEAD</text>
+<path d="M390 157L390 238" stroke="#20334b" stroke-width="3"/><path d="M383 237h14l-7 10z" fill="#20334b"/>
+<circle cx="390" cy="268" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="390" y="274" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >C</text>
+<text x="390" y="312" font-size="15" font-weight="400" fill="#20334b" text-anchor="middle" >HEAD goes alone to C.</text>
+<path d="M520 28V302" stroke="#20334b" stroke-opacity=".25"/>
+<circle cx="554" cy="40" r="14" fill="#ad3f2c"/>
+<text x="554" y="46" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="576" y="46" font-size="16" font-weight="700" fill="#20334b" text-anchor="start" >Back on main</text>
+<path d="M595 215H705" stroke="#20334b" stroke-width="3"/>
+<path d="M595 215L675 268" stroke="#ad3f2c" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="595" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="595" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >A</text>
+<circle cx="705" cy="215" r="19" fill="#f4bd68" stroke="#20334b" stroke-width="2.5" />
+<text x="705" y="221" font-size="17" font-weight="700" fill="#20334b" text-anchor="middle" >B</text>
+<rect x="673.0" y="127" width="64" height="30" rx="4" fill="#176c69"/>
+<text x="705" y="147" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >main</text>
+<path d="M705 157L705 185" stroke="#176c69" stroke-width="3"/><path d="M698 184h14l-7 10z" fill="#176c69"/>
+<rect x="673.0" y="71" width="64" height="30" rx="4" fill="#20334b"/>
+<text x="705" y="91" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" >HEAD</text>
+<path d="M705 101L705 117" stroke="#20334b" stroke-width="3"/><path d="M698 116h14l-7 10z" fill="#20334b"/>
+<circle cx="675" cy="268" r="19" fill="#f4eee1" stroke="#ad3f2c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="675" y="274" font-size="17" font-weight="700" fill="#ad3f2c" text-anchor="middle" >C</text>
+<text x="650" y="312" font-size="15" font-weight="700" fill="#ad3f2c" text-anchor="middle" >Nothing names C.</text>
+</g></svg>

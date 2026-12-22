@@ -20,7 +20,7 @@ On 10 December 2026, the owner approved Edition 08 as the first public baseline.
 ## Preservation policy
 
 - Retired branches are logically read-only. Keep their names and tip commits unchanged; do not use them as active development bases.
-- Begin future research from the maintained `main` branch, use a new branch for each synthesis, and retain prior editions for comparison.
+- Begin future research from the maintained `main` branch, use a new branch for each one, and retain prior editions for comparison.
 - The initial public baseline derives from the exact Edition 08 snapshot, with release-facing metadata and documentation updates only. Earlier editions may contain outdated installation directions or research claims; consult `main` for current usage.
 - This policy is recorded in the repository and in its agent instructions. It is not an enforced GitHub branch protection rule. If administrators want technical enforcement, configure rulesets that restrict updates and deletions on these seven exact branch names without blocking new research branches.
 

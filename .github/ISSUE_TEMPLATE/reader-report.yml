@@ -1,0 +1,36 @@
+name: Where did the page lose you?
+description: Report a wrong fact, a dead end, a confusing passage or a broken figure.
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page and section?
+      description: Paste the link, including the part after the #.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened?
+      placeholder: I expected 60 pixels of the circle to disappear at the top. I calculated 36.
+    validations:
+      required: true
+  - type: dropdown
+    id: question
+    attributes:
+      label: Which question were you asking?
+      options:
+        - How do I do it?
+        - Am I the only one lost?
+        - What does that word mean?
+        - Why is it like this?
+        - What does it look like?
+        - What exactly does it do?
+        - What did nobody tell me?
+        - Do I really understand it?
+        - Something else
+  - type: textarea
+    id: view
+    attributes:
+      label: For a figure or layout problem, how were you viewing it?
+      description: Light or dark theme, phone or desktop. A screenshot at normal size helps. Please leave out private material and scans of books.
